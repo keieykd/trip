@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>峇里島 2027 行程</title>
+<title>峇里島 2027 雙人行程｜旅用版</title>
 <style>
 /* VOICE everyday travel: calm, practical, read on a phone mid-trip
    IDEA a printed island itinerary booklet: boarding-pass header, day cards with hanging times
@@ -33,6 +33,14 @@ section.band{padding:28px 0 8px}
 .warn b{color:var(--coral)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style>
+#today-status:empty{display:none}
+.btn:disabled{opacity:.65;cursor:default}
+.btn[hidden]{display:none}
+.mast-actions .emergency-action:focus-visible{outline-color:var(--onDeep)}
+.booking :focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.booking:target{border-color:var(--teal)}
+</style>
 </head>
 <body>
 
@@ -45,16 +53,24 @@ section.band{padding:28px 0 8px}
 .chips a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border-radius:999px;color:var(--onDeep);text-decoration:none;font-size:15px;border:1px solid rgba(255,255,255,.28);white-space:nowrap}
 .chips a.on{background:var(--onDeep);color:var(--deep);border-color:var(--onDeep);font-weight:700}
 </style>
+<a class="skip-link" href="#main-content">跳到行程內容</a>
 <header class="top">
-  <div class="wrap"><b>峇里島 2027</b><span>5/22–5/29 · 8 天 7 夜</span></div>
+  <div class="wrap mast">
+    <a class="brand" href="#top">峇里島 2027</a>
+    <div class="mast-actions" role="group" aria-label="快速入口">
+      <a id="today-link" href="#days">每日行程</a>
+      <a href="#orders">訂單</a>
+      <a class="emergency-action" href="#sos">緊急</a>
+    </div>
+  </div>
   <nav class="chips" id="chips" aria-label="章節導覽">
-    <a href="#top">總覽</a><a href="#flow">決策</a>
+    <a href="#top">總覽</a><a href="#map">方位圖</a><a href="#days">八天速覽</a>
     <a href="#d22">5/22</a><a href="#d23">5/23</a><a href="#d24">5/24</a><a href="#d25">5/25</a><a href="#d26">5/26</a><a href="#d27">5/27</a><a href="#d28">5/28</a><a href="#d29">5/29</a>
-    <a href="#wx">天氣</a><a href="#car">交通</a><a href="#money">預算</a><a href="#prep">準備</a><a href="#entry">入境</a><a href="#sos">緊急</a><a href="#tpl">模板</a><a href="#todo">待查</a><a href="#src">來源</a>
+    <a href="#flow">停航應變</a><a href="#orders">訂單</a><a href="#wx">天氣</a><a href="#car">交通</a><a href="#money">預算</a><a href="#prep">準備</a><a href="#entry">入境</a><a href="#sos">緊急</a><a href="#tpl">模板</a><a href="#todo">待查</a><a href="#src">來源</a>
   </nav>
 </header>
 
-<main>
+<main id="main-content">
 <style>
 .hero{background:var(--deep);color:var(--onDeep);padding-bottom:20px}
 .scenebox{background:linear-gradient(var(--sky2),var(--sky1) 75.5%,var(--sea) 75.5%,var(--deep))}
@@ -98,26 +114,106 @@ section.band{padding:28px 0 8px}
     <rect x="452" y="181" width="34" height="3" rx="1.5" fill="var(--coral)" opacity=".5"/>
   </svg></div>
   <div class="wrap">
+    <p class="hero-kicker">5/22–5/29 · 8 天 7 夜 · 台灣與峇里島同一時區</p>
     <h1 id="t-top">峇里島 2027 雙人行程</h1>
-    <p class="sub">2 人（夫妻）· 第一次去 · 體力一般 · 預算中等<br><span class="note" style="color:inherit">整理 2026-12-07｜台灣與峇里島同為 UTC+8，沒有時差</span></p>
+    <p class="sub">先住烏布看火山，再住金巴蘭看海。</p>
     <div class="pass">
-      <div class="leg"><span class="fl">CI771</span><div><span class="tm">09:10 → 14:35</span><div class="ap">5/22（六）桃園 T1 → DPS 國際航廈（目前第三方班表顯示 09:05 起飛，以華航管理行程為準）</div></div><span class="tag ok">已開票</span></div>
+      <div class="leg"><span class="fl">CI771</span><div><span class="tm">09:10 → 14:35</span><div class="ap">5/22（六）桃園 T1 → DPS 國際航廈</div></div><span class="tag ok">已開票</span></div>
       <div class="leg"><span class="fl">CI772</span><div><span class="tm">15:55 → 21:20</span><div class="ap">5/29（六）DPS → 桃園 T1</div></div><span class="tag ok">已開票</span></div>
       <div class="stays">
-        <div class="u"><b>烏布 3 晚</b>5/22–25 · 市區邊緣，晚上可走路吃飯（Bisma 南段、Pengosekan、Hanoman 周邊）</div>
-        <div class="j"><b>金巴蘭 4 晚</b>5/25–29 · 灣畔，有真正的沙灘入口，可短程去 Muaya 吃海鮮</div>
+        <div class="u"><b>烏布 3 晚</b>5/22–25 · 內陸、市區邊緣</div>
+        <div class="j"><b>金巴蘭 4 晚</b>5/25–29 · 南岸、灣畔</div>
       </div>
-      <ul class="keys">
-        <li><b>火山不登頂</b>：到京打馬尼 Penelokan 火山口外緣看巴杜爾火山與湖，吃景觀早午餐</li>
-        <li><b>佩尼達 5/26 主日</b>；5/27 是有條件的備用日</li>
-        <li><b>Kecak 固定 5/28 18:00</b>，事先買票；5/28 不搭船</li>
-        <li><b>5/29 只送機</b>：只在飯店周邊活動</li>
-        <li><b>只換一次飯店</b>；機票以華航「管理行程」與航空公司通知為準</li>
-      </ul>
     </div>
-    <p class="legend">標示：<span class="tag ok">已核</span>有官方或業者頁面依據　<span class="tag est">估</span>推估　<span class="tag chk">待重查</span>2027/5 前再確認。車程與切換時間都是排程估計，以實際地圖定位與當天路況為準。</p>
+    <div class="area-shortcuts">
+      <a href="#map">先看島上方位</a>
+      <a href="#days">瀏覽八天</a>
+      <a href="#flow">停航怎麼辦</a>
+    </div>
+    <p class="caption">航班時間以華航管理行程與航空公司通知為準。</p><p id="today-status" class="caption" aria-live="polite"></p>
+    <p class="updates">兩人預算約 NT$79,700–83,300，含保險與緩衝，機票另計。</p>
   </div>
 </section>
+<style>
+#map .map-board{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--tealbg)}
+#map svg{display:block;width:100%;height:auto;max-height:350px;color:var(--ink)}
+#map .map-land{fill:var(--sand);stroke:var(--line);stroke-width:2}
+#map .map-islet{fill:var(--sand);stroke:var(--line);stroke-width:1.4}
+#map .map-road{fill:none;stroke:var(--coral);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;opacity:.85}
+#map .map-ferry{fill:none;stroke:var(--teal);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:4 5}
+#map .map-point{fill:var(--card);stroke:var(--ink);stroke-width:2}
+#map .map-stay{fill:var(--coral);stroke:var(--card);stroke-width:3}
+#map .map-label{fill:var(--ink);font-size:16px;font-weight:800;paint-order:stroke fill;stroke:var(--sand);stroke-width:4px;stroke-linejoin:round}
+#map .map-north{fill:var(--mute);font-size:12px;font-weight:700;text-anchor:middle}
+#map .map-water{fill:var(--teal);font-size:13px;font-weight:700;paint-order:stroke fill;stroke:var(--tealbg);stroke-width:3px;stroke-linejoin:round}
+#map svg a:hover .map-label,#map svg a:focus-visible .map-label{fill:var(--coral);text-decoration:underline}
+#map figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;padding:8px 12px;background:var(--card);font-size:13px;color:var(--mute)}
+#map figcaption span:first-child{font-weight:700;color:var(--ink)}
+#map .map-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:9px;gap:6px}
+#map .map-links a{padding:9px 10px;min-height:44px;display:flex;align-items:center;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:700;text-decoration:none}
+#map .map-links a:hover{text-decoration:underline}
+@media(max-width:405px){#map .map-links{grid-template-columns:1fr;gap:4px}#map .map-links a{font-size:14px}}
+</style>
+<section id="map" class="band" aria-labelledby="t-map"><div class="wrap">
+  <h2 id="t-map">兩個住宿點，怎麼移動</h2>
+  <figure class="map-board">
+    <svg viewBox="0 0 460 318" role="group" aria-labelledby="bali-map-title bali-map-description" xmlns="http://www.w3.org/2000/svg">
+      <title id="bali-map-title">峇里島與佩尼達島行程方向圖</title>
+      <desc id="bali-map-description">由南側機場往北到烏布，京打馬尼在烏布北側。換住機場南側金巴蘭後，可往西南看烏魯瓦圖，或搭車到東岸 Sanur 港轉快艇，前往東南方的佩尼達島。</desc>
+      <path class="map-land" d="M0 72l23-8 18-14 43-12 27 1 23-10 44-7 30 4 21-9 39 6 35 11 27 23 31 17 22 22 5 17-8 12-24 6-15 13-13 17-28 11-18 16-17 20-8 18-16 14-15 4-5 9 16 6-4 15-13 9-23 5-30 1-24-7-15-13 7-11 13-6 13 1 5-11-13-12-17-5-14-13-23-11-31-15-14-19-20-14-17-13z"/>
+      <path class="map-islet" d="M345 229l7-5 4 4-2 9-7 4-4-3z M358 235l5-2 3 5-3 6-5-1z"/>
+      <path class="map-land" d="M377 240l12-7 20 6 14 11 14 4 14 12-3 13-13 11-23 1-17-6-13-9-9-13-8-9z"/>
+      <g aria-hidden="true">
+        <path class="map-road" d="M260 69l-15 39-7 29-22 17m0 0-15 35-19 25 10 12 5 32m0 0-23 1-14 11-22 2m59-14 26-22 24-14 6-24"/>
+        <path class="map-ferry" d="M253 198c31 4 80 30 119 52"/>
+        <text class="map-water" x="323" y="211">快艇</text>
+        <path d="M421 51V25m0 0-5 8m5-8 5 8" stroke="var(--mute)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <text class="map-north" x="421" y="67">北</text>
+      </g>
+      <a href="#d23" aria-label="京打馬尼看巴杜爾火山，5 月 23 日行程">
+        <circle cx="260" cy="69" r="14" fill="transparent"/><circle class="map-point" cx="260" cy="69" r="5"/><text class="map-label" x="273" y="76">京打馬尼</text>
+      </a>
+      <a href="#d24" aria-label="烏布住宿三晚，5 月 24 日烏布行程">
+        <circle cx="216" cy="154" r="14" fill="transparent"/><circle class="map-stay" cx="216" cy="154" r="7"/><text class="map-label" x="229" y="159">烏布</text>
+      </a>
+      <a href="#d22" aria-label="峇里島 DPS 機場，5 月 22 日抵達">
+        <circle cx="192" cy="226" r="14" fill="transparent"/><circle class="map-point" cx="192" cy="226" r="5"/><text class="map-label" x="180" y="228" text-anchor="end">DPS 機場</text>
+      </a>
+      <a href="#d25" aria-label="金巴蘭住宿四晚，5 月 25 日換住宿">
+        <circle cx="197" cy="258" r="14" fill="transparent"/><circle class="map-stay" cx="197" cy="258" r="7"/><text class="map-label" x="209" y="275">金巴蘭</text>
+      </a>
+      <a href="#d28" aria-label="烏魯瓦圖斷崖神廟與火舞，5 月 28 日行程">
+        <circle cx="138" cy="272" r="14" fill="transparent"/><circle class="map-point" cx="138" cy="272" r="5"/><text class="map-label" x="124" y="276" text-anchor="end">烏魯瓦圖</text>
+      </a>
+      <a href="#d26" aria-label="Sanur 沙努爾港與佩尼達島，5 月 26 日行程">
+        <circle cx="253" cy="198" r="14" fill="transparent"/><circle class="map-point" cx="253" cy="198" r="5"/><text class="map-label" x="252" y="186">Sanur 港</text>
+        <circle cx="372" cy="250" r="15" fill="transparent"/><circle class="map-point" cx="372" cy="250" r="5"/><text class="map-label" x="408" y="277" text-anchor="middle">佩尼達</text>
+      </a>
+    </svg>
+    <figcaption><span>方向示意，點地名跳到該日</span><span>珊瑚色圓點是住宿地區，海上虛線是船程</span></figcaption>
+  </figure>
+  <div class="map-links" aria-label="行程分區">
+    <a href="#d23">烏布往北看火山 →</a>
+    <a href="#d26">金巴蘭經 Sanur 港搭船 →</a>
+    <a href="#d28">金巴蘭往西南看火舞 →</a>
+  </div>
+</div></section>
+
+<section class="band" id="days" aria-labelledby="t-days"><div class="wrap">
+  <h2 id="t-days">八天速覽</h2>
+  <ul class="overview-list">
+    <li data-day="d22" class="inland"><a href="#d22"><span class="date">5/22<span class="overnight">六 · 烏布</span></span><span><b>抵達峇里島</b><span class="subevent">接機、入住</span></span></a></li>
+    <li data-day="d23" class="inland"><a href="#d23"><span class="date">5/23<span class="overnight">日 · 烏布</span></span><span><b>火山與聖泉寺</b><span class="subevent">梯田視時間短停</span></span></a></li>
+    <li data-day="d24" class="inland"><a href="#d24"><span class="date">5/24<span class="overnight">一 · 烏布</span></span><span><b>猴林與雙人 SPA</b><span class="subevent">山景備用上午</span></span></a></li>
+    <li data-day="d25" class="coast"><a href="#d25"><span class="date">5/25<span class="overnight">二 · 金巴蘭</span></span><span><b>換住宿</b><span class="subevent">灣畔夕陽與海鮮</span></span></a></li>
+    <li data-day="d26" class="coast"><a href="#d26"><span class="date">5/26<span class="overnight">三 · 金巴蘭</span></span><span><b>佩尼達島</b><span class="subevent">在 Sanur 轉快艇</span></span></a></li>
+    <li data-day="d27" class="coast"><a href="#d27"><span class="date">5/27<span class="overnight">四 · 金巴蘭</span></span><span><b>放鬆日</b><span class="subevent">船車確認後才補船</span></span></a></li>
+    <li data-day="d28" class="coast"><a href="#d28"><span class="date">5/28<span class="overnight">五 · 金巴蘭</span></span><span><b>烏魯瓦圖火舞</b><span class="subevent">18:00 場待購票</span></span></a></li>
+    <li data-day="d29" class="coast"><a href="#d29"><span class="date">5/29<span class="overnight">六 · 返台</span></span><span><b>送機</b><span class="subevent">11:45 上車目標</span></span></a></li>
+  </ul>
+  <p class="note" style="margin-top:10px"><span class="tag ok">已核</span> 目前有官方或業者資訊　<span class="tag est">估</span> 排程或費用估算　<span class="tag chk">待重查</span> 2027/5 前確認</p>
+</div></section>
+
 
 <style>
 .flow{display:grid;gap:0;justify-items:center;text-align:center;margin:12px 0}
@@ -138,63 +234,7 @@ section.band{padding:28px 0 8px}
 .out b{color:var(--teal)}.out.x b{color:var(--coral)}
 .flow .tall{align-self:stretch}
 </style>
-<section class="band" id="flow" aria-labelledby="t-flow"><div class="wrap">
-  <h2 id="t-flow">佩尼達與 Kecak 分開，不互相牽動</h2>
-  <div class="flow" role="group" aria-label="佩尼達與 Kecak 決策流程">
-    <div class="nd main"><b>5/26（三）佩尼達主日</b>Golden Queen 08:30 去、15:30 回為例</div>
-    <div class="dn"></div>
-    <div class="nd q">5/26 停航？</div>
-    <div class="sp"></div>
-    <div class="br">
-      <div><span class="lb">否，照常出船</span><div class="nd"><b>5/27 放鬆日</b>睡飽、泳池、海灘；只選一個主題，不跨區</div></div>
-      <div><span class="lb y">是，停航</span><div class="nd"><b>5/27 補船條件</b>去回船位、兩邊接送、島上包車<strong>都已書面確認</strong>；兩人自定最晚 5/26 17:00–18:00 決定</div>
-        <div class="out"><b>都符合</b> → 5/27 補去佩尼達；15:30 船 16:15 到 Sanur，距起飛約 47 小時</div>
-        <div class="out x"><b>不符合／5/27 也停航</b> → 這趟不去佩尼達，留在本島放鬆</div>
-      </div>
-    </div>
-    <div class="mg"></div>
-    <div class="dn"></div>
-    <div class="nd fix"><b>5/28（五）18:00 Kecak 固定</b>事先買好票；上午放鬆，這天不搭船</div>
-    <div class="dn"></div>
-    <div class="nd"><b>5/29（六）只送機</b>11:45 上車，CI772 15:55</div>
-  </div>
-  <div class="warn"><b>例外：</b>5/26 已經上島、回程停航 → 5/27 只負責平安回本島、休息，不再補行程。去程有開，但兩人因回程海況或身體狀況自己取消 → 停航的優惠條件可能不適用，5/27 補不補船看另外的書面條款。</div>
 
-  <h3>為什麼 5/28 不能當佩尼達備用日</h3>
-  <p>Golden Queen 快艇條款 <span class="tag ok">已核</span></p>
-  <ul>
-    <li>開船前 1 小時開始報到、30 分鐘前截止，遲到不能上船也不退款</li>
-    <li>0–3 天前取消不退款；改期要 2 天前申請且視座位而定</li>
-    <li>因天候、營運、安全或港務命令取消或延後時，住宿、銜接機票、替代交通等額外損失由旅客自行負擔</li>
-    <li>原船票和沒用到的套裝項目能退多少，要由實際收款的業者書面回答</li>
-    <li>業者建議船程之後至少留 24 小時，再接後續交通</li>
-  </ul>
-  <p>5/28 搭 15:30 的船，16:15 才回到 Sanur，距離 5/29 15:55 的國際航班不到 24 小時。</p>
-
-  <h3>佩尼達「改到隔天」必須是特別條款</h3>
-  <p>一般改期要 2 天前申請，所以 5/26 當天停航、要改到 5/27，一般條款做不到。要業者書面寫明：</p>
-  <ul>
-    <li>5/26 正式停航時，能否<strong>保證</strong>保留 5/27 兩人的來回船位、金巴蘭接送和島上包車</li>
-    <li>多久會給答覆</li>
-    <li>沒有位子時怎麼退款</li>
-  </ul>
-  <p class="note">業者如果只回「有位就可以改」，那只是候補，不是保證。</p>
-
-  <h3>Kecak 購票方式</h3>
-  <p>出發前幾週，向官方 WhatsApp 或平台（例如 Klook 標明 18:00 的商品）買 <strong>5/28 18:00 場兩張</strong>。</p>
-  <ul>
-    <li>Admin 1：<a href="tel:+6281339679799" class="nw">+62 813-3967-9799</a>，負責週一、三、五、六；<strong>5/28 是週五，找這位</strong></li>
-    <li>Admin 2：<a href="tel:+6281235751279" class="nw">+62 812-3575-1279</a>，負責週二、四、日</li>
-  </ul>
-  <p>拿到對方「已保留 2 張」的書面回覆或有效票券，才算訂好。要確認：</p>
-  <ul>
-    <li>票上是不是寫 18:00（不會被自動改到 19:00）</li>
-    <li>換票地點與換票時間</li>
-    <li>官網已註明 Kecak 票 IDR 150k 不含寺廟門票與停車，寺廟門票另付 IDR 60k（外國成人）；若在第三方平台買，要確認該商品包含哪些項目</li>
-    <li>下雨停演怎麼處理</li>
-  </ul>
-  <p class="note">平台的子商品條款各不相同，購買前要看清楚；官網付款通常只收現金。</p>
-</div></section>
 
 <style>
 .day{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:0 0 18px;overflow:hidden;scroll-margin-top:12px}
@@ -227,168 +267,390 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 </style>
 <section class="band" aria-label="每日執行表"><div class="wrap">
 
-<article class="day u" id="d22" aria-labelledby="t22">
-  <div class="dh"><div class="dd">5/22<small>週六</small></div><h2 id="t22">抵達 → 烏布：接機、入住、吃飯、休息</h2><div class="base"><span>住烏布</span><span>接機</span></div></div>
+<article class="day u" id="d22" aria-labelledby="date-22 t22">
+  <div class="dh"><div class="dd" id="date-22">5/22<small>週六</small></div><h2 id="t22">抵達 → 烏布：接機、入住、吃飯、休息</h2><div class="base"><span>住烏布</span><span>接機</span></div></div>
   <ol class="tl">
     <li><span class="t">09:10</span><span class="i">CI771 桃園 T1 起飛</span></li>
     <li><span class="t">14:35</span><span class="i">落地 DPS 國際航廈</span></li>
     <li><span class="t">15:35–16:35</span><span class="i">目標見到司機</span></li>
-    <li class="k"><span class="t">17:00</span><span class="i">最遲切換點（見下方）</span></li>
+    <li class="k"><span class="t">17:00</span><span class="i">仍未接上車就通知飯店晚到。若已出關且原司機失聯，先聯絡車行，再到 GrabCar Lounge 候車</span></li>
     <li><span class="t">17:15–20:00</span><span class="i">預計入住烏布（5/22 緊接在印尼連假 5/17–5/20 之後，當地觀光人潮與車流可能較多）</span></li>
     <li><span class="t">晚上</span><span class="i">吃飯、休息；先問飯店 5/23 能不能準備早餐盒（07:00 就要出發）。查 5/23、5/24 山區預報與火山警戒</span></li>
   </ol>
-  <details><summary>最遲切換</summary><div class="dc">17:00 還在等行李或還沒跟司機會合 → 通知飯店會晚到，晚餐改在飯店吃或叫外送。GrabCar Lounge 當備案。</div></details>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=International+Arrivals+I+Gusti+Ngurah+Rai+International+Airport+Bali" target="_blank" rel="noopener noreferrer">DPS 國際航廈到達區</a><a href="https://www.grab.com/global/airport-rides/i-gusti-ngurah-rai-international-airport/" target="_blank" rel="noopener noreferrer">Grab 機場上車指引</a><a href="#order-arrival">接機訂單</a><a href="#order-ubud-hotel">烏布飯店</a></div></div>
+  <details><summary>最遲切換</summary><div class="dc">17:00 若仍在行李轉盤，先傳訊給司機與飯店。若已出關但司機失聯，聯絡預約車行並確認原單狀態，再用機場 GrabCar Lounge。晚餐改飯店或外送。</div></details>
   <details><summary>車程</summary><div class="dc">機場 → 烏布抓 90–150 分鐘，再加上飯店巷道與辦入住的時間。</div></details>
   <details><summary>第一個可刪</summary><div class="dc">任何固定時間的外出晚餐。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>接機：確認司機姓名、集合點地圖定位、等待規則、班機延誤的處理</li><li>e-VOA、All Indonesia 入境卡、Love Bali 觀光稅的 QR 都要存離線版</li></ul></div></details>
+  <details><summary>訂單與門票</summary><div class="dc"><ul><li>接機待填：到達層出口／集合點、車行 WhatsApp、司機與車牌、航班延誤等待規則。烏布飯店待填：全名、印尼文地址、大廳定位、夜間櫃檯電話。</li><li>e-VOA、All Indonesia 入境卡、Love Bali 觀光稅的 QR 都要存離線版</li></ul></div></details>
   <details><summary>雨天替代 / 備案</summary><div class="dc">在飯店吃，或叫外送。</div></details>
 </article>
 
-<article class="day u" id="d23" aria-labelledby="t23">
-  <div class="dh"><div class="dd">5/23<small>週日</small></div><h2 id="t23">北線：火山優先 → 聖泉寺 →（梯田短停）</h2><div class="base"><span>住烏布</span><span>包車</span></div></div>
+<article class="day u" id="d23" aria-labelledby="date-23 t23">
+  <div class="dh"><div class="dd" id="date-23">5/23<small>週日</small></div><h2 id="t23">北線：火山優先 → 聖泉寺 →（梯田短停）</h2><div class="base"><span>住烏布</span><span>包車</span></div></div>
   <ol class="tl">
     <li class="k"><span class="t">06:30–06:45</span><span class="i">看預報、問司機和餐廳當下看不看得到山，決定 A 或 B</span></li>
     <li><span class="t">07:00–07:15</span><span class="i">出發</span></li>
     <li><span class="t">08:00–08:45</span><span class="i">抵達 Penelokan 景觀餐廳：早午餐、看火山、拍照，約 60–75 分鐘</span></li>
     <li class="k"><span class="t">09:45–10:00</span><span class="i">遇霧也在這時離開（等待算在吃飯時間內）</span></li>
     <li><span class="t">上午</span><span class="i">聖泉寺 Tirta Empul（08:00–18:00、成人 IDR 75,000<span class="tag ok">已核：印尼觀光部</span>）：只參觀 60–75 分鐘；要淨身 1.5–2.5 小時，先問現場人員流程</span></li>
-    <li class="k"><span class="t">11:45</span><span class="i">聖泉寺 11:45 以後才進場或決定淨身 → 梯田不去或只看高處</span></li>
+    <li class="k"><span class="t">11:45</span><span class="i">方案 A 若 11:45 後才進聖泉寺或決定淨身，先刪梯田</span></li>
     <li><span class="t">之後</span><span class="i">Ceking 梯田最多短停 20–45 分鐘</span></li>
     <li><span class="t">13:30–15:00</span><span class="i">只參觀的話回到飯店；有淨身更晚，之後留時間休息</span></li>
     <li><span class="t">19:30</span><span class="i">可選：烏布皇宮黎貢舞（週日），約 IDR 100k/人（現行資料，當地再確認）</span></li>
   </ol>
   <div class="pt">
-    <div class="alt"><b>A</b>：照原計畫先上火山　<b>B</b>：今天只去聖泉寺加梯田，火山移到 5/24 上午</div>
+    <div class="alt"><b>A｜能見度與道路條件適合</b>　先上 Penelokan 看火山，再去聖泉寺。<br><b>B｜山區濃霧、雷雨或管制</b>　若烏布北側路況安全，早上先到 Ceking（德格拉朗梯田的一區）短停，再去聖泉寺。請司機確認 5/24 上午補火山的車；若兩天皆不宜上山，改室內行程。</div>
     <p class="note">餐廳候選：AKASA（Jl. Raya Penelokan 777）、Montana Del Cafe。要確認開店時間、能否訂景觀位、低消 <span class="tag chk">待重查</span></p>
   </div>
-  <details><summary>最遲切換</summary><div class="dc"><ul><li>06:30–06:45 決定 A 或 B</li><li>到山上遇霧：等待時間算在吃飯時間內，09:45–10:00 就離開</li><li>聖泉寺若 11:45 以後才進場，或決定要淨身，梯田就不去或只看高處</li></ul></div></details>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Penelokan+Panoramic+Viewpoint+Kintamani+Bali" target="_blank" rel="noopener noreferrer">Penelokan 觀景點</a><a href="https://www.google.com/maps/search/?api=1&amp;query=AKASA+Specialty+Coffee+Kintamani+Bali" target="_blank" rel="noopener noreferrer">AKASA 咖啡</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Pura+Tirta+Empul+Tampaksiring+Bali" target="_blank" rel="noopener noreferrer">聖泉寺</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Ceking+Rice+Terrace+Tegallalang+Bali" target="_blank" rel="noopener noreferrer">Ceking 梯田</a><a href="#order-ubud-driver">北線車</a></div></div>
+  <details><summary>最遲切換</summary><div class="dc"><ul><li>06:30–06:45 決定 A 或 B</li><li>到山上遇霧：等待時間算在吃飯時間內，09:45–10:00 就離開</li><li>方案 A 若聖泉寺 11:45 後才進場或決定淨身，優先刪梯田；方案 B 前往梯田前看當地雨勢</li></ul></div></details>
   <details><summary>車程 <span class="tag est">估</span></summary><div class="dc"><ul><li>飯店 → Penelokan：60–90 分鐘</li><li>Penelokan → 聖泉寺：35–60 分鐘</li><li>聖泉寺 → Ceking 梯田：25–45 分鐘</li><li>梯田 → 飯店：25–50 分鐘</li></ul></div></details>
   <details><summary>第一個可刪</summary><div class="dc"><ul><li>第二個觀景點、地質博物館</li><li>梯田長步道（梯田最多短停 20–45 分鐘）</li></ul></div></details>
   <details><summary>訂單與門票</summary><div class="dc"><ul><li>包車同時詢「全日 10 小時」與「拆成 5/23 半日加 5/24 上午」兩種報價</li><li>問京打馬尼跨區加價、停車費、改期規則</li><li>京打馬尼外國成人入場費約 IDR 50,000 <span class="tag chk">待重查</span></li><li>早午餐兩人約 IDR 300k–500k <span class="tag est">估</span></li></ul></div></details>
   <details><summary>雨天替代 / 備案</summary><div class="dc"><ul><li>山區小雨、路況安全 → 巴杜爾地質博物館（現列週日 08:00–14:00）</li><li>濃霧或雷雨 → 不上山，改去烏布的 ARMA 美術館、面具與偶戲博物館、SPA</li></ul></div></details>
 </article>
 
-<article class="day u" id="d24" aria-labelledby="t24">
-  <div class="dh"><div class="dd">5/24<small>週一</small></div><h2 id="t24">烏布慢活日（或補火山上午）</h2><div class="base"><span>住烏布</span><span>走路＋Grab</span></div></div>
+<article class="day u" id="d24" aria-labelledby="date-24 t24">
+  <div class="dh"><div class="dd" id="date-24">5/24<small>週一</small></div><h2 id="t24">烏布慢活日（或補火山上午）</h2><div class="base"><span>住烏布</span><span>走路＋Grab</span></div></div>
   <ol class="tl">
     <li><span class="t">09:00</span><span class="i">聖猴森林（09:00–18:00、17:00 停止售票、成人 IDR 130,000 <span class="tag ok">已核</span>）</span></li>
     <li><span class="t">10:15–10:30</span><span class="i">離開聖猴森林</span></li>
     <li><span class="t">11:30</span><span class="i">午餐 → 午睡</span></li>
     <li><span class="t">14:15–14:30</span><span class="i">Karsa 版：從 Campuhan 步道入口走 25–40 分鐘到店</span></li>
-    <li class="k"><span class="t">15:30</span><span class="i">雙人 SPA 開始（固定不動）。Karsa 回程用店家接駁或到 Green Tara 叫車；或市區 SPA 15:30–17:00，不走步道</span></li>
+    <li class="k"><span class="t">15:30</span><span class="i">雙人 SPA 預定開始。Karsa 回程用店家接駁或到 Green Tara 叫車；選市區 SPA 就省步道</span></li>
   </ol>
   <div class="pt"><div class="alt"><b>補火山版</b>：07:00–07:30 出發，09:45–10:00 從山上離開，11:00–12:00 回飯店；聖猴森林改到 5/25 早上，或直接不去。只排上午、午前回到烏布，先刪步道或聖猴森林。</div></div>
-  <details><summary>最遲切換</summary><div class="dc">5/23 晚上確認 5/24 的車與 SPA 時段。</div></details>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sacred+Monkey+Forest+Sanctuary+Ubud+Bali" target="_blank" rel="noopener noreferrer">聖猴森林</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Campuhan+Ridge+Walk+Start+Ubud+Bali" target="_blank" rel="noopener noreferrer">Campuhan 步道入口</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Karsa+Spa+Bangkiang+Sidem+Ubud+Bali" target="_blank" rel="noopener noreferrer">Karsa SPA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Tara+Spa+Ubud+Bangkiang+Sidem+Bali" target="_blank" rel="noopener noreferrer">Green Tara 叫車會合區</a><a href="#order-spa">SPA 訂單</a></div></div>
+  <details><summary>最遲切換</summary><div class="dc">5/22 15:30 是 Karsa 這個假設時段的退訂金期限。車班或 SPA 要改時，以業者書面條款為準。若補火山，5/23 晚確認車、5/24 出門前確認山區能見度。到 14:45 還沒到 Campuhan 步道入口或步道濕滑，改搭車到 SPA。</div></details>
   <details><summary>車程</summary><div class="dc">市區步行或短程車 10–30 分鐘；補火山的話往返各 60–90 分鐘。</div></details>
   <details><summary>第一個可刪</summary><div class="dc">Campuhan 步道。</div></details>
   <details><summary>訂單與門票</summary><div class="dc"><ul><li>Karsa 峇里按摩 60 分鐘 IDR 240k、90 分鐘 IDR 350k，另加 15% 稅與服務費 <span class="tag ok">已核</span>；兩人 90 分鐘約 IDR 805k</li><li>Karsa 官網寫的 48 小時是「退訂金」期限（5/24 15:30 的預約，期限是 5/22 15:30）；能不能免費改時段要另外問</li></ul></div></details>
   <details><summary>雨天替代 / 備案</summary><div class="dc">博物館、室內 SPA、上半日烹飪課（含市場，取代聖猴森林）。</div></details>
 </article>
 
-<article class="day j" id="d25" aria-labelledby="t25">
-  <div class="dh"><div class="dd">5/25<small>週二</small></div><h2 id="t25">搬到金巴蘭＋夕陽海鮮</h2><div class="base"><span>住金巴蘭</span><span>點對點</span></div></div>
+<article class="day j" id="d25" aria-labelledby="date-25 t25">
+  <div class="dh"><div class="dd" id="date-25">5/25<small>週二</small></div><h2 id="t25">搬到金巴蘭＋夕陽海鮮</h2><div class="base"><span>住金巴蘭</span><span>點對點</span></div></div>
   <ol class="tl">
     <li><span class="t">早上</span><span class="i">吃早餐、散步或在飯店休息</span></li>
-    <li class="k"><span class="t">11:00–11:30</span><span class="i">退房上車</span></li>
+    <li class="k"><span class="t">11:00–11:30</span><span class="i">退房上車；若 11:30 還沒離開或預估 15:30 後才到，就直達金巴蘭</span></li>
     <li><span class="t">14:00–16:00</span><span class="i">預計入住金巴蘭</span></li>
     <li><span class="t">17:00–17:30</span><span class="i">到 Muaya 段或飯店沙灘</span></li>
     <li><span class="t">18:06–18:08</span><span class="i">看夕陽 <span class="tag est">估</span>、吃海鮮晚餐</span></li>
-    <li><span class="t">晚上</span><span class="i">查 5/26 的 BMKG 巴東海峽與兩端港口預報，問業者是否照常出船</span></li>
+    <li><span class="t">晚上</span><span class="i">向佩尼達業者取得兩段船票、櫃檯定位、隔天首段司機電話；查去程與回程海況，可請飯店準備早餐盒</span></li>
   </ol>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pantai+Muaya+Jimbaran+Seafood+Bali" target="_blank" rel="noopener noreferrer">Muaya 海灘海鮮區</a><a href="#order-transfer">轉宿接送</a><a href="#order-jimbaran-hotel">金巴蘭飯店</a></div></div>
   <details><summary>最遲切換</summary><div class="dc">11:30 還沒離開烏布，或預估 15:30 以後才到金巴蘭 → 途中不停，直接開到飯店。</div></details>
   <details><summary>車程</summary><div class="dc">直達 1.5–2.5 小時；途中停一站另加 45–75 分鐘。</div></details>
   <details><summary>第一個可刪</summary><div class="dc">途中的 Celuk 銀飾村或 Tegenungan 瀑布。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>點對點接送</li><li>海鮮餐廳訂位，問清楚：沙灘桌要不要另外收費或有沒有低消；下雨移到哪裡；海鮮是每 100g 還是每公斤計價、有沒有烹調費、稅加服務費</li><li>兩人不點龍蝦約 IDR 350k–700k <span class="tag est">估</span></li></ul></div></details>
+  <details><summary>訂單與門票</summary><div class="dc"><ul><li>點對點待填：兩間飯店的入口定位、司機與車牌、退房時間、送達預估與停靠費。</li><li>海鮮餐廳訂位，問清楚：沙灘桌要不要另外收費或有沒有低消；下雨移到哪裡；海鮮是每 100g 還是每公斤計價、有沒有烹調費、稅加服務費</li><li>兩人不點龍蝦約 IDR 350k–700k <span class="tag est">估</span></li></ul></div></details>
   <details><summary>雨天替代 / 備案</summary><div class="dc">在飯店餐廳或室內海鮮餐廳吃。</div></details>
 </article>
 
-<article class="day j" id="d26" aria-labelledby="t26">
-  <div class="dh"><div class="dd">5/26<small>週三</small></div><h2 id="t26">佩尼達西線（主日）</h2><div class="base"><span>住金巴蘭</span><span>佩尼達套裝</span></div></div>
+<article class="day j" id="d26" aria-labelledby="date-26 t26">
+  <div class="dh"><div class="dd" id="date-26">5/26<small>週三</small></div><h2 id="t26">佩尼達西線（主日）</h2><div class="base"><span>住金巴蘭</span><span>佩尼達套裝</span></div></div>
   <p class="note" style="padding:10px 16px 0;margin:0">以 Golden Queen 08:30 去、15:30 回為例倒推；其他業者要依該家規則重算，並請業者寫進訂單。</p>
   <ol class="tl">
-    <li class="k"><span class="t">05:50–05:55</span><span class="i">從金巴蘭出發（路程 65 分、走到櫃台 20 分、緩衝 10 分）；若改搭 07:30 的船，約 04:55 出發</span></li>
+    <li class="k"><span class="t">05:50–05:55</span><span class="i">從金巴蘭出發（路程 65 分、走到櫃台 20 分、緩衝 10 分）；若改搭 07:30 的船，約 04:50–04:55 出發</span></li>
     <li><span class="t">07:30</span><span class="i">報到（08:00 截止）</span></li>
     <li><span class="t">08:30</span><span class="i">開船</span></li>
     <li><span class="t">09:20</span><span class="i">到島上</span></li>
     <li><span class="t">10:20–10:55</span><span class="i">到 Kelingking</span></li>
-    <li><span class="t">之後</span><span class="i">Broken Beach 與 Angel's Billabong；午餐選回港路線上、出餐快的店，或直接外帶</span></li>
-    <li class="k"><span class="t">12:45</span><span class="i">上車回港（回港預估 75 分鐘，多留 10 分鐘應付塞車）</span></li>
-    <li><span class="t">14:10–14:20</span><span class="i">到港；14:30 報到（15:00 是報到截止，不是抵達時間）</span></li>
+    <li><span class="t">11:20</span><span class="i">還沒離開 Kelingking 就重算時間。路況順才去 Broken Beach 與天使浴池，趕不及就刪第二站、午餐外帶</span></li>
+    <li class="k"><span class="t">12:45</span><span class="i">最遲已上車回港。按 75 分車程加 10 分緩衝倒推，塞車就更早走</span></li>
+    <li class="k"><span class="t">14:10</span><span class="i">最遲在港區下車，留 20 分走到櫃檯，14:30 報到開放。<strong>15:00 關櫃</strong></span></li>
     <li><span class="t">15:30</span><span class="i">開船 → 16:15 抵 Sanur</span></li>
     <li><span class="t">17:30–18:45</span><span class="i">回到飯店</span></li>
   </ol>
   <div class="pt">
     <div class="warn"><b>安全：</b>Kelingking <strong>只在護欄內觀景</strong>，不下切、不越欄（2026/9 有外國遊客在此墜崖死亡）。Broken Beach 與 Angel's Billabong 只在岸上看，<strong>天使浴池禁止下水</strong>。</div>
-    <p class="note">停航怎麼走，見 <a href="#flow">決策流程</a>。</p>
+    <p class="note">上車前請業者確認去、回兩個時段。港務停航或去回任一段有疑慮，留在本島。<a href="#flow">停航與改期</a>　·　<a href="https://maritim.bmkg.go.id/cuaca/perairan/selat-badung" target="_blank" rel="noopener noreferrer">巴東海峽</a>　·　<a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur" target="_blank" rel="noopener noreferrer">Sanur 港預報</a>　·　<a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida" target="_blank" rel="noopener noreferrer">佩尼達港預報</a></p>
   </div>
-  <details><summary>最遲切換</summary><div class="dc"><ul><li>上船前確認去程、回程的海況都可以</li><li>上島後 10:00 還沒開車，或 11:20 還沒離開 Kelingking → 請島上司機重新估算第二站和回港時間</li><li>12:15–12:30 決定第二站要不要縮短、午餐要不要外帶</li><li>回港車程預估 75 分鐘的話，12:45 就上車（多留 10 分鐘）</li><li>14:10–14:20 到港、14:30 報到；15:00 是報到截止時間</li></ul></div></details>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pelabuhan+Sanur+Matahari+Terbit+Bali" target="_blank" rel="noopener noreferrer">Sanur 港區參考</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Kelingking+Beach+Viewpoint+Nusa+Penida+Bali" target="_blank" rel="noopener noreferrer">Kelingking 觀景區</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Broken+Beach+Angel+Billabong+Nusa+Penida+Bali" target="_blank" rel="noopener noreferrer">Broken Beach／天使浴池</a><a href="#order-sanur">去程櫃檯</a><a href="#order-penida">回程櫃檯</a><a href="#order-backup">補船候補</a></div></div>
+  <details><summary>最遲切換</summary><div class="dc"><ul><li>上船前確認去程、回程的海況都可以</li><li>上島後 10:00 還沒開車，或 11:20 還沒離開 Kelingking → 請島上司機重新估算第二站和回港時間</li><li>12:15–12:30 決定是否縮短或刪去 Broken Beach／天使浴池，午餐可外帶。12:45 前已上車。</li><li>14:10 港區下車、14:30 櫃檯開始受理，15:00 關櫃。只適用本例船班，其他按船票倒推。</li></ul></div></details>
   <details><summary>車程 <span class="tag est">估</span></summary><div class="dc"><ul><li>金巴蘭 → Sanur 40–65 分鐘，船 30–50 分鐘</li><li>港口 → Kelingking 45–70 分鐘；Kelingking → Broken Beach 20–40 分鐘；回港 45–75 分鐘</li><li>15:30 開船 → 16:15 抵 Sanur → 回金巴蘭 60–100 分鐘 → 17:30–18:45 回到飯店</li></ul></div></details>
   <details><summary>第一個可刪</summary><div class="dc">Crystal Bay（預設不去）；時間再不夠就刪 Broken Beach。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>只買一張「去回程都確定」的套裝，含金巴蘭接送與島上私人包車</li><li>回程船班：15:30（最好）或最晚 16:30 前的班次；不要 17:00 末班</li><li>合約寫清楚：5/26 停航時能否改到 5/27；自己取消、港務停航、去程搭了但回程停航這三種情況的退款規則</li><li>島費：2026/9/1 起外國成人 IDR 25,000，列名景點各另收 IDR 25,000 <span class="tag ok">已核：縣政府公告</span>；兩人約 IDR 150k <span class="tag est">估</span></li><li>問業者哪些費用已包含、能不能刷外國信用卡</li></ul></div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc"><ul><li>本島天氣好 → Sanur 海濱散步、吃午餐，或留在金巴蘭</li><li>全區下雨 → Museum Pasifika、SPA、烹飪課</li><li>已經上島、回程停航 → 聽港務與業者安排，保留證明，通知飯店與保險公司</li><li><strong>一收到停航通知就啟動 5/27 備案，不要等到晚上</strong></li><li>兩人自定最晚決定時間：5/26 17:00–18:00（合約規定更早的話照合約）；到時還沒拿到 5/27 的去回船票、兩邊接送與島上包車的確認 → 5/27 就留在本島</li><li>去程有開，但因回程海況或身體狀況自己取消 → 停航優惠條件可能不適用，5/27 補不補船看另外的書面條款</li><li>5/26 已經上島、回程停航 → 5/27 只負責平安回本島、休息，不再補行程</li></ul></div></details>
+  <details><summary>訂單與門票</summary><div class="dc"><ul><li>只下訂一筆套裝，確認兩人的去回船票、金巴蘭接送與島上私人包車</li><li>回程船班：15:30 優先，最晚接受 16:30 開船</li><li>合約寫清楚：5/26 停航時能否改到 5/27；自己取消、港務停航、去程搭了但回程停航這三種情況的退款規則</li><li>島費：2026/9/1 起外國成人 IDR 25,000，列名景點各另收 IDR 25,000 <span class="tag ok">已核：縣政府公告</span>；兩人約 IDR 150k <span class="tag est">估</span></li><li>問業者哪些費用已包含、能不能刷外國信用卡。訂單待填：兩段船公司、各自碼頭和櫃檯定位、兩張票與報到截止、本島回程上車點、島上司機電話、證件要求。憑證與集合點截圖存兩支手機。</li></ul></div></details>
+  <details><summary>雨天替代 / 備案</summary><div class="dc"><ul><li>本島天氣好 → Sanur 海濱散步、吃午餐，或留在金巴蘭</li><li>全區下雨 → Museum Pasifika、SPA、烹飪課</li><li>已經上島、回程停航 → 聽港務與業者安排，保留證明，通知飯店與保險公司</li><li><strong>一收到停航通知就啟動 5/27 備案，不要等到晚上</strong></li><li>5/26 最晚 17:00（合約更早就從其規定）。5/27 雙向船票、本島往返接送與島車仍未書面確認，就留在本島</li><li>去程有開，但因回程海況或身體狀況自己取消 → 停航優惠條件可能不適用，5/27 補不補船看另外的書面條款</li><li>5/26 已經上島、回程停航 → 5/27 只負責平安回本島、休息，不再補行程</li></ul></div></details>
 </article>
 
-<article class="day j" id="d27" aria-labelledby="t27">
-  <div class="dh"><div class="dd">5/27<small>週四</small></div><h2 id="t27">放鬆日｜有條件才補佩尼達</h2><div class="base"><span>住金巴蘭</span><span>Grab</span></div></div>
+<article class="day j" id="d27" aria-labelledby="date-27 t27">
+  <div class="dh"><div class="dd" id="date-27">5/27<small>週四</small></div><h2 id="t27">放鬆日｜有條件才補佩尼達</h2><div class="base"><span>住金巴蘭</span><span>步行／Grab，補船由套裝接送</span></div></div>
   <ol class="tl">
     <li><span class="t">預設</span><span class="i">睡飽，飯店泳池、海灘散步；只選一個主題，不跨區</span></li>
-    <li><span class="t">08:00–09:00</span><span class="i">可選：短暫逛 Kedonganan 魚市，或做一次飯店 SPA</span></li>
+    <li><span class="t">可選</span><span class="i">魚市適合早上 08:00–09:00 短逛。想睡飽就留飯店，SPA 依預約時段</span></li>
   </ol>
   <div class="pt">
-    <div class="alt"><b>補船版</b>：只有 5/26 停航，<strong>而且</strong> 5/27 的去回船位、接送、島上包車都已書面確認時才去。依新船班倒推時間，不要假設跟 5/26 同一班；出發前再看一次兩端港口海況，回程沒把握就放棄。5/27 15:30 開的船 16:15 到 Sanur，距 5/29 起飛約 47 小時。補船時由佩尼達套裝負責接送。</div>
+    <div class="alt"><b>補船版</b>：5/26 港務或船公司停航時啟動。若是自行取消，按已確認的個別條款。5/27 的雙向船票、本島接送與島車須全數書面確認。看新船票的櫃檯和報到截止，重新倒推出發時間。當晨再查去回海況，兩段均有把握才出門。5/27 15:30 開的船 16:15 到 Sanur，距 5/29 起飛 47 小時 40 分。補船時由佩尼達套裝負責接送。</div>
     <p>5/27 也停航 → 這趟不去佩尼達，留在本島。這天不預付海灘俱樂部。</p>
   </div>
-  <details><summary>最遲切換</summary><div class="dc">5/26 17:00–18:00 還沒拿到 5/27 去回船票、兩邊接送與島上包車的確認 → 留在本島（見 5/26）。</div></details>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pasar+Ikan+Kedonganan+Bali" target="_blank" rel="noopener noreferrer">Kedonganan 魚市</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+Pasifika+Nusa+Dua+Bali" target="_blank" rel="noopener noreferrer">巴西菲卡博物館</a><a href="#order-backup">補船候補</a></div></div>
+  <details><summary>最遲切換</summary><div class="dc">5/26 最晚 17:00（合約更早就從其規定）確認 5/27 雙向船票、本島接送與島車。逾時還沒確認，或當晨回程海況仍存疑，就留在本島。</div></details>
   <details><summary>車程</summary><div class="dc">預設 Grab；補船版依新船班倒推時間，不要假設跟 5/26 同一班。</div></details>
   <details><summary>第一個可刪</summary><div class="dc">補船時先刪第二站；留在本島時先刪需要跨區的活動。</div></details>
   <details><summary>訂單與門票</summary><div class="dc">不預付海灘俱樂部。補船需 5/27 去回船票、兩邊接送、島上包車的書面確認。</div></details>
   <details><summary>雨天替代 / 備案</summary><div class="dc">飯店 SPA、Museum Pasifika。</div></details>
 </article>
 
-<article class="day j" id="d28" aria-labelledby="t28">
-  <div class="dh"><div class="dd">5/28<small>週五</small></div><h2 id="t28">上午放鬆，下午烏魯瓦圖＋18:00 Kecak</h2><div class="base"><span>住金巴蘭</span><span>包車 6–8 小時</span><span>不搭船</span></div></div>
+<article class="day j" id="d28" aria-labelledby="date-28 t28">
+  <div class="dh"><div class="dd" id="date-28">5/28<small>週五</small></div><h2 id="t28">上午放鬆，下午烏魯瓦圖＋18:00 Kecak</h2><div class="base"><span>住金巴蘭</span><span>包車 7–8 小時</span><span>不搭船</span></div></div>
   <ol class="tl">
     <li><span class="t">上午</span><span class="i">待在飯店</span></li>
     <li class="k"><span class="t">14:00–14:15</span><span class="i">從飯店出發（包車從 14:00 起算）</span></li>
     <li><span class="t">15:45 前</span><span class="i">到寺廟區；斷崖神廟 07:00–19:00、外國成人 IDR 60,000</span></li>
-    <li class="k"><span class="t">16:15</span><span class="i">還沒進場 → 依票上的換票時間先換票，再決定崖邊步道走多少</span></li>
+    <li class="k"><span class="t">16:15</span><span class="i">還沒進場 → 先找換票處，依票券時段處理換票，崖邊步道先縮短</span></li>
     <li><span class="t">17:00–17:20</span><span class="i">入座</span></li>
     <li class="k"><span class="t">18:00</span><span class="i">Kecak 火舞（IDR 150,000）<span class="tag ok">已核：官網</span></span></li>
-    <li><span class="t">約 20:00</span><span class="i">包車從 14:00 起算，6 小時約到此；要在附近吃晚餐就包 7–8 小時，或事先談好超時費</span></li>
+    <li><span class="t">約 19:00</span><span class="i">散場，依約定停車區上原車。晚餐可回金巴蘭再吃，回程較慢時可能 20:30 後才到</span></li>
     <li><span class="t">回飯店</span><span class="i">打包</span></li>
   </ol>
   <div class="pt">
     <p>官網已註明 Kecak 票不含寺廟門票與停車，寺廟門票另付 IDR 60k（外國成人）；兩人合計 IDR 420k，停車另計。若在第三方平台買，要確認該商品包含哪些項目，不要重複買。</p>
     <div class="warn"><b>猴子：</b>眼鏡固定好或收起來，手機用雙手拿穩，包包拉鍊拉好。</div>
-    <p class="note">晚餐：要在附近吃就包 7–8 小時，或先談好超時費；或進寺前先吃一頓晚一點的午餐，回飯店再簡單吃。這天不搭船，下午也不再另買海灘俱樂部門票。</p>
+    <p class="note">選 14:00 起算的 7 小時車到 21:00，直接回金巴蘭。要在烏魯瓦圖附近晚餐，安排到 22:00 或先談好加時。6 小時車只適合已書面確認可延至返抵飯店的情況。</p>
   </div>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Uluwatu+Temple+Main+Entrance+Pecatu+Bali" target="_blank" rel="noopener noreferrer">烏魯瓦圖斷崖神廟入口</a><a href="https://uluwatutemple.id/uluwatu-kecak-dance" target="_blank" rel="noopener noreferrer">官方火舞票務</a><a href="#order-kecak">換票與上車點</a><a href="https://wa.me/6281339679799" target="_blank" rel="noopener noreferrer">週一三五六 WhatsApp</a><a href="https://wa.me/6281235751279" target="_blank" rel="noopener noreferrer">週二四日 WhatsApp</a></div></div>
   <details><summary>最遲切換</summary><div class="dc"><ul><li>16:15 還沒進場 → 依票上寫的換票時間先處理換票，再決定崖邊步道走多少</li><li>平台票的換票時間以票上寫的為準（有些平台 17:00 才開始換）</li><li>17:00–17:20 入座</li></ul></div></details>
   <details><summary>車程</summary><div class="dc">飯店 → 寺廟含停車 45–90 分鐘；散場後回程也抓 45–90 分鐘。</div></details>
   <details><summary>第一個可刪</summary><div class="dc">較遠的崖邊步道、跨區晚餐。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>Kecak 5/28 18:00 兩張，出發前幾週先買（購票方式與確認事項見 <a href="#flow">決策</a>）</li><li>烏魯瓦圖包車：14:00–14:15 從飯店出發，包車從 14:00 起算，6 小時約到 20:00；要在附近吃晚餐就包 7–8 小時，或事先談好超時費</li></ul></div></details>
+  <details><summary>訂單與門票</summary><div class="dc"><ul><li>Kecak 5/28 18:00 兩張，開賣後購買（<a href="#flow">票務規則</a>）</li><li>待填：票券來源、換票起訖、兩張 18:00 有效票、停車區與散場上車定位、司機聯絡方式、包車結束時間與加時費。</li></ul></div></details>
   <details><summary>雨天替代 / 備案</summary><div class="dc"><ul><li>先問是否照常演出；有雷雨就照現場指示離開崖邊</li><li>出發前或午後早早就知道停演 → 可以改去 Museum Pasifika（在 Nusa Dua）</li><li>快開演才停演 → 直接回飯店吃晚餐或做 SPA，不要再跨區</li></ul></div></details>
 </article>
 
-<article class="day j" id="d29" aria-labelledby="t29">
-  <div class="dh"><div class="dd">5/29<small>週六</small></div><h2 id="t29">送機回台灣</h2><div class="base"><span>退房</span><span>送機</span></div></div>
+<article class="day j" id="d29" aria-labelledby="date-29 t29">
+  <div class="dh"><div class="dd" id="date-29">5/29<small>週六</small></div><h2 id="t29">送機回台灣</h2><div class="base"><span>退房</span><span>送機</span></div></div>
   <ol class="tl">
     <li><span class="t">早上</span><span class="i">吃早餐</span></li>
     <li class="k"><span class="t">10:30</span><span class="i">主動確認送機司機</span></li>
-    <li class="k"><span class="t">11:15</span><span class="i">收好行李；還聯絡不到司機或不確定到達時間 → 立刻啟用飯店的備用車</span></li>
+    <li class="k"><span class="t">11:15</span><span class="i">行李收好。仍無法確認司機能準時抵達，就啟用飯店備用車</span></li>
     <li><span class="t">11:30</span><span class="i">退房結帳</span></li>
-    <li><span class="t">11:45</span><span class="i">上車（下雨、要退稅、或飯店說附近有儀式改道 → 提早 15–30 分鐘）</span></li>
-    <li><span class="t">12:30–13:00</span><span class="i">到國際航廈；華航櫃台在 3 樓 B 區 7–12 號 <span class="tag chk">待重查</span></span></li>
+    <li><span class="t">11:45</span><span class="i">正常上車時間；雨勢、退稅或儀式改道，按下方提早版</span></li>
+    <li><span class="t">13:00 前</span><span class="i">抵達國際航廈的規劃目標。華航櫃台目前在 3 樓 B 區 7–12 號 <span class="tag chk">待重查</span></span></li>
     <li class="k"><span class="t">14:55</span><span class="i">華航關櫃（起飛前 60 分鐘）<span class="tag chk">待重查：以華航官網與當日看板為準</span></span></li>
     <li><span class="t">15:55</span><span class="i">CI772 起飛 → 21:20 桃園 T1</span></li>
   </ol>
-  <div class="pt"><p class="note">退稅：先問商品要「查驗後再託運」，還是「先拿登機證再去退稅櫃台」。</p></div>
+  <div class="pt"><div class="alt"><b>提早版｜雨勢、退稅或儀式改道</b>　早餐後先結帳，10:45 收行李，11:00 確認用原司機或飯店車，11:15–11:30 上車。前晚先問飯店是否有改道，並確認退稅商品的查驗及託運順序。</div></div>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=International+Departures+I+Gusti+Ngurah+Rai+International+Airport+Bali" target="_blank" rel="noopener noreferrer">DPS 國際航廈出發區</a><a href="https://www.china-airlines.com/hk/en/prepare-for-the-fly/information/airport-and-vip-lounge" target="_blank" rel="noopener noreferrer">華航機場櫃檯資訊</a><a href="#order-departure">送機與備用車</a></div></div>
   <details><summary>最遲切換</summary><div class="dc">前一晚就選好送機的車行與飯店的備用車；當天 10:30 主動確認；11:15 還聯絡不到司機或不確定到達時間 → 立刻啟用飯店的備用車。</div></details>
-  <details><summary>車程</summary><div class="dc">金巴蘭 → 機場 15–45 分鐘；目標 12:30–13:00 到國際航廈。</div></details>
+  <details><summary>車程</summary><div class="dc">金巴蘭到機場估 15–45 分鐘，天候或交通異動可拉長。13:00 前到國際航廈是規劃目標。</div></details>
   <details><summary>第一個可刪</summary><div class="dc">泳池、外出用餐、採買。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc">送機車行＋飯店備用車（前一晚選好）。</div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">下雨、要退稅、或附近有儀式改道 → 提早 15–30 分鐘出發；司機失聯 → 飯店備用車。</div></details>
+  <details><summary>訂單與門票</summary><div class="dc">前晚確認車行與飯店備用車。待填：金巴蘭大廳上車定位、司機與車牌、飯店櫃檯電話、國際航廈出發層下車位置。</div></details>
+  <details><summary>雨天替代 / 備案</summary><div class="dc">照上方提早版，留意即時車程。司機無法準時就由飯店協助派車。</div></details>
 </article>
 </div></section>
+
+<section class="band" id="flow" aria-labelledby="t-flow"><div class="wrap">
+  <h2 id="t-flow">遇到停航，怎麼決定</h2>
+  <div class="flow" role="group" aria-label="佩尼達與 Kecak 決策流程">
+    <div class="nd main"><b>5/26（三）佩尼達主日</b>Golden Queen 08:30 去、15:30 回為例</div>
+    <div class="dn"></div>
+    <div class="nd q">5/26 有沒有完成跳島？</div>
+    <div class="sp"></div>
+    <div class="br">
+      <div><span class="lb">已完成</span><div class="nd"><b>5/27 放鬆日</b>睡飽、泳池、海灘；只選一個主題，不跨區</div></div>
+      <div><span class="lb y">去程取消，仍在本島</span><div class="nd"><b>5/27 補船條件</b>去回船位、兩邊接送、島上包車<strong>都已書面確認</strong>；5/26 17:00 前確認，業者有更早截止就從其規定</div>
+        <div class="out"><b>都符合</b> → 5/27 補去佩尼達；15:30 船 16:15 到 Sanur，距離起飛 47 小時 40 分</div>
+        <div class="out x"><b>不符合／5/27 也停航</b> → 這趟不去佩尼達，留在本島放鬆</div>
+      </div>
+    </div>
+    <div class="mg"></div>
+    <div class="dn"></div>
+    <div class="nd fix"><b>5/28（五）18:00 Kecak 固定</b>18:00 場待購票。上午放鬆</div>
+    <div class="dn"></div>
+    <div class="nd"><b>5/29（六）只送機</b>11:45 上車，CI772 15:55</div>
+  </div>
+  <div class="warn"><b>另外兩種情況</b><br>5/26 已經上島、回程停航 → 5/27 只負責平安回本島、休息，不再補行程。去程有開，但兩人因回程海況或身體狀況自己取消 → 停航的優惠條件可能不適用，5/27 補不補船看另外的書面條款。</div>
+
+  <details><summary>5/28 留在本島的考量</summary><div class="dc">
+  <p>Golden Queen 快艇條款 <span class="tag ok">已核</span></p>
+  <ul>
+    <li>開船前 1 小時開始報到、30 分鐘前截止，遲到不能上船也不退款</li>
+    <li>0–3 天前取消不退款；改期要 2 天前申請且視座位而定</li>
+    <li>因天候、營運、安全或港務命令取消或延後時，住宿、銜接機票、替代交通等額外損失由旅客自行負擔</li>
+    <li>請實際收款業者書面確認原船票與未用套裝項目的退費</li>
+    <li>業者建議船程之後至少留 24 小時，再接後續交通</li>
+  </ul>
+  <p>5/28 搭 15:30 的船，16:15 才回到 Sanur，距離 5/29 15:55 的國際航班不到 24 小時。</p>
+
+  </div></details>
+  <details><summary>佩尼達「改到隔天」必須是特別條款</summary><div class="dc">
+  <p>一般改期要 2 天前申請，所以 5/26 當天停航、要改到 5/27，一般條款做不到。要業者書面寫明：</p>
+  <ul>
+    <li>5/26 正式停航時，能否<strong>保證</strong>保留 5/27 兩人的來回船位、金巴蘭接送和島上包車</li>
+    <li>多久會給答覆</li>
+    <li>沒有位子時怎麼退款</li>
+  </ul>
+  <p class="note">業者如果只回「有位就可以改」，那只是候補，不是保證。</p>
+
+  </div></details>
+  <details><summary>Kecak 購票方式</summary><div class="dc">
+  <p>出發前幾週，向官方 WhatsApp 或平台（例如 Klook 標明 18:00 的商品）買 <strong>5/28 18:00 場兩張</strong>。</p>
+  <ul>
+    <li><a href="https://wa.me/6281339679799" target="_blank" rel="noopener noreferrer">WhatsApp Admin 1</a> · 週一、三、五、六</li>
+    <li><a href="https://wa.me/6281235751279" target="_blank" rel="noopener noreferrer">WhatsApp Admin 2</a> · 週二、四、日</li>
+  </ul>
+  <p>依發訊息當天的值班聯絡，指定 5/28 18:00。訂前確認兩位散客能否留位。保留書面答覆或有效票券，再核對以下項目。</p>
+  <ul>
+    <li>票上是不是寫 18:00（不會被自動改到 19:00）</li>
+    <li>換票地點與換票時間</li>
+    <li>官網已註明 Kecak 票 IDR 150k 不含寺廟門票與停車，寺廟門票另付 IDR 60k（外國成人）；若在第三方平台買，要確認該商品包含哪些項目</li>
+    <li>下雨停演怎麼處理</li>
+  </ul>
+  <p class="note">下單前核對該方案的雨停退費、換票時間與付款方式。現場售票通常收現金。</p>
+  </div></details>
+</div></section>
+
+<section class="band" id="orders" aria-labelledby="t-orders"><div class="wrap">
+  <h2 id="t-orders">訂單與集合點</h2>
+  <p class="note">按實際訂單填寫。兩人各存票券與集合點截圖，登船、換票和入境時可直接出示。</p>
+  <p class="note booking-status-note" id="order-storage-status" role="status">資料欄位等候填寫。兩支手機各自記錄。</p>
+  <noscript><p class="note">在支援 JavaScript 的瀏覽器開啟此檔，即可儲存輸入的資料。</p></noscript>
+  <div class="booking-grid">
+    <details class="booking" id="order-ubud-hotel" data-order="ubud-hotel">
+      <summary><span>烏布飯店 · 5/22–25</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">飯店名稱、入住時間與車能到的大廳入口。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="飯店入口的地圖連結" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-jimbaran-hotel" data-order="jimbaran-hotel">
+      <summary><span>金巴蘭飯店 · 5/25–29</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">飯店與沙灘實際入口和 5/29 退房時間。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="飯店入口的地圖連結" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-arrival" data-order="arrival">
+      <summary><span>5/22 · DPS 接機</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">司機姓名、車牌、等待起算和國際到達接客點。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="預約單上的接客定位" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-ubud-driver" data-order="ubud-driver">
+      <summary><span>5/23–24 · 北線車與火山備案</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">A/B 最遲決定時間、隔天早車與差價。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="約定的烏布上車點" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-spa" data-order="spa">
+      <summary><span>5/24 · 雙人 SPA</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">訂金、改約截止與門口接駁。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="SPA 實際入口" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-transfer" data-order="transfer">
+      <summary><span>5/25 · 換住宿接送</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">烏布上車、金巴蘭下車與行李件數。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="換住宿車的會合點" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-sanur" data-order="sanur">
+      <summary><span>5/26 · Sanur 去程船</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">船公司、兩張票、金巴蘭接送與去程報到開關時間。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="Sanur 的船公司報到櫃檯" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-penida" data-order="penida">
+      <summary><span>5/26 · 佩尼達回程船</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">回程港名、兩張票、關櫃時間與島車往港安排。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="佩尼達端的船公司報到櫃檯" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-backup" data-order="backup">
+      <summary><span>5/27 · 補船候補</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">兩段船位與兩端接送書面確認後才標已確認。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="補船當日的會合點" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-kecak" data-order="kecak">
+      <summary><span>5/28 · Kecak 與烏魯瓦圖車</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">18:00 兩張、換票窗口、散場會合點及包車最晚時間。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="憑證上的演出換票點" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-departure" data-order="departure">
+      <summary><span>5/29 · 送機</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">司機、車牌、上車時間和飯店備用車電話。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="金巴蘭飯店的接車點" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+  </div>
+</div></section>
+
 
 <style>
 .rows{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:14px}
@@ -399,6 +661,7 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 </style>
 <section class="band" id="wx" aria-labelledby="t-wx"><div class="wrap">
   <h2 id="t-wx">天氣查詢時間表</h2>
+  <div class="quick-ref" aria-label="官方預報"><a href="https://maritim.bmkg.go.id/cuaca/perairan/selat-badung" target="_blank" rel="noopener noreferrer">巴東海峽海況</a><a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur" target="_blank" rel="noopener noreferrer">Sanur 港</a><a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida" target="_blank" rel="noopener noreferrer">佩尼達港</a><a href="https://www.bmkg.go.id/cuaca/prakiraan-cuaca/51.06.04.2026" target="_blank" rel="noopener noreferrer">火山口附近預報</a><a href="https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas" target="_blank" rel="noopener noreferrer">MAGMA 火山警戒</a></div>
   <div class="card"><ul class="rows">
     <li><span class="t">5/22 晚上</span><span class="i">看 5/23、5/24 的 BMKG 山區預報（Kintamani／Bangli）和 MAGMA 火山警戒</span></li>
     <li><span class="t">5/23 06:30</span><span class="i">最後決定火山 A 或 B</span></li>
@@ -417,7 +680,7 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
     <li><span class="t">5/25</span><span class="i">點對點</span></li>
     <li><span class="t">5/26</span><span class="i">佩尼達套裝</span></li>
     <li><span class="t">5/27</span><span class="i">Grab（補船時由佩尼達套裝負責接送）</span></li>
-    <li><span class="t">5/28</span><span class="i">烏魯瓦圖包車：14:00–14:15 從飯店出發，包車從 14:00 起算，6 小時約到 20:00；要在烏魯瓦圖附近吃晚餐就包 7–8 小時，或事先談好超時費</span></li>
+    <li><span class="t">5/28</span><span class="i">烏魯瓦圖包車 14:00 起算。直接回飯店預約至 21:00；在當地晚餐預約至 22:00 或先談好加時。</span></li>
     <li><span class="t">5/29</span><span class="i">送機</span></li>
   </ul></div>
   <h3>詢價時寫清楚</h3>
@@ -458,7 +721,7 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 </style>
 <section class="band" id="money" aria-labelledby="t-money"><div class="wrap">
   <h2 id="t-money">預算：兩人約 NT$72,400</h2>
-  <p class="note">中等，兩人，不含機票。<span class="tag est">全部為估算</span></p>
+  <p class="note">兩人合計，機票另計。IDR 為印尼盾，k 為千、M 為百萬。<span class="tag est">估算</span></p>
   <div class="tot">
     <div>小計<b>IDR 39.35M</b>≈ NT$70,400</div>
     <div>＋旅平險<b>約 NT$2,000</b></div>
@@ -503,13 +766,18 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 </style>
 <section class="band" id="prep" aria-labelledby="t-prep"><div class="wrap">
   <h2 id="t-prep">預訂與準備時程</h2>
-  <div class="prog"><p class="note" id="ckc" aria-live="polite" style="margin:0">勾選狀態只存在這台裝置的瀏覽器</p><button class="btn sm" type="button" id="ckr">清除勾選</button></div>
+  <div class="prog">
+    <p class="note" id="ckc" aria-live="polite" style="margin:0">這個瀏覽器若允許儲存，會各自保留勾選進度。</p>
+    <button class="btn sm" type="button" id="ckr" hidden>清除勾選</button>
+  </div>
+  <noscript><p class="note">請在瀏覽器開啟 JavaScript 以保留勾選進度。</p></noscript>
   <div class="card" id="cklist">
     <p class="ph"><b>現在</b></p>
     <ul class="ck">
       <li><label><input type="checkbox" id="c01"><span>訂兩地可免費取消的住宿，記下取消截止時間</span></label></li>
       <li><label><input type="checkbox" id="c02"><span>確認護照效期至少到 2027/11/22</span></label></li>
       <li><label><input type="checkbox" id="c03"><span>確認華航行李額度</span></label></li>
+      <li><label><input type="checkbox" id="c19"><span>確認 5/22 接機，存司機電話和接客點</span></label></li>
       <li><label><input type="checkbox" id="c04"><span>比較旅平險（要涵蓋海外突發疾病、醫療轉送、快艇與離島救援）</span></label></li>
     </ul>
     <p class="ph"><b>2027/2–4</b></p>
@@ -519,16 +787,19 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
       <li><label><input type="checkbox" id="c07"><span>佩尼達：確認能否改到 5/27</span></label></li>
       <li><label><input type="checkbox" id="c08"><span>佩尼達：三種退款規則都要書面寫明</span></label></li>
       <li><label><input type="checkbox" id="c09"><span>5/24 SPA：選可改時段的方案</span></label></li>
+      <li><label><input type="checkbox" id="c20"><span>確認 5/25 轉宿接送和兩間飯店入口</span></label></li>
       <li><label><input type="checkbox" id="c10"><span>4 月申請 e-VOA（evisa.imigrasi.go.id），繳 Love Bali 觀光稅</span></label></li>
       <li><label><input type="checkbox" id="c11"><span>Kecak 5/28 18:00 兩張：一開賣、條款清楚就買（不一定要在 2–4 月完成）。目前狀態「待開賣／待確認兩張」</span></label></li>
       <li><label><input type="checkbox" id="c12"><span>Kecak：先問散客能不能用官方 WhatsApp 直接保留位子</span></label></li>
       <li><label><input type="checkbox" id="c13"><span>Kecak：保存憑證、條款截圖、換票地點與司機集合點的地圖定位</span></label></li>
-      <li><label><input type="checkbox" id="c14"><span>5/28 烏魯瓦圖包車（14:00–14:15 從飯店出發，包車從 14:00 起算，6 小時約到 20:00；要在附近吃晚餐就包 7–8 小時，或事先談好超時費）</span></label></li>
+      <li><label><input type="checkbox" id="c14"><span>5/28 烏魯瓦圖包車，14:00 起算。直接回飯店預約至 21:00，在當地吃晚餐預約至 22:00 或先談好加時</span></label></li>
     </ul>
     <p class="ph"><b>出發前 2 週</b></p>
     <ul class="ck">
       <li><label><input type="checkbox" id="c15"><span>核對所有業者的電話、集合點地圖定位、報價有效期</span></label></li>
+      <li><label><input type="checkbox" id="c21"><span>確認 5/29 送機與飯店備用車</span></label></li>
       <li><label><input type="checkbox" id="c16"><span>重查簽證、觀光稅、門票價格</span></label></li>
+      <li><label><input type="checkbox" id="c22"><span>兩人保存票券、QR、飯店地址與碼頭會合點的離線截圖</span></label></li>
     </ul>
     <p class="ph"><b>5/20–21</b></p>
     <ul class="ck">
@@ -545,9 +816,9 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
   <h2 id="t-entry">入境、健康、行李</h2>
   <h3>入境：三個分開的程序，兩人憑證都要存</h3>
   <div class="card"><ul class="rows">
-    <li><span class="t">e-VOA／落地簽 B1</span><span class="i">IDR 500k/人，30 天</span></li>
-    <li><span class="t">All Indonesia 入境卡</span><span class="i">免費</span></li>
-    <li><span class="t">Love Bali 觀光稅</span><span class="i">IDR 150k/人</span></li>
+    <li><span class="t"><a href="https://evisa.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">e-VOA／落地簽 B1</a></span><span class="i">現行 IDR 500k/人，30 天，出發前查費率</span></li>
+    <li><span class="t"><a href="https://allindonesia.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">All Indonesia 入境卡</a></span><span class="i">免費</span></li>
+    <li><span class="t"><a href="https://lovebali.baliprov.go.id/" target="_blank" rel="noopener noreferrer">Love Bali 觀光稅</a></span><span class="i">IDR 150k/人</span></li>
   </ul></div>
   <h3>寺廟</h3>
   <p>遮肩遮膝，可現場借紗龍；避開祭祀區與供品。</p>
@@ -588,10 +859,12 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
     <a class="call" href="tel:119"><div><b>救護車（另一支）</b></div><span class="num">119</span></a>
     <a class="call" href="tel:115"><div><b>海上搜救</b></div><span class="num">115</span></a>
     <a class="call" href="tel:+6282257669680"><div><b>台灣駐泗水辦事處</b><span>急難電話</span></div><span class="num">+62 822 5766 9680</span></a>
-    <a class="call" href="tel:+6281339679799"><div><b>Kecak Admin 1</b><span>週一、三、五、六（5/28 找這位）</span></div><span class="num">+62 813-3967-9799</span></a>
-    <a class="call" href="tel:+6281235751279"><div><b>Kecak Admin 2</b><span>週二、四、日</span></div><span class="num">+62 812-3575-1279</span></a>
+    <a class="call" href="tel:+623612091030"><div><b>BIMC 烏布</b><span>24 小時急診</span></div><span class="num">+62 361 2091 030</span></a>
+    <a class="call" href="tel:+628123865548"><div><b>BIMC Kuta</b><span>24 小時急診</span></div><span class="num">+62 812 3865 548</span></a>
+    <a class="call" href="tel:+623613000911"><div><b>BIMC Nusa Dua</b><span>24 小時急診</span></div><span class="num">+62 361 3000 911</span></a>
   </div>
-  <p class="note" style="margin-top:10px">BIMC 醫院、保險公司支援電話：出發前自行存入手機（計畫中未列號碼）。部分 App 內無法直接撥號時，請照上方號碼手動撥打。</p>
+  <p class="note" style="margin-top:10px">出發前另存保險公司的急難電話。部分 App 內無法直接撥號時，可複製號碼到電話 App。</p>
+  <p class="note"><a href="https://bimcbali.com/contact" target="_blank" rel="noopener noreferrer">BIMC 急診資訊與定位</a> · <a href="https://www.roc-taiwan.org/idsub_en/post/138.html" target="_blank" rel="noopener noreferrer">駐泗水辦事處聯絡資訊</a></p>
 </div></section>
 
 <style>
@@ -610,7 +883,7 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 <pre id="q2">Hello, we are two adults staying at [Jimbaran hotel + map pin]. For 26 May 2027 we want a West Nusa Penida private tour: fast boat around 07:30–08:30 outbound, a confirmed return at 15:30 (preferred) or no later than 16:30, private car on the island, and round-trip hotel transfers. Please confirm the total price for two, the boat operator, harbour and desk map pins for both directions, check-in opening and closing times, pickup time, and whether island and site fees are included. If the 26 May sailing is cancelled for weather or by the harbour master, can we move to 27 May (not 28 May — we fly out on 29 May)? Please state in writing the refund or rebooking terms for: our own cancellation, harbour closure, and a return sailing cancelled after we have crossed. What is the latest time to decide?</pre></div>
   <div class="tp"><div class="hd"><h3>佩尼達隔日備案（加在上一封後面）</h3><button class="btn" type="button" data-copy="q3">複製</button></div>
 <pre id="q3">If a harbour closure or operator cancellation prevents our 26 May tour, can you protect two spaces for both crossings on 27 May, plus our Jimbaran transfers and the private car on the island? Is this guaranteed, or subject to availability? Please give us the latest decision time, fees, and the refund for the ferry, cars and unused services if there are no spaces or both days are cancelled. Please also specify the terms if we decide not to travel due to the return forecast although the morning boat is running, or if the return is cancelled after we have crossed. We cannot travel on 28 May.</pre></div>
-  <div class="tp"><div class="hd"><h3>Kecak 火舞（出發前幾週傳給 Admin 1 或平台）</h3><button class="btn" type="button" data-copy="q4">複製</button></div>
+  <div class="tp"><div class="hd"><h3>Kecak 火舞（出發前幾週寄給值班人員或平台）</h3><button class="btn" type="button" data-copy="q4">複製</button></div>
 <pre id="q4">Hello, we need two adult tickets for the 18:00 Kecak show at Uluwatu Temple on Friday 28 May 2027. Can you confirm 18:00 on the tickets, rather than an automatic transfer to 19:00? How do we pay, where and when do we collect the tickets, what exactly does the ticket include (we understand temple admission and parking are separate), and what is the refund or alternative if the show is cancelled because of rain?</pre></div>
   <p class="note" id="cpmsg" aria-live="polite"></p>
 </div></section>
@@ -637,153 +910,462 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--mute)}
 </style>
 <section class="band" id="src" aria-labelledby="t-src"><div class="wrap">
   <h2 id="t-src">來源</h2>
-  <ul class="src" id="srcl"></ul>
+  <ul class="src" id="srcl">
+    <li><a href="https://goldenqueenfastferry.com/schedules" target="_blank" rel="noopener noreferrer">Golden Queen 班表<span>https://goldenqueenfastferry.com/schedules</span></a></li>
+    <li><a href="https://goldenqueenfastferry.com/terms" target="_blank" rel="noopener noreferrer">Golden Queen 條款<span>https://goldenqueenfastferry.com/terms</span></a></li>
+    <li><a href="https://angelbillabongfastcruises.com/" target="_blank" rel="noopener noreferrer">Angel Billabong 快艇<span>https://angelbillabongfastcruises.com/</span></a></li>
+    <li><a href="https://semabuhillssanur.com/schedule-fast-boat" target="_blank" rel="noopener noreferrer">Semabu 快艇班表<span>https://semabuhillssanur.com/schedule-fast-boat</span></a></li>
+    <li><a href="https://diskominfo.klungkungkab.go.id/pemerintah-kabupaten-klungkung-resmi-memberlakukan-retribusi-pariwisata-mulai-1-september-2026/" target="_blank" rel="noopener noreferrer">佩尼達島費（縣政府）<span>https://diskominfo.klungkungkab.go.id/pemerintah-kabupaten-klungkung-resmi-memberlakukan-retribusi-pariwisata-mulai-1-september-2026/</span></a></li>
+    <li><a href="https://polresklungkung.com/polsek-nusa-penida-imbau-wisatawan-patuhi-larangan-berenang-di-pantai-nusa-penida/" target="_blank" rel="noopener noreferrer">Kelingking／Diamond Beach 禁泳規定（警方）<span>https://polresklungkung.com/polsek-nusa-penida-imbau-wisatawan-patuhi-larangan-berenang-di-pantai-nusa-penida/</span></a></li>
+    <li><a href="https://coconuts.co/bali/news/no-swimming-at-diamond-beach-kelingking-beach-and-angels-billabong-until-further-notice-official" target="_blank" rel="noopener noreferrer">天使浴池等三處禁泳（Coconuts 報導官方宣布）<span>https://coconuts.co/bali/news/no-swimming-at-diamond-beach-kelingking-beach-and-angels-billabong-until-further-notice-official</span></a></li>
+    <li><a href="https://maritim.bmkg.go.id/cuaca/perairan/selat-badung" target="_blank" rel="noopener noreferrer">巴東海峽海況<span>https://maritim.bmkg.go.id/cuaca/perairan/selat-badung</span></a></li>
+    <li><a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur" target="_blank" rel="noopener noreferrer">Sanur 港預報<span>https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur</span></a></li>
+    <li><a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida" target="_blank" rel="noopener noreferrer">佩尼達港預報<span>https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida</span></a></li>
+    <li><a href="https://uluwatutemple.id/uluwatu-kecak-dance" target="_blank" rel="noopener noreferrer">Kecak 火舞<span>https://uluwatutemple.id/uluwatu-kecak-dance</span></a></li>
+    <li><a href="https://uluwatutemple.id/uluwatu-temple" target="_blank" rel="noopener noreferrer">烏魯瓦圖寺<span>https://uluwatutemple.id/uluwatu-temple</span></a></li>
+    <li><a href="https://baturunescoglobalgeopark.org/attraction/panelokan-kintamani-panoramic-viewpoint" target="_blank" rel="noopener noreferrer">Penelokan 觀景點<span>https://baturunescoglobalgeopark.org/attraction/panelokan-kintamani-panoramic-viewpoint</span></a></li>
+    <li><a href="https://akasacoffee.com/contact/" target="_blank" rel="noopener noreferrer">AKASA 咖啡<span>https://akasacoffee.com/contact/</span></a></li>
+    <li><a href="https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas" target="_blank" rel="noopener noreferrer">火山警戒（MAGMA）<span>https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas</span></a></li>
+    <li><a href="https://www.indonesia.travel/id/id/travel-ideas/pilgrimage/pura-tirta-empul" target="_blank" rel="noopener noreferrer">聖泉寺<span>https://www.indonesia.travel/id/id/travel-ideas/pilgrimage/pura-tirta-empul</span></a></li>
+    <li><a href="https://monkeyforestubud.com/visit/" target="_blank" rel="noopener noreferrer">聖猴森林<span>https://monkeyforestubud.com/visit/</span></a></li>
+    <li><a href="https://karsaspa.com/our-massages/" target="_blank" rel="noopener noreferrer">Karsa 按摩價目<span>https://karsaspa.com/our-massages/</span></a></li>
+    <li><a href="https://karsaspa.com/faq/" target="_blank" rel="noopener noreferrer">Karsa FAQ<span>https://karsaspa.com/faq/</span></a></li>
+    <li><a href="https://ubudcommunity.com/cultural-performances/" target="_blank" rel="noopener noreferrer">烏布文化表演<span>https://ubudcommunity.com/cultural-performances/</span></a></li>
+    <li><a href="https://www.sundaysbeachclub.com/daily-beach-pass/" target="_blank" rel="noopener noreferrer">Sundays 海灘俱樂部<span>https://www.sundaysbeachclub.com/daily-beach-pass/</span></a></li>
+    <li><a href="https://oneeightybali.com/faq/" target="_blank" rel="noopener noreferrer">One Eighty FAQ<span>https://oneeightybali.com/faq/</span></a></li>
+    <li><a href="https://www.museum-pasifika.com/" target="_blank" rel="noopener noreferrer">Museum Pasifika<span>https://www.museum-pasifika.com/</span></a></li>
+    <li><a href="https://www.china-airlines.com/hk/en/prepare-for-the-fly/information/airport-and-vip-lounge" target="_blank" rel="noopener noreferrer">華航 DPS 櫃台<span>https://www.china-airlines.com/hk/en/prepare-for-the-fly/information/airport-and-vip-lounge</span></a></li>
+    <li><a href="https://evisa.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">e-VOA 官網<span>https://evisa.imigrasi.go.id/</span></a></li>
+    <li><a href="https://allindonesia.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">All Indonesia 入境卡<span>https://allindonesia.imigrasi.go.id/</span></a></li>
+    <li><a href="https://lovebali.baliprov.go.id/faq" target="_blank" rel="noopener noreferrer">Love Bali 觀光稅<span>https://lovebali.baliprov.go.id/faq</span></a></li>
+    <li><a href="https://www.roc-taiwan.org/idsub_en/post/138.html" target="_blank" rel="noopener noreferrer">台灣駐泗水辦事處<span>https://www.roc-taiwan.org/idsub_en/post/138.html</span></a></li>
+  </ul>
 </div></section>
 </main>
-<footer><div class="wrap">峇里島 2027 雙人旅行計畫｜最終定稿（每日執行表），整理日期 2026-12-07。</div></footer>
+<style>
+/* Navigation and first-look summary */
+.top .mast{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:6px;padding-bottom:3px}
+.top .brand{color:var(--onDeep);text-decoration:none;white-space:nowrap;font-weight:800;font-size:clamp(14px,3.9vw,18px);letter-spacing:-.02em}
+.mast-actions{display:flex;align-items:center;justify-content:flex-end;gap:4px}
+.mast-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 8px;border-radius:9px;color:var(--onDeep);text-decoration:none;white-space:nowrap;font-size:14px;font-weight:700}
+.mast-actions a:hover,.mast-actions a:focus-visible{background:rgba(255,255,255,.16)}
+.mast-actions .emergency-action{background:var(--coralbg);color:var(--coral)}
+.mast-actions .emergency-action:hover,.mast-actions .emergency-action:focus-visible{background:var(--onDeep);color:var(--deep)}
+.chips{padding-top:4px;padding-bottom:8px;border-top:1px solid rgba(255,255,255,.13)}
+.chips a{min-height:40px;font-size:14px}
+@media(max-width:350px){.top .mast{padding-left:10px;padding-right:10px;gap:4px}.mast-actions{gap:0}.mast-actions a{padding:0 5px;font-size:13px}}
+.hero .scene{height:clamp(100px,25vw,184px)}
+.hero .hero-kicker{font-weight:700;letter-spacing:.03em;margin:15px 0 5px;font-size:14px;opacity:.94}
+.hero #t-top{margin:0 0 6px}
+.hero .caption{font-size:14px;margin:10px 0 0;color:var(--onDeep)}
+.area-shortcuts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.area-shortcuts a{min-height:44px;display:inline-flex;align-items:center;padding:6px 13px;border:1px solid rgba(255,255,255,.34);border-radius:10px;color:var(--onDeep);text-decoration:none;font-size:14px;font-weight:800}
+.area-shortcuts a:hover{background:rgba(255,255,255,.13)}
+.hero .stays{padding-top:8px;padding-bottom:8px}
+.hero .leg{grid-template-columns:auto minmax(0,1fr) auto}
+@media(max-width:365px){.hero .leg .tm{font-size:19px}.hero .leg{column-gap:6px;padding-left:9px;padding-right:9px}.hero .leg .fl{font-size:13px}.hero .stays{padding-left:8px;padding-right:8px}}
+.updates{color:var(--onDeep);font-size:13px;margin-top:10px}
+/* Eight days */
+#days{padding-bottom:4px}
+.overview-list{padding:0;margin:14px 0 0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.overview-list li{margin:0}
+.overview-list a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 8px;align-items:start;height:100%;padding:10px 9px;min-height:68px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;line-height:1.3}
+.overview-list a:hover{border-color:var(--teal);background:var(--tealbg)}
+.overview-list a .date{color:var(--teal);font-weight:800;font-variant-numeric:tabular-nums;font-size:15px}
+.overview-list a .overnight{color:var(--mute);font-size:12px;display:block;font-weight:500}
+.overview-list a b{display:block;font-size:15px}
+.overview-list a .subevent{display:block;color:var(--mute);font-size:13px;margin-top:4px}
+.overview-list .coast .date{color:var(--coral)}
+.overview-list .today-overview a{border:2px solid var(--coral);background:var(--coralbg)}
+@media(max-width:355px){.overview-list a{gap:4px;grid-template-columns:1fr}.overview-list a .overnight{display:inline;margin-left:4px}}
+.field-action{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0 4px}
+.field-action a,.quick-ref a{display:inline-flex;align-items:center;min-height:44px;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:700;color:var(--teal);text-decoration:none}
+.field-action a:hover,.quick-ref a:hover{background:var(--tealbg);border-color:var(--teal)}
+.quick-ref{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.day .base .today-label{background:var(--coral);color:var(--card)}
+.day .day-note{margin:0 16px;padding:8px 0 6px;color:var(--mute)}
+.day .day-actions{padding:0 16px 9px}
+.day .decision-now{margin:0 16px 8px;background:var(--coralbg);padding:9px 11px;border-radius:9px;font-weight:600}
+.day .decision-now b{color:var(--coral)}
+/* Booking notebook */
+.booking-grid{display:grid;gap:8px;margin-top:12px}
+.booking{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.booking>summary{gap:8px;min-height:52px;padding:6px 11px}
+.booking>summary>span:first-child{flex:1}
+.booking>summary::after{flex:none;margin-left:2px}
+.booking-status{border-radius:999px;padding:2px 8px;background:var(--sand);color:var(--mute);font-size:12px;white-space:nowrap;font-weight:750}
+.booking-status[data-status="confirmed"]{background:var(--tealbg);color:var(--teal)}
+.booking-status[data-status="skipped"]{background:var(--coralbg);color:var(--coral)}
+.booking-fields{padding:0 12px 12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+.booking-fields label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.booking-fields input,.booking-fields select,.booking-fields textarea{width:100%;min-height:44px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px;font-weight:500}
+.booking-fields input::placeholder,.booking-fields textarea::placeholder{color:var(--mute);opacity:.9}
+.booking-fields textarea{resize:vertical;min-height:66px}
+.booking-fields .wide{grid-column:1/-1}
+.booking .saved-pin{display:inline-flex;min-height:44px;align-items:center}
+.booking .saved-pin[hidden]{display:none}
+.booking .field-context{margin:0 12px 8px;color:var(--mute);font-size:14px}
+.booking-status-note{margin-top:8px}
+@media(max-width:390px){.booking-fields{grid-template-columns:1fr}}
+.sos-short{display:flex;gap:6px;flex-wrap:wrap}
+.sos-short a{font-size:14px;min-height:44px}
+.skip-link{position:absolute;z-index:52;color:var(--deep);background:var(--onDeep);padding:7px 12px;clip-path:inset(50%)}
+.skip-link:focus{clip-path:none}
+@media print{
+ .top,.area-shortcuts,.skip-link,.btn,.booking-fields,.sos-short,.hero .scene{display:none!important}
+ .hero{background:#fff;color:#111}.hero .caption,.updates{color:#303030}
+ body,section.band{background:#fff;color:#111}
+ .day,.booking{break-inside:avoid;border:1px solid #ddd}
+ .day h2,.dh .dd{font-size:19px}
+}
+
+</style>
+<footer><div class="wrap">峇里島 2027 雙人行程 · 旅用版 · 2026-12-08</div></footer>
 
 <script>
 {
-  // 來源清單資料（固定文字，以 textContent 寫入）
-  const SRC=[
-    ["Golden Queen 班表","https://goldenqueenfastferry.com/schedules"],
-    ["Golden Queen 條款","https://goldenqueenfastferry.com/terms"],
-    ["Angel Billabong 快艇","https://angelbillabongfastcruises.com/"],
-    ["Semabu 快艇班表","https://semabuhillssanur.com/schedule-fast-boat"],
-    ["佩尼達島費（縣政府）","https://diskominfo.klungkungkab.go.id/pemerintah-kabupaten-klungkung-resmi-memberlakukan-retribusi-pariwisata-mulai-1-september-2026/"],
-    ["Kelingking／Diamond Beach 禁泳規定（警方）","https://polresklungkung.com/polsek-nusa-penida-imbau-wisatawan-patuhi-larangan-berenang-di-pantai-nusa-penida/"],
-    ["天使浴池等三處禁泳（Coconuts 報導官方宣布）","https://coconuts.co/bali/news/no-swimming-at-diamond-beach-kelingking-beach-and-angels-billabong-until-further-notice-official"],
-    ["巴東海峽海況","https://maritim.bmkg.go.id/cuaca/perairan/selat-badung"],
-    ["Sanur 港預報","https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur"],
-    ["佩尼達港預報","https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida"],
-    ["Kecak 火舞","https://uluwatutemple.id/uluwatu-kecak-dance"],
-    ["烏魯瓦圖寺","https://uluwatutemple.id/uluwatu-temple"],
-    ["Penelokan 觀景點","https://baturunescoglobalgeopark.org/attraction/panelokan-kintamani-panoramic-viewpoint"],
-    ["AKASA 咖啡","https://akasacoffee.com/contact/"],
-    ["火山警戒（MAGMA）","https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas"],
-    ["聖泉寺","https://www.indonesia.travel/id/id/travel-ideas/pilgrimage/pura-tirta-empul"],
-    ["聖猴森林","https://monkeyforestubud.com/visit/"],
-    ["Karsa 按摩價目","https://karsaspa.com/our-massages/"],
-    ["Karsa FAQ","https://karsaspa.com/faq/"],
-    ["烏布文化表演","https://ubudcommunity.com/cultural-performances/"],
-    ["Sundays 海灘俱樂部","https://www.sundaysbeachclub.com/daily-beach-pass/"],
-    ["One Eighty FAQ","https://oneeightybali.com/faq/"],
-    ["Museum Pasifika","https://www.museum-pasifika.com/"],
-    ["華航 DPS 櫃台","https://www.china-airlines.com/hk/en/prepare-for-the-fly/information/airport-and-vip-lounge"],
-    ["e-VOA 官網","https://evisa.imigrasi.go.id/"],
-    ["All Indonesia 入境卡","https://allindonesia.imigrasi.go.id/"],
-    ["Love Bali 觀光稅","https://lovebali.baliprov.go.id/faq"],
-    ["台灣駐泗水辦事處","https://www.roc-taiwan.org/idsub_en/post/138.html"]
-  ];
-  const srcList=document.getElementById('srcl');
-  for(const [name,url] of SRC){
-    const li=document.createElement('li');const a=document.createElement('a');
-    a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=name;
-    const s=document.createElement('span');s.textContent=url;a.appendChild(s);li.appendChild(a);srcList.appendChild(li);
+  const topBar = document.querySelector('header.top');
+  const chipNav = document.getElementById('chips');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (topBar && chipNav) {
+    let headerHeight = 96;
+    const syncHeaderHeight = () => {
+      headerHeight = Math.ceil(topBar.getBoundingClientRect().height);
+      document.documentElement.style.setProperty('--hdr', headerHeight + 'px');
+    };
+    syncHeaderHeight();
+    if ('ResizeObserver' in window) new ResizeObserver(syncHeaderHeight).observe(topBar);
+    else window.addEventListener('resize', syncHeaderHeight);
+
+    const chipLinks = [...chipNav.querySelectorAll('a[href^="#"]')];
+    const chapterIds = new Set(chipLinks.map(link => link.getAttribute('href').slice(1)));
+    const sections = [...document.querySelectorAll('main [id]')].filter(section => chapterIds.has(section.id));
+    let activeId = '';
+    let clickLockUntil = 0;
+    let scrollTicking = false;
+
+    const setActive = (id) => {
+      if (!id || id === activeId || !chapterIds.has(id)) return;
+      activeId = id;
+      for (const link of chipLinks) {
+        const active = link.getAttribute('href') === '#' + id;
+        link.classList.toggle('on', active);
+        if (active) {
+          link.setAttribute('aria-current', 'location');
+          const navLeft = chipNav.getBoundingClientRect().left;
+          const linkLeft = link.getBoundingClientRect().left;
+          const left = chipNav.scrollLeft + linkLeft - navLeft + (link.offsetWidth - chipNav.clientWidth) / 2;
+          chipNav.scrollTo({left, behavior: reduceMotion ? 'auto' : 'smooth'});
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      }
+    };
+    const updateActiveFromScroll = () => {
+      if (Date.now() < clickLockUntil || !sections.length) return;
+      const line = headerHeight + 48;
+      let current = sections[0];
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top > line) break;
+        current = section;
+      }
+      const atBottom = Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 2;
+      if (atBottom && window.scrollY > 0) current = sections[sections.length - 1];
+      setActive(current.id);
+    };
+    window.addEventListener('scroll', () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        scrollTicking = false;
+        updateActiveFromScroll();
+      });
+    }, {passive: true});
+    chipLinks.forEach(link => link.addEventListener('click', () => {
+      setActive(link.getAttribute('href').slice(1));
+      clickLockUntil = Date.now() + (reduceMotion ? 150 : 900);
+    }));
+    window.addEventListener('scrollend', () => {
+      if (clickLockUntil) {
+        clickLockUntil = 0;
+        return;
+      }
+      updateActiveFromScroll();
+    });
+    setActive(window.location.hash.slice(1) || sections[0]?.id);
+    requestAnimationFrame(updateActiveFromScroll);
   }
 
-  // 導覽列：依實際頂欄高度設定捲動偏移（--hdr），避免標題被黏性頂欄蓋住
-  const reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const topBar=document.querySelector('header.top');
-  let headerHeight=96;
-  const syncHeaderHeight=()=>{headerHeight=Math.ceil(topBar.getBoundingClientRect().height);document.documentElement.style.setProperty('--hdr',headerHeight+'px')};
-  syncHeaderHeight();
-  if('ResizeObserver' in window)new ResizeObserver(syncHeaderHeight).observe(topBar);
-  else window.addEventListener('resize',syncHeaderHeight);
+  const todayLink = document.getElementById('today-link');
+  const todayStatus = document.getElementById('today-status');
+  const dayCards = [...document.querySelectorAll('article.day[id]')];
+  if (todayLink || todayStatus || dayCards.length) {
+    const baliClock = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Makassar',
+      year: 'numeric', month: 'numeric', day: 'numeric',
+      hour: 'numeric', minute: 'numeric', second: 'numeric', hourCycle: 'h23'
+    });
+    const returnHref = todayLink?.getAttribute('href') || '#days';
+    const idleLinkText = todayLink?.textContent.trim() || '行程';
+    const idleStatusText = todayStatus?.textContent || '';
+    let dateShown = '';
+    let activeDayCard;
+    let midnightTimer;
 
-  // 導覽列：捲動時標示目前章節
-  const chipNav=document.getElementById('chips');
-  const chipLinks=[...chipNav.querySelectorAll('a')];
-  const sectionEls=chipLinks.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
-  let activeId='';
-  const setActive=id=>{
-    if(!id||id===activeId)return;activeId=id;
-    for(const a of chipLinks){
-      const on=a.getAttribute('href')==='#'+id;
-      a.classList.toggle('on',on);
-      if(on){a.setAttribute('aria-current','true');
-        const left=a.offsetLeft-chipNav.clientWidth/2+a.offsetWidth/2;
-        try{chipNav.scrollTo({left,behavior:reduceMotion?'auto':'smooth'})}catch(e){chipNav.scrollLeft=left}
-      }else a.removeAttribute('aria-current');
+    const updateToday = () => {
+      clearTimeout(midnightTimer);
+      const now = new Date();
+      const parts = Object.fromEntries(baliClock.formatToParts(now).map(part => [part.type, part.value]));
+      const date = parts.year + '-' + parts.month + '-' + parts.day;
+      if (date !== dateShown) {
+        dateShown = date;
+        activeDayCard?.classList.remove('today');
+        if (activeDayCard) document.querySelector('[data-day= + activeDayCard.id + ]')?.classList.remove('today-overview');
+        activeDayCard?.querySelector('.today-label')?.remove();
+        activeDayCard = parts.year === '2027' && Number(parts.month) === 5
+          ? dayCards.find(card => card.id === 'd' + Number(parts.day))
+          : undefined;
+        if (activeDayCard) {
+          activeDayCard.classList.add('today');
+          document.querySelector('[data-day= + activeDayCard.id + ]')?.classList.add('today-overview');
+          const badge = document.createElement('span');
+          badge.className = 'today-label';
+          badge.textContent = '今天';
+          activeDayCard.querySelector('.base')?.prepend(badge);
+        }
+        if (todayLink) {
+          todayLink.setAttribute('href', activeDayCard ? '#' + activeDayCard.id : returnHref);
+          todayLink.textContent = activeDayCard ? '今天 5/' + Number(parts.day) : idleLinkText;
+          if (activeDayCard) todayLink.setAttribute('aria-label', '今天 5/' + Number(parts.day) + '，查看峇里島當日行程');
+          else todayLink.removeAttribute('aria-label');
+        }
+        if (todayStatus) {
+          todayStatus.textContent = activeDayCard
+            ? '峇里島當地今天是 5/' + Number(parts.day) + '。'
+            : idleStatusText;
+        }
+      }
+      const secondsSinceMidnight = Number(parts.hour) * 3600 + Number(parts.minute) * 60 + Number(parts.second);
+      const untilMidnight = (86400 - secondsSinceMidnight) * 1000 - now.getMilliseconds();
+      midnightTimer = setTimeout(updateToday, untilMidnight + 100);
+    };
+    updateToday();
+    window.addEventListener('focus', updateToday);
+    window.addEventListener('pageshow', updateToday);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) updateToday();
+    });
+  }
+
+  const boxes = [...document.querySelectorAll('#cklist input[type=checkbox]')];
+  const countEl = document.getElementById('ckc');
+  const clearButton = document.getElementById('ckr');
+  if (boxes.length && countEl) {
+    const storageKey = 'bali2027-checklist-v1';
+    let saved = {};
+    let storageAvailable = true;
+    let previousChecks;
+    let storedText;
+    try {
+      storedText = localStorage.getItem(storageKey);
+    } catch {
+      storageAvailable = false;
     }
-  };
-  // 目前章節＝頂端已捲過頂欄下緣（含容差）的最後一個章節；捲到頁底時取最後一個
-  let clickLockUntil=0;
-  const updateActiveFromScroll=()=>{
-    if(Date.now()<clickLockUntil)return;
-    const line=headerHeight+48;
-    let current=sectionEls[0];
-    for(const el of sectionEls){if(el.getBoundingClientRect().top<=line)current=el;else break}
-    const atBottom=Math.ceil(window.scrollY+window.innerHeight)>=document.documentElement.scrollHeight-2;
-    if(atBottom&&window.scrollY>0)current=sectionEls[sectionEls.length-1];
-    setActive(current.id);
-  };
-  let scrollTicking=false;
-  window.addEventListener('scroll',()=>{
-    if(scrollTicking)return;scrollTicking=true;
-    requestAnimationFrame(()=>{scrollTicking=false;updateActiveFromScroll()});
-  },{passive:true});
-  // 點選晶片時直接標示該章節，平滑捲動期間暫停自動判斷
-  chipLinks.forEach(a=>a.addEventListener('click',()=>{
-    setActive(a.getAttribute('href').slice(1));
-    clickLockUntil=Date.now()+(reduceMotion?150:900);
-  }));
-  // 點選後的平滑捲動結束：保留點選的章節（頁底附近的短章節才不會被改成最後一個）
-  window.addEventListener('scrollend',()=>{if(clickLockUntil){clickLockUntil=0;return}updateActiveFromScroll()});
-  setActive('top');
-  updateActiveFromScroll();
-
-  // 旅途中：自動標示今天
-  const now=new Date();
-  if(now.getFullYear()===2027&&now.getMonth()===4){
-    const card=document.getElementById('d'+now.getDate());
-    if(card){card.classList.add('today');const h=card.querySelector('.base');
-      if(h){const t=document.createElement('span');t.textContent='今天';t.style.background='var(--coral)';t.style.color='var(--card)';h.prepend(t)}}
+    if (storedText) {
+      try {
+        saved = JSON.parse(storedText) || {};
+      } catch {
+        saved = {};
+      }
+    }
+    const updateCount = (message = '') => {
+      const count = boxes.filter(box => box.checked).length;
+      const storageText = storageAvailable
+        ? '這個瀏覽器與開啟方式會保留進度，兩台手機各自記錄。'
+        : '這個瀏覽器或預覽無法儲存進度，關閉後可能消失。';
+      countEl.textContent = '已完成 ' + count + ' / ' + boxes.length + '。' + (message ? message + ' ' : ' ') + storageText;
+      if (clearButton) {
+        clearButton.textContent = previousChecks ? '復原勾選' : '清除勾選';
+        clearButton.disabled = !previousChecks && count === 0;
+      }
+    };
+    const saveState = () => {
+      const state = Object.fromEntries(boxes.filter(box => box.checked).map(box => [box.id, 1]));
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(state));
+        storageAvailable = true;
+      } catch {
+        storageAvailable = false;
+      }
+    };
+    boxes.forEach(box => {
+      box.checked = Boolean(saved[box.id]);
+      box.addEventListener('change', () => {
+        previousChecks = undefined;
+        saveState();
+        updateCount();
+      });
+    });
+    clearButton?.addEventListener('click', () => {
+      if (previousChecks) {
+        const restoredChecks = previousChecks;
+        previousChecks = undefined;
+        boxes.forEach(box => { box.checked = restoredChecks.has(box.id); });
+        saveState();
+        updateCount('已復原勾選。');
+      } else {
+        previousChecks = new Set(boxes.filter(box => box.checked).map(box => box.id));
+        boxes.forEach(box => { box.checked = false; });
+        saveState();
+        updateCount('已清除勾選。按「復原勾選」可還原。');
+      }
+    });
+    if (clearButton) clearButton.hidden = false;
+    updateCount();
   }
 
-  // 準備清單：勾選狀態存在 localStorage
-  const CK_KEY='bali2027-checklist-v1';
-  const boxes=[...document.querySelectorAll('#cklist input[type=checkbox]')];
-  const countEl=document.getElementById('ckc');
-  let saved={};
-  let storageOk=true;
-  try{saved=JSON.parse(localStorage.getItem(CK_KEY)||'{}')||{}}catch(e){saved={};storageOk=false}
-  const updateCount=()=>{const n=boxes.filter(b=>b.checked).length;countEl.textContent='已完成 '+n+' / '+boxes.length+(storageOk?'（只存在這台裝置）':'（此瀏覽器無法儲存勾選）')};
-  const saveState=()=>{const o={};boxes.forEach(b=>{if(b.checked)o[b.id]=1});try{localStorage.setItem(CK_KEY,JSON.stringify(o));storageOk=true}catch(e){storageOk=false}};
-  boxes.forEach(b=>{b.checked=!!saved[b.id];b.addEventListener('change',()=>{saveState();updateCount()})});
-  document.getElementById('ckr').addEventListener('click',()=>{boxes.forEach(b=>{b.checked=false});saveState();updateCount()});
-  updateCount();
-
-  // 複製按鈕：clipboard API，失敗時用 textarea 備援
-  const msg=document.getElementById('cpmsg');
-  const fallbackCopy=text=>{
-    const ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
-    // 16px 避免 iOS 聚焦時自動放大
-    ta.style.position='fixed';ta.style.top='0';ta.style.opacity='0';ta.style.fontSize='16px';document.body.appendChild(ta);
-    ta.select();ta.setSelectionRange(0,text.length);let ok=false;
-    try{ok=document.execCommand('copy')}catch(e){ok=false}
-    document.body.removeChild(ta);return ok;
+  const copyMessage = document.getElementById('cpmsg');
+  const fallbackCopy = (text) => {
+    const field = document.createElement('textarea');
+    field.value = text;
+    field.setAttribute('readonly', '');
+    field.style.cssText = 'position:fixed;top:0;opacity:0;font-size:16px';
+    document.body.appendChild(field);
+    field.select();
+    field.setSelectionRange(0, text.length);
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } catch {
+      ok = false;
+    } finally {
+      field.remove();
+    }
+    return ok;
   };
-  const flash=(btn,ok)=>{
-    btn.textContent=ok?'已複製':'請長按文字複製';btn.classList.toggle('done',ok);
-    msg.textContent=ok?'已複製到剪貼簿':'無法自動複製，請長按文字手動複製';
-    // 連按時先清掉上一個還原計時，避免文字提早還原
-    clearTimeout(btn._resetTimer);
-    btn._resetTimer=setTimeout(()=>{btn.textContent='複製';btn.classList.remove('done')},1800);
+  const flashCopyResult = (button, ok) => {
+    button.textContent = ok ? '已複製' : '請長按文字複製';
+    button.classList.toggle('done', ok);
+    if (copyMessage) {
+      copyMessage.textContent = ok ? '已複製到剪貼簿' : '無法自動複製，請長按文字手動複製';
+    }
+    clearTimeout(button.resetTimer);
+    button.resetTimer = setTimeout(() => {
+      button.textContent = '複製';
+      button.classList.remove('done');
+    }, 1800);
   };
-  document.querySelectorAll('[data-copy]').forEach(btn=>{
-    // 四個按鈕都叫「複製」，以模板標題補上可辨識的無障礙名稱
-    const title=btn.closest('.tp')?.querySelector('h3');
-    if(title)btn.setAttribute('aria-label','複製：'+title.textContent.trim());
-    btn.addEventListener('click',async()=>{
-      const el=document.getElementById(btn.dataset.copy);if(!el)return;
-      const text=el.textContent.trim();
-      try{
-        if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);flash(btn,true)}
-        else flash(btn,fallbackCopy(text));
-      }catch(e){flash(btn,fallbackCopy(text))}
+  document.querySelectorAll('[data-copy]').forEach(button => {
+    const title = button.closest('.tp')?.querySelector('h3');
+    if (title) button.setAttribute('aria-label', '複製：' + title.textContent.trim());
+    button.addEventListener('click', async () => {
+      const template = document.getElementById(button.dataset.copy);
+      if (!template) return;
+      const text = template.textContent.trim();
+      let copied = false;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        }
+      } catch {
+        copied = false;
+      }
+      if (!copied) copied = fallbackCopy(text);
+      flashCopyResult(button, copied);
     });
   });
+}
+</script>
+<script>
+{
+  const board = document.getElementById('orders');
+  const notice = document.getElementById('order-storage-status');
+  const orderKey = 'bali2027-bookings-v1';
+  const choices = {pending: '待填', asking: '詢價中', confirmed: '已確認', skipped: '略過'};
+  let entries = {};
+  let storageAvailable = true;
+  let unsaved = false;
+
+  try {
+    const loaded = JSON.parse(localStorage.getItem(orderKey) || '{}');
+    if (loaded && typeof loaded === 'object' && !Array.isArray(loaded)) entries = loaded;
+  } catch {
+    storageAvailable = false;
+  }
+
+  const safeMapUrl = (raw) => {
+    try {
+      const url = new URL(raw);
+      return url.protocol === 'https:' ? url.href : '';
+    } catch {
+      return '';
+    }
+  };
+
+  const orders = Array.from(board.querySelectorAll('[data-order]'));
+  function refreshOrder(order) {
+    const fields = Array.from(order.querySelectorAll('[data-field]'));
+    const fieldsByName = Object.fromEntries(fields.map((field) => [field.dataset.field, field]));
+    const status = fieldsByName.status.value;
+    const badge = order.querySelector('.booking-status');
+    badge.textContent = choices[status] || choices.pending;
+    badge.dataset.status = status;
+    const link = order.querySelector('.saved-pin');
+    const mapUrl = safeMapUrl(fieldsByName.pin.value.trim());
+    link.hidden = !mapUrl;
+    if (mapUrl) link.href = mapUrl;
+    else link.removeAttribute('href');
+  }
+
+  function updateNotice() {
+    const confirmed = orders.filter((order) => order.querySelector('[data-field="status"]').value === 'confirmed').length;
+    const status = storageAvailable
+      ? '資料儲存在目前的瀏覽器，兩支手機各自記錄。'
+      : unsaved
+        ? '這次輸入尚未儲存。可先複製重點，關頁前保存。'
+        : '目前瀏覽器未能讀取儲存資料。';
+    notice.textContent = '已確認 ' + confirmed + ' / ' + orders.length + '。' + status;
+  }
+
+  for (const order of orders) {
+    const row = entries[order.dataset.order];
+    const fields = Array.from(order.querySelectorAll('[data-field]'));
+    if (row && typeof row === 'object') {
+      for (const field of fields) {
+        if (typeof row[field.dataset.field] === 'string') field.value = row[field.dataset.field];
+        if (field.dataset.field === 'status' && !(field.value in choices)) field.value = 'pending';
+      }
+    }
+    refreshOrder(order);
+
+    order.addEventListener('input', () => {
+      const values = Object.fromEntries(fields.map((field) => [field.dataset.field, field.value.trim()]));
+      entries[order.dataset.order] = values;
+      refreshOrder(order);
+      try {
+        localStorage.setItem(orderKey, JSON.stringify(entries));
+        storageAvailable = true;
+        unsaved = false;
+      } catch {
+        storageAvailable = false;
+        unsaved = true;
+      }
+      updateNotice();
+    });
+  }
+  function revealOrder(hash) {
+    if (!hash.startsWith('#order-')) return;
+    const panel = document.getElementById(hash.slice(1));
+    if (panel && board.contains(panel)) panel.open = true;
+  }
+  for (const link of document.querySelectorAll('a[href^="#order-"]')) {
+    link.addEventListener('click', () => revealOrder(link.hash));
+  }
+  window.addEventListener('hashchange', () => revealOrder(window.location.hash));
+  revealOrder(window.location.hash);
+  updateNotice();
 }
 </script>
 </body>
