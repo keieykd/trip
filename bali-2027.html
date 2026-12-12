@@ -66,7 +66,7 @@ section.band{padding:28px 0 8px}
   <nav class="chips" id="chips" aria-label="章節導覽">
     <a href="#top">總覽</a><a href="#stay">住宿</a><a href="#map">方位圖</a><a href="#days">八天速覽</a>
     <a href="#d22">5/22</a><a href="#d23">5/23</a><a href="#d24">5/24</a><a href="#d25">5/25</a><a href="#d26">5/26</a><a href="#d27">5/27</a><a href="#d28">5/28</a><a href="#d29">5/29</a>
-    <a href="#flow">備案</a><a href="#orders">訂單</a><a href="#wx">天氣</a><a href="#car">交通</a><a href="#money">預算</a><a href="#prep">準備</a><a href="#entry">入境</a><a href="#sos">緊急</a><a href="#tpl">模板</a><a href="#todo">待查</a><a href="#context">規劃脈絡</a><a href="#src">來源</a>
+    <a href="#flow">備案</a><a href="#orders">訂單</a><a href="#wx">天氣</a><a href="#car">交通</a><a href="#money">預算</a><a href="#prep">準備</a><a href="#entry">入境</a><a href="#sos">緊急</a><a href="#tpl">模板</a><a href="#todo">待確認</a><a href="#context">規劃脈絡</a><a href="#src">來源</a>
   </nav>
 </header>
 
@@ -131,7 +131,7 @@ section.band{padding:28px 0 8px}
       <a href="#flow">天候備案</a>
     </div>
     <p class="caption">航班時間以華航管理行程與航空公司通知為準。</p><p id="today-status" class="caption" aria-live="polite"></p>
-    <p class="updates">兩人含機票預估約 NT$104,900，整趟抓 NT$110,000。<a href="#money">查看預算</a></p>
+    <p class="updates">兩人預估約 NT$107,793（含 Sundays），無硬上限，NT$110,000 為參考。<a href="#money">查看預算</a></p>
   </div>
 </section>
 <style>
@@ -203,13 +203,13 @@ section.band{padding:28px 0 8px}
   <h2 id="t-days">八天速覽</h2>
   <ul class="overview-list">
     <li data-day="d22" class="inland"><a href="#d22"><span class="date">5/22<span class="overnight">六 · 烏布</span></span><span><b>抵達峇里島</b><span class="subevent">接機、入住、早睡</span></span></a></li>
-    <li data-day="d23" class="inland"><a href="#d23"><span class="date">5/23<span class="overnight">日 · 烏布</span></span><span><b>Ayung 河泛舟</b><span class="subevent">有精神再去猴林；20:30 前睡</span></span></a></li>
-    <li data-day="d24" class="inland"><a href="#d24"><span class="date">5/24<span class="overnight">一 · 烏布</span></span><span><b>巴杜爾日出健行</b><span class="subevent">02:00 出發；16:00 Karsa 待訂</span></span></a></li>
-    <li data-day="d25" class="coast"><a href="#d25"><span class="date">5/25<span class="overnight">二 · 金巴蘭</span></span><span><b>換住宿＋夕陽海鮮</b><span class="subevent">清晨為火山備用</span></span></a></li>
-    <li data-day="d26" class="coast"><a href="#d26"><span class="date">5/26<span class="overnight">三 · 金巴蘭</span></span><span><b>佩尼達浮潛</b><span class="subevent">鬼蝠魟；06:30 接送</span></span></a></li>
-    <li data-day="d27" class="coast"><a href="#d27"><span class="date">5/27<span class="overnight">四 · 金巴蘭</span></span><span><b>海況備用日</b><span class="subevent">沒用到就去 Sundays</span></span></a></li>
-    <li data-day="d28" class="coast"><a href="#d28"><span class="date">5/28<span class="overnight">五 · 金巴蘭</span></span><span><b>烏魯瓦圖火舞</b><span class="subevent">15:00 出發；18:00 場待購票</span></span></a></li>
-    <li data-day="d29" class="coast"><a href="#d29"><span class="date">5/29<span class="overnight">六 · 返台</span></span><span><b>送機</b><span class="subevent">11:45 上車目標</span></span></a></li>
+    <li data-day="d23" class="inland"><a href="#d23"><span class="date">5/23<span class="overnight">日 · 烏布</span></span><span><b>Ayung 泛舟</b><span class="subevent">下午休息；猴林選配</span></span></a></li>
+    <li data-day="d24" class="inland"><a href="#d24"><span class="date">5/24<span class="overnight">一 · 烏布</span></span><span><b>巴杜爾日出健行</b><span class="subevent">約 02:00 接車；16:00 Karsa 待訂</span></span></a></li>
+    <li data-day="d25" class="coast"><a href="#d25"><span class="date">5/25<span class="overnight">二 · 金巴蘭</span></span><span><b>轉宿直達＋海鮮</b><span class="subevent">補登只限 5/24 沒開爬</span></span></a></li>
+    <li data-day="d26" class="coast"><a href="#d26"><span class="date">5/26<span class="overnight">三 · 金巴蘭</span></span><span><b>佩尼達浮潛</b><span class="subevent">小團共乘；時間依訂單</span></span></a></li>
+    <li data-day="d27" class="coast"><a href="#d27"><span class="date">5/27<span class="overnight">四 · 金巴蘭</span></span><span><b>Sundays 海灘俱樂部</b><span class="subevent">有條件才補浮潛</span></span></a></li>
+    <li data-day="d28" class="coast"><a href="#d28"><span class="date">5/28<span class="overnight">五 · 金巴蘭</span></span><span><b>直達烏魯瓦圖＋Kecak</b><span class="subevent">14:00 出發；18:00 優先</span></span></a></li>
+    <li data-day="d29" class="coast"><a href="#d29"><span class="date">5/29<span class="overnight">六 · 返台</span></span><span><b>送機</b><span class="subevent">11:45 出發</span></span></a></li>
   </ul>
   <p class="note" style="margin-top:10px"><span class="tag ok">已核</span> 目前有官方或業者資訊　<span class="tag est">估</span> 排程或費用估算　<span class="tag chk">待重查</span> 2027/5 前確認</p>
 </div></section>
@@ -272,256 +272,208 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
   <ol class="tl">
     <li><span class="t">09:10</span><span class="i">CI771 桃園 T1 起飛</span></li>
     <li><span class="t">14:35</span><span class="i">落地 DPS 國際航廈</span></li>
-    <li><span class="t">15:35–16:35</span><span class="i">目標見到司機（入境排隊可能 45–90 分鐘）</span></li>
-    <li class="k"><span class="t">17:00</span><span class="i">仍未接上車就通知飯店晚到。若已出關且原司機失聯，先聯絡車行，再到 GrabCar Lounge 候車</span></li>
-    <li><span class="t">17:00–19:30</span><span class="i">預計入住烏布（機場 → 烏布 90–150 分鐘，最晚可能 20:00）。印尼 5/17–5/20 連假，當地人請 5/21 一天可連休到 5/23，路上可能較擠</span></li>
-    <li><span class="t">晚上</span><span class="i">19:00 前到就走去平行的 Jl. Monkey Forest 吃飯（例如 Pasir 地中海海鮮、ORYn 窯烤，比印尼菜不容易辣）；晚到就飯店或外送。跟飯店確認 5/25 能否延後退房到 13:00，以及凌晨 02:00 接送車停在哪裡</span></li>
+    <li><span class="t">15:35–16:35</span><span class="i">估計見到司機（入境排隊可能 45–90 分鐘）<span class="tag est">估</span></span></li>
+    <li class="k"><span class="t">17:00</span><span class="i">仍未接上車就通知車行和飯店。已出關而司機失聯 → 先向原車行查單，再決定是否改用 Grab</span></li>
+    <li><span class="t">17:00–19:30</span><span class="i">預計入住烏布：機場 → 烏布另抓 90–150 分鐘，入住還要留時間 <span class="tag est">估</span></span></li>
+    <li><span class="t">晚上</span><span class="i">晚餐預設就近、飯店或外送；晚到就取消固定餐廳。早睡</span></li>
   </ol>
+  <div class="pt"><p class="note">向 Tejaprana 確認：凌晨接送點（車只能開到 Bisma 路上）；5/25 如需延退到 13:00 是否可行、費用多少（只在補登版需要）。當天入住晚，不必硬撐隔天所有行程。</p></div>
   <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=International+Arrivals+I+Gusti+Ngurah+Rai+International+Airport+Bali" target="_blank" rel="noopener noreferrer">DPS 國際航廈到達區</a><a href="https://www.grab.com/global/airport-rides/i-gusti-ngurah-rai-international-airport/" target="_blank" rel="noopener noreferrer">Grab 機場上車指引</a><a href="#order-arrival">接機訂單</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tejaprana+Bisma+Jalan+Bisma+Ubud+Bali" target="_blank" rel="noopener noreferrer">Tejaprana Bisma 導航</a><a href="#order-ubud-hotel">烏布飯店</a></div></div>
-  <details><summary>最遲切換</summary><div class="dc">17:00 若仍在行李轉盤，先傳訊給司機與飯店。若已出關但司機失聯，聯絡預約車行並確認原單狀態，再用機場 GrabCar Lounge。晚餐改飯店或外送。</div></details>
-  <details><summary>車程</summary><div class="dc">機場 → 烏布抓 90–150 分鐘，再加上飯店巷道與辦入住的時間。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">任何固定時間的外出晚餐。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>接機待填：到達層出口／集合點、車行 WhatsApp、司機與車牌、航班延誤等待規則。入住 Tejaprana Bisma；接機以飯店大廳定位為準。</li><li>e-VOA、All Indonesia 入境卡、Love Bali 觀光稅的 QR 都要存離線版</li></ul></div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">在飯店吃，或叫外送。</div></details>
+  <details><summary>車程</summary><div class="dc">機場 → 烏布抓 90–150 分鐘；週六下午可能更塞。印尼 5/17–5/20 連假，當地人請 5/21 一天可連休到 5/23。</div></details>
+  <details><summary>訂單與門票</summary><div class="dc"><ul><li>接機索取：國際到達區集合定位、司機姓名、電話、車牌、延誤等候條款；送達點以飯店大廳定位為準</li><li>e-VOA、All Indonesia、Love Bali 的 QR 都存離線版</li></ul></div></details>
+  <details><summary>晚餐</summary><div class="dc">19:00 前到、還有精神：可走去平行的 Jl. Monkey Forest（例：Pasir 地中海海鮮、ORYn 窯烤，比印尼菜不易辣）。點餐出示無辣印尼文（見模板）。</div></details>
 </article>
 
 <article class="day u" id="d23" aria-labelledby="date-23 t23">
-  <div class="dh"><div class="dd" id="date-23">5/23<small>週日</small></div><h2 id="t23">Ayung 河泛舟＋（可選）聖猴森林</h2><div class="base"><span>Tejaprana Bisma</span><span>業者接送＋步行</span></div></div>
+  <div class="dh"><div class="dd" id="date-23">5/23<small>週日</small></div><h2 id="t23">Ayung 泛舟 → 回飯店休息，猴林選配</h2><div class="base"><span>Tejaprana Bisma</span><span>業者接送</span></div></div>
   <ol class="tl">
-    <li class="k"><span class="t">08:00 左右</span><span class="i">泛舟業者到飯店接（實際時間以業者前一天通知為準）。穿可濕衣物、有後帶的涼鞋或運動鞋</span></li>
-    <li><span class="t">上午</span><span class="i">報到、換裝、安全說明，走樓梯下到河邊；在水上約 2 小時</span></li>
-    <li><span class="t">中午</span><span class="i">上岸、沖澡、自助午餐</span></li>
-    <li><span class="t">13:30 左右</span><span class="i">回到飯店，午睡或泡私人泳池</span></li>
-    <li><span class="t">15:30 前</span><span class="i">14:30 看體力：還有精神就步行約 6 分鐘到聖猴森林，15:30 前進場、逛 45 分鐘內；太累就改 5/25 上午</span></li>
-    <li class="k"><span class="t">19:00</span><span class="i">查山區預報與火山警戒，傳訊給嚮導確認明天 02:00 照常出發</span></li>
-    <li class="k"><span class="t">20:00–20:30</span><span class="i">附近簡單吃完就睡</span></li>
+    <li><span class="t">早上</span><span class="i">飯店早餐（先問能否銜接接車時間）</span></li>
+    <li class="k"><span class="t">08:15–08:45</span><span class="i">Mason 上午場烏布接送 <span class="tag chk">待確認：WhatsApp +62 811 3979 480</span>。日期、接人地點、午餐、回程時間與退改以正式憑證為準</span></li>
+    <li><span class="t">上午</span><span class="i">報到、換裝、安全說明，走樓梯下到河邊；水上約 2 小時</span></li>
+    <li><span class="t">中午</span><span class="i">上岸、沖澡、午餐</span></li>
+    <li><span class="t">下午</span><span class="i">預設回飯店午睡</span></li>
+    <li><span class="t">15:30 前</span><span class="i">選配：早回、沒下大雨、兩人仍有精神，才步行約 6 分鐘去猴林短逛</span></li>
+    <li class="k"><span class="t">傍晚</span><span class="i">晚餐提前，洗澡、打包健行背包，盡早睡（20:30 才上床只剩約 5 小時，優先拿掉猴林與晚間活動）</span></li>
   </ol>
-  <div class="pt"><div class="warn"><b>樓梯：</b>上下河邊有數百階陡梯，膝蓋不好要放慢。貴重物留飯店，眼鏡加防落繩。</div></div>
-  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.klook.com/zh-TW/activity/24127-white-water-rafting-mason-adventures-bali/" target="_blank" rel="noopener noreferrer">Mason 泛舟（Klook）</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Sacred+Monkey+Forest+Sanctuary+Ubud+Bali" target="_blank" rel="noopener noreferrer">聖猴森林</a><a href="#order-rafting">泛舟訂單</a></div></div>
-  <details><summary>最遲切換</summary><div class="dc">業者因水位或天候取消 → 照業者安排改期或退款；當天改成料理課、ARMA 美術館或在飯店休息。猴林營業時間各來源不一致（有寫 09:00–17:00，也有寫 09:00–18:00、17:00 停售），所以排 15:30 前進場；出發前再查官網。</div></details>
-  <details><summary>車程與步行</summary><div class="dc">烏布到 Ayung 河基地約 20–30 分鐘（業者接送）。飯店到猴林步行約 6 分鐘。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">猴林（可移到 5/25 早上）。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>首選 Mason Adventures：Klook 台灣站每人約 NT$1,248，含烏布飯店來回接送、午餐、淋浴、保險 <span class="tag est">估：以下單頁為準</span></li><li>備案 Red Paddle：Klook 每人約 NT$890，24 小時前取消全額退款</li><li>結帳前確認頁面寫「免費取消」；沒有就改走 Mason 官網</li><li>聖猴森林成人 IDR 130k；營業時間來源不一致，15:30 前進場最保險 <span class="tag chk">待重查</span></li><li>5/23（日）是連假最後一天，泛舟可能較擠，提早訂</li></ul></div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">小雨照常泛舟（反正會濕）；業者停航就改室內行程。猴林遇大雨改 ARMA 美術館。</div></details>
+  <div class="pt"><div class="warn"><b>泛舟前確認：</b>上游雨勢、水位、雷電、上下河的數百階樓梯、裝備與停航條款。戴合身頭盔與救生衣，穿可濕衣褲、防滑且固定腳跟的鞋，另帶乾衣。</div></div>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.klook.com/zh-TW/activity/24127-white-water-rafting-mason-adventures-bali/" target="_blank" rel="noopener noreferrer">Mason 泛舟（Klook）</a><a href="https://masonadventures.com/faq/" target="_blank" rel="noopener noreferrer">Mason 退改 FAQ</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Sacred+Monkey+Forest+Sanctuary+Ubud+Bali" target="_blank" rel="noopener noreferrer">聖猴森林</a><a href="#order-rafting">泛舟訂單</a></div></div>
+  <details><summary>航班延誤或停航</summary><div class="dc">前一天航班延誤、到飯店很晚：依睡眠與原訂單條款決定泛舟；可詢下午場，但不預設能免費改，也不為了下午場犧牲隔天凌晨健行前的休息。泛舟停航：烏布休息、ARMA 等室內景點，或問完全無辣的料理課。5/25 不補泛舟。</div></details>
+  <details><summary>訂單與門票</summary><div class="dc"><ul><li>Mason（官網 FAQ）：提前 2 天以上致電取消收 10% 手續費；少於 2 天、錯過出發或未現身不退；天候或河況由業者取消可全額退或改期。經 Klook 訂以 Klook 條款為準</li><li>聖猴森林：成人 IDR 130,000；09:00–18:00，17:00 最後入場 <span class="tag ok">已核：官網</span>。強風豪雨不去，零食收妥，不餵、不摸猴子</li><li>5/23 是連假最後一天，泛舟要提早訂</li></ul></div></details>
 </article>
 
 <article class="day u" id="d24" aria-labelledby="date-24 t24">
-  <div class="dh"><div class="dd" id="date-24">5/24<small>週一</small></div><h2 id="t24">巴杜爾火山日出健行＋Karsa 雙人 SPA</h2><div class="base"><span>Tejaprana Bisma</span><span>健行團接送</span><span>SPA 來回包車</span></div></div>
+  <div class="dh"><div class="dd" id="date-24">5/24<small>週一</small></div><h2 id="t24">巴杜爾日出健行 → 回飯店午睡 → Karsa</h2><div class="base"><span>Tejaprana Bisma</span><span>私人嚮導接送</span><span>Karsa 預約車</span></div></div>
   <ol class="tl">
-    <li class="k"><span class="t">01:30</span><span class="i">起床，穿長褲、防滑包鞋，帶頭燈、防風外套</span></li>
-    <li class="k"><span class="t">02:00</span><span class="i">健行團來接，車程約 1 小時 15 分（車只能開到 Bisma 路上，接送點先跟飯店與業者確認）</span></li>
-    <li><span class="t">03:30–04:00</span><span class="i">與當地嚮導開始爬（爬升約 700 m，火山碎石路）</span></li>
-    <li><span class="t">06:00 前</span><span class="i">登頂，日出約 06:25；山頂吃早餐</span></li>
-    <li><span class="t">07:30–09:30</span><span class="i">約 07:30–08:00 開始下山，約 09:30 回到登山口；下坡最傷膝蓋，用嚮導的登山杖</span></li>
-    <li><span class="t">約 12:30</span><span class="i">回到飯店，沖澡、午睡</span></li>
-    <li class="k"><span class="t">16:00–17:30</span><span class="i">Karsa 雙人 90 分鐘按摩（預計時段，尚未預約）。去回都請預約車；或搭店家免費接駁從 Karsa 到 Green Tara 再叫車</span></li>
-    <li><span class="t">下午</span><span class="i">泛舟、爬山弄髒的衣服交給飯店或附近洗衣店（按公斤計），請對方 5/24 晚上送回或代收放房內</span></li>
-    <li class="k"><span class="t">18:30</span><span class="i">決定 5/25 要不要重爬：今天沒看到日出、明天預報較好且兩人都有體力才重爬。19:00 前通知嚮導（02:00、不去咖啡園、下山直接回飯店）、飯店（延後退房 13:00）、轉宿司機（改 13:00），先打包、20:00 前睡</span></li>
+    <li><span class="t">前晚／出車前</span><span class="i">再看 MAGMA 火山警戒、當地天氣與嚮導回覆</span></li>
+    <li class="k"><span class="t">01:30</span><span class="i">暫抓起床；約 02:00 接車 <span class="tag est">估</span></span></li>
+    <li><span class="t">清晨</span><span class="i">依嚮導安排登頂看日出（約 06:25，估計）</span></li>
+    <li><span class="t">下山後</span><span class="i">直接回烏布，不加咖啡園、溫泉或其他停點；保留午餐、沖澡與午睡</span></li>
+    <li class="k"><span class="t">14:45–15:00</span><span class="i">預約車出發去 Karsa</span></li>
+    <li class="k"><span class="t">16:00–17:30</span><span class="i">Karsa 雙人 90 分鐘 <span class="tag chk">待訂</span></span></li>
+    <li><span class="t">17:30 後</span><span class="i">預約車回飯店，或搭店家接駁到 Green Tara 再叫車（村內 Grab／Gojek 可送不能接）</span></li>
+    <li><span class="t">18:30</span><span class="i">只評估「今天根本沒開爬」的補登情境；已爬完就照正常版轉宿</span></li>
   </ol>
-  <div class="pt"><div class="alt"><b>溫泉：預設不去</b><br>Batur Natural Hot Spring 外國成人 IDR 190k（含毛巾、置物櫃），池水約 37–40°C，多數只是溫水；賣點是湖景與火山。評論常提蒼蠅多、更衣間濕亂，早上健行團湧入最擠。跟下午的按摩功能重疊，所以不排。若臨時想去：只泡 30–45 分鐘、多喝水，回飯店約 14:00，Karsa 改 17:00（Karsa 營業到 19:00）。要帶泳衣、乾淨衣服、拖鞋，貴重物鎖好。</div></div>
-  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.klook.com/zh-TW/activity/7797-mount-batur-sunrise-trekking-bali/" target="_blank" rel="noopener noreferrer">巴杜爾日出健行（Klook）</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Karsa+Spa+Bangkiang+Sidem+Ubud+Bali" target="_blank" rel="noopener noreferrer">Karsa SPA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Tara+Spa+Ubud+Bangkiang+Sidem+Bali" target="_blank" rel="noopener noreferrer">Green Tara 會合區</a><a href="#order-batur">健行訂單</a><a href="#order-spa">SPA 訂單</a></div></div>
-  <details><summary>最遲切換</summary><div class="dc">5/23 19:00 問嚮導是否照常。火山警戒升級或雷雨 → 不上山，改 5/25 或放棄；只是多雲照常出發。有人不舒服就不爬。</div></details>
-  <details><summary>車程</summary><div class="dc">烏布 → 登山口約 75 分鐘。飯店 → Karsa 抓 15–30 分鐘；Karsa 所在村內 Grab 只能送不能接，回程一定要預約車或搭店家接駁到 Green Tara 再叫車。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">溫泉（若有加）；太累就把 Karsa 改到 5/25 上午或取消（注意訂金退款期限）。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>健行：Klook 私人團含接送，24 小時前取消全額退款 <span class="tag est">估：以下單頁為準</span>；一定要有當地嚮導，入山費約 IDR 100k，確認是否已含</li><li>Karsa 雙人 90 分鐘約 IDR 805k，刷卡另收 3%。下午時段約一週前就滿，越早訂越好。訂金 48 小時前取消可退，16:00 場倒推為 5/22 16:00</li></ul></div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">健行取消 → 睡飽，上午去 ARMA 美術館或料理課，下午照常 SPA；5/25 清晨再試。</div></details>
+  <div class="pt"><div class="warn"><b>不上山：</b>警戒限制、道路不安全、雷電、嚮導建議取消或有人身體不適。已完成健行但雲遮沒看到日出 → 接受結果，5/25 不重爬。</div></div>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas" target="_blank" rel="noopener noreferrer">MAGMA 火山警戒</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Karsa+Spa+Bangkiang+Sidem+Ubud+Bali" target="_blank" rel="noopener noreferrer">Karsa SPA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Tara+Spa+Ubud+Bangkiang+Sidem+Bali" target="_blank" rel="noopener noreferrer">Green Tara 會合區</a><a href="#order-batur">健行訂單</a><a href="#order-spa">SPA 訂單</a></div></div>
+  <details><summary>跟嚮導書面確認</summary><div class="dc">實際登山口、路線、爬升、純步行時間、含山頂停留的總時間、最晚下撤點、早餐、裝備、入山費、取消條件。兩人各備頭燈、防滑包鞋、長褲、防風外套與飲水。</div></details>
+  <details><summary>Karsa</summary><div class="dc">傳統峇里按摩 90 分鐘官網 IDR 350,000，未含 15% 稅服；推算兩人約 IDR 805,000（每人計價待確認）。預約付 50% 訂金，刷卡另收 3%；48 小時前取消退訂金（PayPal）。16:00 場期限是 5/22 16:00，當時可能還在入境，出發前就要確認。</div></details>
+  <details><summary>洗衣</summary><div class="dc">若有送洗，先確認當晚能取回，避免隔天轉宿還在等。</div></details>
 </article>
 
 <article class="day j" id="d25" aria-labelledby="date-25 t25">
-  <div class="dh"><div class="dd" id="date-25">5/25<small>週二</small></div><h2 id="t25">火山備用日 → 換到金巴蘭＋夕陽海鮮</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>轉宿接送</span></div></div>
+  <div class="dh"><div class="dd" id="date-25">5/25<small>週二</small></div><h2 id="t25">轉宿直達金巴蘭＋Muaya 海鮮</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>轉宿接送</span></div></div>
   <ol class="tl">
-    <li><span class="t">上午</span><span class="i">正常版：睡飽、吃早餐、泡泳池；猴林若 5/23 沒去，09:00 去</span></li>
-    <li class="k"><span class="t">11:30–12:00</span><span class="i">退房上車，直達金巴蘭，途中不停（讓前兩天操過的膝蓋休息）</span></li>
-    <li><span class="t">14:00–14:30</span><span class="i">抵達 Le Méridien，15:00 起入住，早到先寄放行李、吃午餐</span></li>
-    <li><span class="t">17:00</span><span class="i">步行 3–5 分鐘到 Muaya 海鮮區，看約 18:05 的夕陽</span></li>
-    <li class="k"><span class="t">20:00</span><span class="i">看明天浪高（BMKG／Windy）並等業者通知；浪高超過約 1.5–2 m 或業者取消 → 浮潛改 5/27</span></li>
+    <li><span class="t">上午</span><span class="i">睡飽、早餐、取洗衣、收行李；5/23 沒去猴林又有精神，可 09:00 短逛</span></li>
+    <li class="k"><span class="t">11:30–12:00</span><span class="i">退房上車，直達金巴蘭，途中不停（車程估 1.5–2.5 小時）</span></li>
+    <li><span class="t">下午</span><span class="i">15:00 起入住，早到先寄放行李、吃午餐</span></li>
+    <li><span class="t">入住時</span><span class="i">確認安靜房與房況；問 5/26 依實際接車時間能否先領兩份早餐盒，領不到就前晚買備用早餐與飲水</span></li>
+    <li><span class="t">約 17:00</span><span class="i">步行去 Muaya 看夕陽（約 18:05）吃海鮮</span></li>
+    <li><span class="t">晚上</span><span class="i">查 5/26 去回兩段海況、等浮潛業者通知</span></li>
   </ol>
-  <div class="pt"><div class="alt"><b>重爬火山版｜5/24 晚上決定</b><br>02:00 出發，跟嚮導講明不去咖啡園與其他加購（表定行程含咖啡園，會拖到 12:30），約 10:30–11:00 回飯店。前一晚先打包，並先請飯店延後退房到 13:00。13:00 上車，約 15:00 到金巴蘭。太累就把海鮮晚餐改到 5/26 晚上（浮潛約 16:00 回）。</div></div>
-  <div class="day-actions"><div class="field-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Meridien+Bali+Jimbaran+Jalan+Bukit+Permai" target="_blank" rel="noopener noreferrer">Le Méridien 導航</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Pantai+Muaya+Jimbaran+Seafood+Bali" target="_blank" rel="noopener noreferrer">Muaya 海鮮區</a><a href="#order-transfer">轉宿接送</a><a href="#order-jimbaran-hotel">金巴蘭飯店</a></div></div>
-  <details><summary>車程</summary><div class="dc">烏布 → 金巴蘭 1.5–2.5 小時。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">海鮮晚餐（可改 5/26 晚上）。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>轉宿接送寫明：上車時間可能是 12:00 或 13:00（重爬版），請司機接受當天早上改時間</li><li>Muaya 是一整區海鮮餐廳，最有名的是 Menega。按重量計價：當面看秤、問每 100 g 價格、稅與服務費，醬料另放、不要辣。兩人不點龍蝦約 IDR 350k–700k</li><li>想要價格透明：去 Kedonganan 魚市自己買海鮮，再付烤工錢（每公斤約 IDR 20–30k）；但看夕陽的氣氛還是 Muaya 海邊較好</li><li>入住時問 5/26 06:30 前能否拿兩份早餐盒</li></ul></div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">海鮮改有遮蔽的座位或飯店餐廳。</div></details>
+  <div class="pt"><div class="alt"><b>補登版（只在 5/24 根本沒開爬時）</b><br>條件全部成立才啟動：清晨天氣良好、兩人體力足、嚮導有位、飯店書面同意延退到 13:00、轉宿司機可改時。前晚先打包，下山直回飯店（回店時間以嚮導書面確認為準），13:00 上車，估 14:30–15:30 抵達金巴蘭。5/25 不排泛舟補場。</div></div>
+  <div class="day-actions"><div class="field-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Meridien+Bali+Jimbaran+Jalan+Bukit+Permai" target="_blank" rel="noopener noreferrer">Le Méridien 導航</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Pantai+Muaya+Jimbaran+Seafood+Bali" target="_blank" rel="noopener noreferrer">Muaya 海鮮區</a><a href="#order-transfer">轉宿接送</a><a href="#order-seafood">海鮮訂位</a></div></div>
+  <details><summary>海鮮注意</summary><div class="dc"><ul><li>訂可改時段或免訂金的餐廳，選雨天有遮蔽的位置；Muaya 最有名的是 Menega</li><li>先確認每公斤或每 100 克計價、秤重、烹調費、稅及服務費再下單；兩人不點龍蝦約 IDR 350k–700k（估）</li><li>醃料、烤醬與配菜都不要辣，醬料另放</li><li>太累或延誤：再視 5/26 實際回店時間移餐，不先鎖死 5/26 17:00</li></ul></div></details>
 </article>
 
 <article class="day j" id="d26" aria-labelledby="date-26 t26">
-  <div class="dh"><div class="dd" id="date-26">5/26<small>週三</small></div><h2 id="t26">佩尼達浮潛：鬼蝠魟＋水晶灣</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>浮潛團接送</span></div></div>
-  <ol class="tl">
-    <li class="k"><span class="t">06:30</span><span class="i">浮潛團到飯店接（帶早餐盒；實際時間以業者通知為準）</span></li>
-    <li><span class="t">07:30–08:00</span><span class="i">Sanur 報到、開船</span></li>
-    <li><span class="t">09:00–12:00</span><span class="i">浮潛 3–4 點：Manta Bay（鬼蝠魟）、Crystal Bay、Gamat Bay 等，依當天海況由船長決定</span></li>
-    <li><span class="t">中午</span><span class="i">午餐</span></li>
-    <li><span class="t">14:00 左右</span><span class="i">回程船</span></li>
-    <li><span class="t">約 16:00</span><span class="i">回到飯店，泡泳池、補防曬</span></li>
-    <li><span class="t">晚上</span><span class="i">飯店附近簡單吃，早點休息</span></li>
-  </ol>
-  <div class="pt">
-    <div class="warn"><b>安全：</b>全程穿救生衣，不坐船頭。Manta Point 浪大流強，2026/2 有遊客在此浮潛身亡。水溫約 20–26°C，建議穿全身防寒衣（也防曬）。有人暈船或不舒服就留在船上。</div>
-    <p class="note">鬼蝠魟 5–9 月較常出現，但不保證看到。海況：<a href="https://maritim.bmkg.go.id/cuaca/perairan/selat-badung" target="_blank" rel="noopener noreferrer">巴東海峽</a>　·　<a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur" target="_blank" rel="noopener noreferrer">Sanur 港</a>　·　<a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida" target="_blank" rel="noopener noreferrer">佩尼達港</a></p>
+  <div class="dh"><div class="dd" id="date-26">5/26<small>週三</small></div><h2 id="t26">佩尼達浮潛主日</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>浮潛業者接送</span></div></div>
+  <div class="pt" style="padding-top:12px"><p><b>浮潛仍待訂。</b>小團共乘優先；業者交代不清入水人數、帶隊方式與安全配置，再比私人船。接車、開船、回船與回飯店的時間全部以實際訂單為準。</p>
+    <p class="note">出門時間從實際關櫃倒推，另留飯店到港區、下車走路、找櫃與塞車時間。例：08:00 開船、07:30 截止 → 65 分車程＋20 分找櫃＋10 分緩衝，最晚約 05:55 離店。只有實際訂單符合這個例子才用。</p>
+    <div class="warn"><b>安全：</b>船有開也要逐站評估是否下水：參考港務、BMKG、船長與現場風、浪、流、能見度和體力；不要把單一浪高數字當安全線。兩人保持視距、不追不碰鬼蝠魟、全程依船員指示穿合身浮具；不想下水就留船。</div>
   </div>
-  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.klook.com/en-US/activity/122675-snorkeling-experience-in-nusa-penida-4-snorkeling-spots/" target="_blank" rel="noopener noreferrer">浮潛團參考（Klook）</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Pelabuhan+Sanur+Matahari+Terbit+Bali" target="_blank" rel="noopener noreferrer">Sanur 港區</a><a href="#order-snorkel">浮潛訂單</a><a href="#flow">海況備案</a></div></div>
-  <details><summary>最遲切換</summary><div class="dc">5/25 20:00 看浪高與業者通知。業者取消或浪高超過約 1.5–2 m → 改 5/27；5/27 也不行就放棄出海，改南部海灘或泳池。</div></details>
-  <details><summary>車程</summary><div class="dc">金巴蘭 → Sanur 40–65 分鐘；船程約 30–50 分鐘。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">最後一個浮潛點（累了就留在船上）。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>挑評論多（1,000 則以上）、評分 4.7 以上、含金巴蘭接送的團</li><li>下單前問：金巴蘭接送是否加價；天候取消能否全額退款或免費改到 5/27；防寒衣與救生衣是否提供</li><li>佩尼達 2026/4 起上島要先買電子票，各景點另收費，都不收現金 → 問業者是否代辦；海洋公園費約 IDR 100k 可能另付</li><li>Kelingking 不在這天：崖邊那座沒蓋完的玻璃電梯還沒拆、還在打官司，不值得為它多花半天</li></ul></div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">與 5/27 對調。全區下雨 → Museum Pasifika、飯店 SPA。</div></details>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.klook.com/en-US/activity/122675-snorkeling-experience-in-nusa-penida-4-snorkeling-spots/" target="_blank" rel="noopener noreferrer">浮潛方案參考（Klook）</a><a href="https://maritim.bmkg.go.id/cuaca/perairan/selat-badung" target="_blank" rel="noopener noreferrer">巴東海峽海況</a><a href="#order-snorkel">浮潛訂單</a><a href="#flow">備案</a></div></div>
+  <details open><summary>下訂前書面確認六件事</summary><div class="dc"><ol>
+    <li>是否從 Le Méridien 門到門往返、金巴蘭是否加價、接送點與時間（Klook #122675 頁面目前未見金巴蘭接送）</li>
+    <li>兩段航渡是否包含、各自港口與精確集合點、開船與關櫃、預計最晚回店時間</li>
+    <li>共乘人數、每名下水嚮導帶幾人、是否有人留船瞭望、怎麼上下船、救生衣與防寒衣是否合身、不想下水能否留船</li>
+    <li>去 Manta Bay 或 Manta Point、其他站如何視現況變更、午餐是否含、能否無辣</li>
+    <li>島費、景點費與可能的海域費：逐筆列適用對象、金額、是否已含、誰代辦、怎麼付款（縣府公告的成人區域費 IDR 25,000 與納管景點費是不同項目；純浮潛適用哪些費用、海域費與付款方式不預設）</li>
+    <li>自行取消、業者或港務停航、船照開但海況令人不放心、已上島但回程停航：如何退款、改期、安排返程與額外住宿。5/27 沒拿到書面確認就視為候補</li>
+  </ol></div></details>
+  <details><summary>停航時</summary><div class="dc">仍在本島：先問業者 5/27，當天留飯店、SPA 或室內備案（Museum Pasifika）。已上島遇回程停航：聽港務與業者安排復航，通知飯店與保險公司，保留收據與停航證明；5/27 先平安回本島。</div></details>
+  <details><summary>海況查詢</summary><div class="dc">免費取消截止前看天氣趨勢；5/25 晚、5/26 清晨再查去回兩段海況。<a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur" target="_blank" rel="noopener noreferrer">Sanur 港</a>　·　<a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida" target="_blank" rel="noopener noreferrer">佩尼達港</a></div></details>
 </article>
 
 <article class="day j" id="d27" aria-labelledby="date-27 t27">
-  <div class="dh"><div class="dd" id="date-27">5/27<small>週四</small></div><h2 id="t27">海況備用日｜沒用到就去 Sundays 海灘俱樂部</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>預約車來回</span></div></div>
+  <div class="dh"><div class="dd" id="date-27">5/27<small>週四</small></div><h2 id="t27">正常去 Sundays；有條件才補浮潛</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>預約車來回</span></div></div>
   <ol class="tl">
-    <li><span class="t">前一晚</span><span class="i">確定 5/26 浮潛已完成才啟動。看 Sundays 官網潮汐表：中潮到低潮時沙灘大、水較平靜，SUP、獨木舟、浮潛都看潮汐開放</span></li>
-    <li><span class="t">早上</span><span class="i">睡飽、飯店早餐</span></li>
-    <li class="k"><span class="t">10:00</span><span class="i">預約車出發（Ungasan，約 25–40 分鐘）。只接受現場排隊、先到先得（07:30 開門），早點到比較好選懶骨頭與陽傘</span></li>
-    <li><span class="t">10:30–16:00</span><span class="i">在 The Ungasan 度假村崖頂搭斜坡纜車下到白沙灣。迎賓飲料、懶骨頭與陽傘、水果串；玩 SUP、獨木舟、浮潛裝備；午餐用餐飲抵用金</span></li>
-    <li><span class="t">17:00–18:30</span><span class="i">現場音樂 17:00–20:00，看約 18:05 的夕陽</span></li>
-    <li><span class="t">18:30</span><span class="i">沙灘營火、烤棉花糖；晚餐可續用抵用金或加點</span></li>
-    <li class="k"><span class="t">19:15–19:30</span><span class="i">搭纜車上崖，在 The Ungasan 上預約車回飯店（約 19:45–20:00 到）；收拾一部分行李</span></li>
+    <li><span class="t">前一晚</span><span class="i">看 Sundays 潮汐表（中潮到低潮較適合）</span></li>
+    <li><span class="t">早上</span><span class="i">睡飽、吃早餐</span></li>
+    <li class="k"><span class="t">約 10:00</span><span class="i">預約車去 The Ungasan 的 Sundays；一般票 07:30 起現場先到先得</span></li>
+    <li><span class="t">白天</span><span class="i">搭纜車下到白沙灣；座位與設備視現場、潮汐、天氣</span></li>
+    <li><span class="t">傍晚</span><span class="i">看夕陽；營火與音樂以當日為準</span></li>
+    <li class="k"><span class="t">18:50–19:00</span><span class="i">開始整理，留排纜車時間</span></li>
+    <li class="k"><span class="t">約 19:30</span><span class="i">崖頂指定會合點上車回飯店</span></li>
   </ol>
-  <div class="pt">
-    <div class="alt"><b>費用與規則</b><br>成人每人 IDR 800k，其中 IDR 500k 是餐飲抵用金（早午晚餐都可用），兩人共 IDR 1.6M（約 NT$2,900），可抵 IDR 1M 餐飲。含：纜車、迎賓飲料、懶骨頭與陽傘、水上運動裝備、水果串、夕陽營火與棉花糖、毛巾。營業 07:30–22:00，有救生員。官網沒寫取消與服裝規定。</div>
-    <div class="alt"><b>補浮潛版</b>：5/26 取消時，改搭 5/27 的浮潛團，時間照 5/26 的表；今天不去 Sundays，5/28 改回「先去 Melasti 再去寺廟」。</div>
-  </div>
-  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.sundaysbeachclub.com/daily-beach-pass/" target="_blank" rel="noopener noreferrer">Sundays 一日券</a><a href="https://www.sundaysbeachclub.com/bali-tide-chart/" target="_blank" rel="noopener noreferrer">Sundays 潮汐表</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Sundays+Beach+Club+The+Ungasan+Bali" target="_blank" rel="noopener noreferrer">Sundays 導航</a><a href="#order-snorkel">浮潛訂單</a></div></div>
-  <details><summary>最遲切換</summary><div class="dc">5/26 晚上確定浮潛完成才去；當天下大雨或浪大到水上活動全關，就改在飯店休息或做 SPA。</div></details>
-  <details><summary>車程</summary><div class="dc">金巴蘭 → Sundays（Ungasan）約 25–40 分鐘。來回都預約車，回程時間先跟司機約好（夕陽後叫車可能難）。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">整天改成飯店泳池＋SPA 也很好。現場客滿（只接受排隊）→ 改去 Melasti 海灘玩水、附近吃午餐，傍晚回金巴蘭看夕陽。</div></details>
-  <details><summary>帶什麼</summary><div class="dc">泳衣、防曬衣、帽子、防曬乳、少量現金與信用卡、手機防水袋。晚上海邊較涼，帶件薄外套。</div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">飯店 SPA、Museum Pasifika。</div></details>
+  <div class="pt"><div class="alt"><b>補浮潛版（5/26 去程取消、仍在本島）</b><br>只有拿到 5/27 新的去回安排、飯店接送、報到截止與書面憑證，且清晨重新確認安全，才補浮潛。Sundays 來回車先訂可取消的。5/27 也不適合就留本島，5/28 不補船。</div></div>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.sundaysbeachclub.com/daily-beach-pass/" target="_blank" rel="noopener noreferrer">Sundays 一日券</a><a href="https://www.sundaysbeachclub.com/bali-tide-chart/" target="_blank" rel="noopener noreferrer">Sundays 潮汐表</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Sundays+Beach+Club+The+Ungasan+Bali" target="_blank" rel="noopener noreferrer">Sundays 導航</a><a href="#order-sundays">Sundays 來回車</a></div></div>
+  <details><summary>費用與注意</summary><div class="dc"><ul><li>成人現行 IDR 800,000／人，含 IDR 500,000／人餐飲抵用 <span class="tag ok">已核：官網</span></li><li>餐飲先確認含稅服務費總價與抵用方式；抵用額只沖銷實際餐費，不是現金</li><li>客滿、下雨或不想玩水 → 飯店泳池或室內休息</li><li>帶泳衣、防曬衣、帽子、防曬乳、少量現金與信用卡、手機防水袋、薄外套</li></ul></div></details>
 </article>
 
 <article class="day j" id="d28" aria-labelledby="date-28 t28">
-  <div class="dh"><div class="dd" id="date-28">5/28<small>週五</small></div><h2 id="t28">上午放鬆，傍晚烏魯瓦圖＋18:00 Kecak</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>包車 15:00–21:30</span><span>不搭船</span></div></div>
+  <div class="dh"><div class="dd" id="date-28">5/28<small>週五</small></div><h2 id="t28">直達烏魯瓦圖寺＋Kecak</h2><div class="base"><span>Le Méridien Bali Jimbaran</span><span>包車 14:00 起</span><span>不搭船</span></div></div>
   <ol class="tl">
-    <li><span class="t">上午</span><span class="i">睡飽、泳池、慢慢整理行李；浮潛不可排今天（沒有備用日）</span></li>
-    <li><span class="t">中午</span><span class="i">吃飽一點，避免散場後空腹等車</span></li>
-    <li class="k"><span class="t">15:00</span><span class="i">包車出發，直接去寺廟（夕陽車潮抓 60 分鐘）。司機全程等</span></li>
-    <li><span class="t">16:00 左右</span><span class="i">到烏魯瓦圖寺：外國成人 IDR 60k，只收現金或 QRIS；穿紗龍，走崖邊步道</span></li>
-    <li class="k"><span class="t">17:00</span><span class="i">換票、入座（以票上規定為準）</span></li>
-    <li class="k"><span class="t">18:00</span><span class="i">Kecak 火舞（IDR 150k，現金為主），邊看邊等夕陽</span></li>
-    <li><span class="t">19:00</span><span class="i">散場後在附近吃晚餐，避開散場車潮</span></li>
-    <li><span class="t">21:00</span><span class="i">上車回飯店（約 15–20 分鐘），打包</span></li>
+    <li><span class="t">上午</span><span class="i">飯店休息、整理行李；中午吃飽一點</span></li>
+    <li class="k"><span class="t">14:00–14:15</span><span class="i">包車出發，直達寺廟（即使 5/27 補了浮潛也一樣）</span></li>
+    <li><span class="t">15:30–15:45</span><span class="i">估計抵達 <span class="tag est">估</span></span></li>
+    <li class="k"><span class="t">16:15</span><span class="i">還沒進場就先找換票處，縮短崖邊步道</span></li>
+    <li class="k"><span class="t">18:00</span><span class="i">Kecak 火舞（優先）；若是 19:00 場，先看寺廟夕陽再看舞</span></li>
+    <li><span class="t">散場後</span><span class="i">約好的上車點找司機；就地晚餐或回飯店（回程時間不寫死）</span></li>
   </ol>
-  <div class="pt">
-    <div class="alt"><b>5/27 被浮潛用掉時</b>：沒去到 Sundays，就改成 14:00 出發，14:30–15:15 先去 Melasti 海灘（15:15 一定要離開），再去寺廟。包車改 14:00–21:30。</div>
-    <div class="warn"><b>猴子：</b>眼鏡固定或收起來，手機雙手拿穩，包包拉鍊拉好。</div>
-    <p class="note">官網只列 18:00 一場；2026/2 更新的攻略說另有 19:00 場、通常買得到。18:00 場常賣完，要提前買；若只剩 19:00 也可以，但就看不到夕陽。沒預購到票 → 改 14:00 出發，15:00 到寺廟排現場票。</p>
-  </div>
-  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Uluwatu+Temple+Main+Entrance+Pecatu+Bali" target="_blank" rel="noopener noreferrer">烏魯瓦圖寺入口</a><a href="https://uluwatutemple.id/uluwatu-kecak-dance" target="_blank" rel="noopener noreferrer">官方火舞票務</a><a href="#order-kecak">換票與上車點</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Pantai+Melasti+Ungasan+Bali" target="_blank" rel="noopener noreferrer">Melasti（備案用）</a><a href="https://wa.me/6281339679799" target="_blank" rel="noopener noreferrer">週一三五六 WhatsApp</a><a href="https://wa.me/6281235751279" target="_blank" rel="noopener noreferrer">週二四日 WhatsApp</a></div></div>
-  <details><summary>最遲切換</summary><div class="dc">16:15 還沒進場 → 先換票，崖邊步道縮短。</div></details>
-  <details><summary>車程</summary><div class="dc">飯店 → 烏魯瓦圖寺平常約 30–45 分鐘，16:00–18:00 夕陽尖峰抓 60 分鐘以上；21:00 後回金巴蘭約 15–20 分鐘。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">崖邊步道、跨區晚餐。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc"><ul><li>Kecak 5/28 18:00 兩張，提前購買（<a href="#flow">票務規則</a>）；寺廟門票與停車另付</li><li>包車 15:00–21:30（補浮潛版 14:00–21:30），寫明司機會等、停車費與超時費</li></ul></div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc"><ul><li>雨天通常照演、不退票；雷雨照現場指示離開崖邊</li><li>午後早知道停演 → 改 Museum Pasifika；快開演才停 → 回飯店吃晚餐</li></ul></div></details>
+  <div class="pt"><div class="warn"><b>猴子：</b>眼鏡固定或收起、手機雙手拿穩、包包拉好。雷雨依現場指示離開崖邊。</div></div>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=Uluwatu+Temple+Main+Entrance+Pecatu+Bali" target="_blank" rel="noopener noreferrer">烏魯瓦圖寺入口</a><a href="https://uluwatutemple.id/uluwatu-kecak-dance" target="_blank" rel="noopener noreferrer">官方火舞票務</a><a href="#order-kecak">Kecak 訂單</a><a href="#order-uluwatu-car">包車</a></div></div>
+  <details><summary>票務</summary><div class="dc"><ul><li>優先買清楚寫 5/28 18:00 的兩張；核對購票窗口、換票截止、遲到、滿座改派與天候停演條款</li><li>18:00 買不到：可接受當天確認有演出並拿到有效票的 19:00 場（官網只列 18:00；Bali Untold 與 globaltix 售票頁列有 19:00，待確認）</li><li>寺廟兩人 IDR 120,000（外國成人 60k，僅 Hey Bali 報導，待確認）、火舞兩人 IDR 300,000，合計 420,000；停車與平台費另計，已含的不要重買；現場多半只收現金或 QRIS</li></ul></div></details>
+  <details><summary>包車</summary><div class="dc">司機全程等，約好散場上車點。就地晚餐或改 19:00 場 → 包車抓到 22:00，或先談超時費。</div></details>
 </article>
 
 <article class="day j" id="d29" aria-labelledby="date-29 t29">
-  <div class="dh"><div class="dd" id="date-29">5/29<small>週六</small></div><h2 id="t29">送機回台灣</h2><div class="base"><span>退房</span><span>送機</span></div></div>
+  <div class="dh"><div class="dd" id="date-29">5/29<small>週六</small></div><h2 id="t29">退房送機</h2><div class="base"><span>退房</span><span>送機</span></div></div>
   <ol class="tl">
-    <li><span class="t">早上</span><span class="i">吃早餐（今天是 Saraswati 節，寺廟有獻祭，不封路）</span></li>
+    <li><span class="t">早上</span><span class="i">早餐、打包</span></li>
     <li class="k"><span class="t">10:30</span><span class="i">主動確認送機司機</span></li>
-    <li class="k"><span class="t">11:15</span><span class="i">行李收好。仍無法確認司機能準時抵達，就啟用飯店備用車</span></li>
-    <li><span class="t">11:30</span><span class="i">退房結帳</span></li>
-    <li><span class="t">11:45</span><span class="i">正常上車時間；雨勢或退稅，按下方提早版</span></li>
-    <li><span class="t">12:00–12:30</span><span class="i">抵達國際航廈（最遲 13:00 前）。華航櫃台目前在 3 樓 B 區 7–12 號 <span class="tag chk">待重查</span></span></li>
-    <li class="k"><span class="t">14:55</span><span class="i">華航關櫃（起飛前 60 分鐘）<span class="tag chk">待重查：以華航官網與當日看板為準</span></span></li>
+    <li class="k"><span class="t">11:15</span><span class="i">還聯絡不到或不能準時 → 啟用飯店備用車</span></li>
+    <li><span class="t">11:30 前</span><span class="i">完成退房結帳（提早版同步提前）</span></li>
+    <li class="k"><span class="t">11:45</span><span class="i">正常出發（車程 15–45 分鐘）</span></li>
+    <li><span class="t">12:45–13:00 前</span><span class="i">目標進入 DPS 國際航廈</span></li>
+    <li class="k"><span class="t">14:55</span><span class="i">華航關櫃（起飛前 60 分鐘）<span class="tag chk">待確認</span></span></li>
     <li><span class="t">15:55</span><span class="i">CI772 起飛 → 21:20 桃園 T1</span></li>
   </ol>
-  <div class="pt"><div class="alt"><b>提早版｜雨勢或退稅</b>　早餐後先結帳，10:45 收行李，11:00 確認用原司機或飯店車，11:15–11:30 上車。前晚確認退稅商品的查驗及託運順序。</div></div>
-  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=International+Departures+I+Gusti+Ngurah+Rai+International+Airport+Bali" target="_blank" rel="noopener noreferrer">DPS 國際航廈出發區</a><a href="https://www.china-airlines.com/hk/en/prepare-for-the-fly/information/airport-and-vip-lounge" target="_blank" rel="noopener noreferrer">華航機場櫃檯資訊</a><a href="#order-departure">送機與備用車</a></div></div>
-  <details><summary>最遲切換</summary><div class="dc">前一晚就選好送機的車行與飯店的備用車；當天 10:30 主動確認；11:15 還聯絡不到司機或不確定到達時間 → 立刻啟用飯店的備用車。</div></details>
-  <details><summary>車程</summary><div class="dc">金巴蘭到機場估 15–45 分鐘，天候或交通異動可拉長。13:00 前到國際航廈是規劃目標。</div></details>
-  <details><summary>第一個可刪</summary><div class="dc">泳池、外出用餐、採買。</div></details>
-  <details><summary>訂單與門票</summary><div class="dc">前晚確認車行與飯店備用車。待填：金巴蘭大廳上車定位、司機與車牌、飯店櫃檯電話、國際航廈出發層下車位置。</div></details>
-  <details><summary>雨天替代 / 備案</summary><div class="dc">照上方提早版，留意即時車程。司機無法準時就由飯店協助派車。</div></details>
+  <div class="pt"><div class="alt"><b>提早版</b>：5/29 是 Saraswati，前一晚問飯店附近是否改道。確認改道、大雨或須退稅 → 退房同步提前，11:15–11:30 出發。退稅商品先確認查驗與託運順序。櫃號以當天看板為準。</div></div>
+  <div class="day-actions"><div class="field-action" aria-label="地圖與訂單"><a href="https://www.google.com/maps/search/?api=1&amp;query=International+Departures+I+Gusti+Ngurah+Rai+International+Airport+Bali" target="_blank" rel="noopener noreferrer">DPS 國際航廈出發區</a><a href="https://www.china-airlines.com/hk/en/prepare-for-the-fly/information/airport-and-vip-lounge" target="_blank" rel="noopener noreferrer">華航機場資訊</a><a href="#order-departure">送機與備用車</a></div></div>
+  <details><summary>訂單</summary><div class="dc">前一晚確認送機司機與飯店備用車。待填：金巴蘭大廳上車定位、司機與車牌、飯店櫃檯電話、出發層下車位置。回台不帶肉製品與新鮮水果。</div></details>
 </article>
 </div></section>
 
 <section class="band" id="flow" aria-labelledby="t-flow"><div class="wrap">
   <h2 id="t-flow">天候備案：火山、海況、火舞</h2>
-  <p>整趟只有兩件事最看天氣：巴杜爾日出（5/24）和佩尼達浮潛（5/26）。兩件都各留了一個備用日，其他天不必再改。</p>
+  <p>只有巴杜爾日出（5/24）和佩尼達浮潛（5/26）最看天氣。季節或聖嬰展望不能當成當天預報；以港務、BMKG、MAGMA、船長、嚮導與現場狀況為準。</p>
   <div class="flow" role="group" aria-label="火山與浮潛備案流程">
-    <div class="nd main"><b>5/24（一）巴杜爾日出</b>5/23 19:00 問嚮導是否照常</div>
+    <div class="nd main"><b>5/24（一）巴杜爾日出</b>前晚與出車前看 MAGMA、天氣、嚮導回覆</div>
     <div class="dn"></div>
-    <div class="nd q">看到日出了嗎？</div>
+    <div class="nd q">今天有沒有開爬？</div>
     <div class="sp"></div>
     <div class="br">
-      <div><span class="lb">看到／不想再爬</span><div class="nd"><b>5/25 正常版</b>睡飽、泡泳池，12:00 轉宿，晚上海鮮</div></div>
-      <div><span class="lb y">取消或全被雲遮</span><div class="nd"><b>5/25 重爬版</b>明天預報較好、兩人有體力才啟動</div>
-        <div class="out"><b>啟動</b> → 02:00 出發，10:30–11:00 回飯店，延後退房到 13:00，13:00 轉宿</div>
-        <div class="out x"><b>不啟動</b> → 接受結果，走正常版</div>
+      <div><span class="lb">已開爬</span><div class="nd"><b>5/25 正常版</b>即使雲遮沒看到日出也不重爬；11:30–12:00 直達金巴蘭</div></div>
+      <div><span class="lb y">根本沒開爬</span><div class="nd"><b>5/24 18:30 評估補登</b>天氣、體力、嚮導有位、飯店書面同意延退 13:00、司機可改時</div>
+        <div class="out"><b>全部成立</b> → 5/25 補登，13:00 上車，估 14:30–15:30 到金巴蘭</div>
+        <div class="out x"><b>任一不成立</b> → 接受結果，走正常版</div>
       </div>
     </div>
     <div class="mg"></div>
     <div class="dn"></div>
-    <div class="nd main"><b>5/26（三）佩尼達浮潛</b>5/25 20:00 看浪高與業者通知</div>
+    <div class="nd main"><b>5/26（三）佩尼達浮潛</b>5/25 晚、5/26 清晨查去回兩段海況與業者通知</div>
     <div class="dn"></div>
-    <div class="nd q">業者照常、浪高低於約 1.5–2 m？</div>
+    <div class="nd q">船有沒有開？</div>
     <div class="sp"></div>
     <div class="br">
-      <div><span class="lb">照常</span><div class="nd"><b>5/26 浮潛</b>5/27 去 Sundays 海灘俱樂部；5/28 不去 Melasti</div></div>
-      <div><span class="lb y">取消或浪大</span><div class="nd"><b>改 5/27 浮潛</b>浪大：5/26 飯店、SPA 或 Museum Pasifika；只是業者取消、南岸平靜：5/26 可去 Sundays。5/28 恢復 Melasti（14:00 出發）</div>
-        <div class="out"><b>5/27 可出海</b> → 照 5/26 的時間表</div>
-        <div class="out x"><b>5/27 也不行</b> → 這趟不出海；5/27 南岸平靜就去 Sundays，否則飯店休息；5/28 不補船</div>
+      <div><span class="lb">照常</span><div class="nd"><b>出海</b>逐站評估是否下水；5/27 去 Sundays</div></div>
+      <div><span class="lb y">去程取消、仍在本島</span><div class="nd"><b>5/26 飯店、SPA 或室內</b>問業者 5/27</div>
+        <div class="out"><b>拿到 5/27 書面確認且清晨再確認安全</b> → 補浮潛</div>
+        <div class="out x"><b>沒有</b> → 5/27 正常版；5/28 不補船</div>
       </div>
     </div>
     <div class="mg"></div>
     <div class="dn"></div>
-    <div class="nd fix"><b>5/28（五）18:00 Kecak 固定</b>雨天通常照演；不排任何船</div>
+    <div class="nd fix"><b>5/28（五）直達烏魯瓦圖寺</b>不排船、不加 Melasti；Kecak 18:00 優先，19:00 須當天確認有演出並拿到有效票</div>
     <div class="dn"></div>
-    <div class="nd"><b>5/29（六）只送機</b>11:45 上車，CI772 15:55</div>
+    <div class="nd"><b>5/29（六）只送機</b>11:45 出發，CI772 15:55</div>
   </div>
+  <div class="warn"><b>已上島、回程停航：</b>聽港務與業者安排復航與住宿，通知飯店與保險公司，保留收據與停航證明；5/27 先平安回本島。</div>
 
   <h3>其他狀況速查</h3>
   <div class="card" style="padding:6px 12px"><table class="tbl">
     <thead><tr><th>狀況</th><th>何時決定</th><th>改成</th></tr></thead>
     <tbody>
-      <tr><td class="it">5/22 航班延誤、很晚才到</td><td>落地後</td><td>5/23 泛舟照常（08:00 才接）；若到飯店已過 22:00，請業者改期（Mason 是否有下午場待重查）</td></tr>
-      <tr><td class="it">泛舟因水位停航</td><td>業者前一天通知</td><td>料理課（可要求不辣）、ARMA 美術館、Tegallalang 梯田；改期到 5/25 上午須在火山不需重爬時，且要延後退房到約 13:30、14:00 轉宿</td></tr>
-      <tr><td class="it">火山警戒升級</td><td>5/23 晚上看 MAGMA</td><td>不上山；改 Penelokan 觀景台或放棄</td></tr>
-      <tr><td class="it">有人腸胃炎</td><td>出現症狀時</td><td>不出海、不爬山；用 5/25、5/27 當緩衝；口服補液鹽</td></tr>
-      <tr><td class="it">曬傷</td><td>5/26 晚上</td><td>5/27 改 14:00 才去 Sundays，或飯店休息＋Sundara 晚餐；5/28 不加 Melasti</td></tr>
-      <tr><td class="it">沒看到鬼蝠魟</td><td>當天</td><td>接受結果，不再追加出海</td></tr>
-      <tr><td class="it">Kecak 18:00 買不到</td><td>購票時</td><td>改 19:00 場（若有），或 GWK、烏布的 Kecak</td></tr>
+      <tr><td class="it">航班延誤、很晚到烏布</td><td>落地後</td><td>依睡眠與泛舟條款決定；可詢下午場但不預設免費改，不犧牲隔天健行前的休息</td></tr>
+      <tr><td class="it">泛舟停航</td><td>業者通知</td><td>烏布休息、ARMA 等室內景點、無辣料理課；5/25 不補泛舟</td></tr>
+      <tr><td class="it">火山警戒或雷電</td><td>前晚與出車前</td><td>不上山；只有根本沒開爬才評估補登</td></tr>
+      <tr><td class="it">已爬完但雲遮</td><td>—</td><td>接受結果，不重爬</td></tr>
+      <tr><td class="it">某一站不想下水</td><td>現場</td><td>留在船上</td></tr>
+      <tr><td class="it">沒看到鬼蝠魟</td><td>當天</td><td>接受結果，不追加出海</td></tr>
+      <tr><td class="it">有人腸胃炎</td><td>出現症狀時</td><td>不出海、不爬山；高燒、血便、劇烈腹痛、持續嘔吐或脫水就醫</td></tr>
+      <tr><td class="it">曬傷</td><td>5/26 晚上</td><td>5/27 晚點出發或改飯店休息</td></tr>
+      <tr><td class="it">Sundays 客滿或下雨</td><td>當天</td><td>飯店泳池或室內休息</td></tr>
+      <tr><td class="it">Kecak 18:00 買不到</td><td>購票時</td><td>買當天確認有演出的 19:00 有效票；包車抓到 22:00</td></tr>
       <tr><td class="it">房間有霉味或吵</td><td>入住當下</td><td>拍照、當場要求換房，24 小時內聯絡 Agoda</td></tr>
+      <tr><td class="it">被猴子或狗咬抓</td><td>立即</td><td>肥皂加流動清水洗至少 15 分鐘，再立即就醫評估</td></tr>
+      <tr><td class="it">Kecak 停演</td><td>當天</td><td>依票券條款處理；回飯店吃晚餐</td></tr>
+      <tr><td class="it">浮潛去程停航</td><td>業者通知</td><td>5/26 飯店、SPA 或室內；有書面確認才補 5/27</td></tr>
+      <tr><td class="it">浮潛回程停航（已上島）</td><td>業者與港務通知</td><td>依安排復航與住宿，通知飯店與保險公司，保留證明</td></tr>
       <tr><td class="it">有人不喜歡刺激行程</td><td>每晚討論</td><td>泛舟換按摩；浮潛可留在船上</td></tr>
-      <tr><td class="it">手機或護照遺失</td><td>—</td><td>護照放保險箱、雲端存影本；兩支手機都裝離線地圖；聯絡駐泗水辦事處</td></tr>
+      <tr><td class="it">手機或護照遺失</td><td>—</td><td>護照放保險箱、雲端存影本；聯絡駐泗水辦事處</td></tr>
     </tbody>
   </table></div>
-
-  <details><summary>Kecak 購票方式</summary><div class="dc">
-  <p>出發前幾週，向官方 WhatsApp 或平台（例如 Klook 標明 18:00 的商品）買 <strong>5/28 18:00 場兩張</strong>。18:00 場常賣完。</p>
-  <ul>
-    <li><a href="https://wa.me/6281339679799" target="_blank" rel="noopener noreferrer">WhatsApp Admin 1</a> · 週一、三、五、六</li>
-    <li><a href="https://wa.me/6281235751279" target="_blank" rel="noopener noreferrer">WhatsApp Admin 2</a> · 週二、四、日</li>
-  </ul>
-  <ul>
-    <li>票上是不是寫 18:00</li>
-    <li>換票地點與換票時間（現場約 16:30–17:00 開始）</li>
-    <li>Kecak 票 IDR 150k 不含寺廟門票（IDR 60k）與停車；現場只收現金或 QRIS，不收國際信用卡</li>
-    <li>下雨停演怎麼處理（通常照演、不退票）</li>
-  </ul>
-  <p class="note">官網只列 18:00 一場；Bali Untold（2026/2 更新）寫另有 19:00 場、通常買得到。出發前再確認。</p>
-  </div></details>
-  <details><summary>浮潛團改期與退款要寫清楚</summary><div class="dc">
-  <ul>
-    <li>天候或港務取消：全額退款，或免費改到 5/27</li>
-    <li>自己取消的期限（優先選 24 小時前免費取消）</li>
-    <li>避開「30 天前取消才退一半」這類條款</li>
-  </ul>
-  <p class="note">業者如果只回「有位就可以改」，那只是候補，不是保證。</p>
-  </div></details>
 </div></section>
 
 <section class="band" id="orders" aria-labelledby="t-orders"><div class="wrap">
   <h2 id="t-orders">訂單與集合點</h2>
-  <p class="note">按實際訂單填寫。兩人各存票券與集合點截圖，登船、換票和入境時可直接出示。</p>
+  <p class="note">「已確認」只用在拿到憑證、書面確認或正式訂單的項目。按實際訂單填寫。兩人各存票券與集合點截圖，登船、換票和入境時可直接出示。</p>
   <p class="note booking-status-note" id="order-storage-status" role="status">資料欄位等候填寫。兩支手機各自記錄。</p>
   <noscript><p class="note">在支援 JavaScript 的瀏覽器開啟此檔，即可儲存輸入的資料。</p></noscript>
   <div class="booking-grid">
     <details class="booking" id="order-ubud-hotel" data-order="ubud-hotel">
       <summary><span>烏布飯店 · 5/22–25</span><span class="booking-status" data-status="confirmed">已確認</span></summary>
-      <p class="field-context">Tejaprana Bisma 已訂。問 5/25 能否延後退房到 13:00（重爬火山用）。<a href="#stay">住宿資訊與期限</a>。</p>
+      <p class="field-context">Tejaprana Bisma 已訂、保留。問凌晨接送點；補登版延退 13:00 可行性與費用。<a href="#stay">住宿資訊</a>。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed" selected>已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
@@ -534,7 +486,7 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
     </details>
     <details class="booking" id="order-jimbaran-hotel" data-order="jimbaran-hotel">
       <summary><span>金巴蘭飯店 · 5/25–29</span><span class="booking-status" data-status="confirmed">已確認</span></summary>
-      <p class="field-context">Le Méridien Bali Jimbaran 已訂。確認 5/26 06:30 前取兩份早餐盒。<a href="#stay">住宿資訊與期限</a>。</p>
+      <p class="field-context">Le Méridien 已訂、保留。安靜房、房況、5/26 早餐盒。<a href="#stay">住宿資訊</a>。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending">待填</option><option value="asking">詢價中</option><option value="confirmed" selected>已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
@@ -547,33 +499,20 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
     </details>
     <details class="booking" id="order-arrival" data-order="arrival">
       <summary><span>5/22 · DPS 接機</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">司機姓名、車牌、等待起算和國際到達接客點。</p>
+      <p class="field-context">集合定位、司機姓名電話、車牌、延誤等候條款。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
         <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
         <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
-        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="預約單上的接客定位" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="國際到達區集合定位" autocomplete="off"></label>
         <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
         <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
       </div>
     </details>
     <details class="booking" id="order-rafting" data-order="rafting">
-      <summary><span>5/23 · Ayung 泛舟</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">首選 Mason（Klook），備案 Red Paddle。確認接送時間、免費取消與水位停航規則。</p>
-      <div class="booking-fields">
-        <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
-        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
-        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
-        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
-        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="泛舟基地或飯店接送點" autocomplete="off"></label>
-        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
-        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
-      </div>
-    </details>
-    <details class="booking" id="order-batur" data-order="batur">
-      <summary><span>5/24 · 巴杜爾日出健行</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">私人團含接送與當地嚮導。確認 02:00 接送、入山費是否含、5/25 能否改期重爬。</p>
+      <summary><span>5/23 · Mason 泛舟上午場</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">接人時間地點、午餐、回程時間、退改與停航條款；拿到憑證才改已確認。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
@@ -584,9 +523,22 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
         <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
       </div>
     </details>
+    <details class="booking" id="order-batur" data-order="batur">
+      <summary><span>5/24 · 巴杜爾私人嚮導</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">登山口、路線、時間、下撤點、早餐、裝備、入山費、取消；5/24 未開爬時能否補 5/25。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="凌晨接送點" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
     <details class="booking" id="order-spa" data-order="spa">
-      <summary><span>5/24 · Karsa 雙人 SPA</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">16:00 為預計時段，尚未預約。確認訂金、退改與回程車。</p>
+      <summary><span>5/24 · Karsa 雙人 90 分鐘</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">16:00；含稅服總價、50% 訂金、刷卡 3%、退訂期限 5/22 16:00；回程車。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
@@ -598,53 +550,92 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
       </div>
     </details>
     <details class="booking" id="order-transfer" data-order="transfer">
-      <summary><span>5/25 · 換住宿接送</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">烏布上車、金巴蘭下車與行李件數。上車 12:00，重爬版改 13:00。</p>
+      <summary><span>5/25 · 轉宿接送</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">直達；正常 11:30–12:00，補登版 13:00；行李件數。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
         <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
         <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
-        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="換住宿車的會合點" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="烏布上車點" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-seafood" data-order="seafood">
+      <summary><span>5/25 · Muaya 海鮮</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">可改時段或免訂金、遮雨座位、計價方式、無辣。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="餐廳門面定位" autocomplete="off"></label>
         <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
         <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
       </div>
     </details>
     <details class="booking" id="order-snorkel" data-order="snorkel">
-      <summary><span>5/26 · 佩尼達浮潛（備用 5/27）</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">含金巴蘭接送。寫明天候取消全退或免費改 5/27、防寒衣、電子島票由誰處理。</p>
+      <summary><span>5/26 · 佩尼達浮潛（5/27 候補）</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">小團共乘優先；六項書面確認（見 5/26）。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
         <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
         <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
-        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="飯店接送點或 Sanur 報到櫃台" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="接送點或港口櫃台" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-sundays" data-order="sundays">
+      <summary><span>5/27 · Sundays 來回車</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">可取消；約 10:00 去、約 19:30 崖頂會合點回。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="崖頂會合點" autocomplete="off"></label>
         <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
         <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
       </div>
     </details>
     <details class="booking" id="order-kecak" data-order="kecak">
-      <summary><span>5/28 · Kecak 與烏魯瓦圖車</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">18:00 兩張、換票窗口；包車 15:00–21:30、司機等候與散場會合點。</p>
+      <summary><span>5/28 · Kecak 兩張</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">18:00 優先；19:00 須當天確認有演出與有效票；換票、遲到、改派、停演條款。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
         <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
         <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
-        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="憑證上的演出換票點" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="換票處定位" autocomplete="off"></label>
+        <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
+        <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
+      </div>
+    </details>
+    <details class="booking" id="order-uluwatu-car" data-order="uluwatu-car">
+      <summary><span>5/28 · 烏魯瓦圖包車</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">14:00 起直達寺廟；司機全程等；晚餐或 19:00 場抓到 22:00 或談超時費。</p>
+      <div class="booking-fields">
+        <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
+        <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
+        <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
+        <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="散場上車點" autocomplete="off"></label>
         <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
         <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
       </div>
     </details>
     <details class="booking" id="order-departure" data-order="departure">
-      <summary><span>5/29 · 送機</span><span class="booking-status" data-status="pending">待填</span></summary>
-      <p class="field-context">司機、車牌、上車時間和飯店備用車電話。</p>
+      <summary><span>5/29 · 送機＋備用車</span><span class="booking-status" data-status="pending">待填</span></summary>
+      <p class="field-context">11:45 出發；Saraswati 改道時 11:15–11:30；飯店備用車電話。</p>
       <div class="booking-fields">
         <label>狀態<select data-field="status"><option value="pending" selected>待填</option><option value="asking">詢價中</option><option value="confirmed">已確認</option><option value="skipped">略過</option></select></label>
         <label>名稱或業者<input data-field="name" maxlength="100" autocomplete="off"></label>
         <label>電話或 WhatsApp<input data-field="contact" maxlength="80" autocomplete="off"></label>
         <label>時間和截止<input data-field="time" maxlength="120" autocomplete="off"></label>
-        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="金巴蘭飯店的接車點" autocomplete="off"></label>
+        <label class="wide">集合點連結<input type="url" data-field="pin" maxlength="600" placeholder="金巴蘭大廳上車點" autocomplete="off"></label>
         <label class="wide">補充<textarea data-field="note" maxlength="600" placeholder="集合指示、車牌、退改期限或憑證存放位置"></textarea></label>
         <a class="saved-pin" target="_blank" rel="noopener noreferrer" hidden>開啟集合點</a>
       </div>
@@ -663,14 +654,13 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 <section class="band" id="stay" aria-labelledby="t-stay"><div class="wrap">
   <h2 id="t-stay">住宿與訂房期限</h2>
   <div class="card"><ul class="rows">
-    <li><span class="t">5/22–25 · 烏布</span><span class="i"><strong>Tejaprana Bisma</strong>　<span class="tag ok">Agoda 已訂</span><br>1 房花園景觀別墅（100㎡）、私人泳池、兩人早餐。14:00 起入住，12:00 前退房；5/25 若要重爬火山，需延後到 13:00（入住時先問）。<br>4/20 預計扣款；4/21 23:59 免費取消截止。<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Tejaprana+Bisma+Jalan+Bisma+Ubud+Bali" target="_blank" rel="noopener noreferrer">Tejaprana Bisma 導航</a>　·　<a href="https://www.tejapranabisma.com/" target="_blank" rel="noopener noreferrer">飯店官網</a></span></li>
-    <li><span class="t">5/25–29 · 金巴蘭</span><span class="i"><strong>Le Méridien Bali Jimbaran</strong>　<span class="tag ok">Agoda 已訂</span><br>Deluxe 大房（62㎡）、特大床、陽台通共用潟湖泳池、兩人早餐。15:00 起入住，12:00 前退房。步行到 Muaya 約 3–5 分鐘，前往沙灘需過馬路。到 Sanur 港、烏魯瓦圖、機場都在 1 小時內。<br>5/21 預計扣款；5/22 23:59 免費取消截止。<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Meridien+Bali+Jimbaran+Jalan+Bukit+Permai" target="_blank" rel="noopener noreferrer">Le Méridien 導航</a></span></li>
+    <li><span class="t">5/22–25 · 烏布</span><span class="i"><strong>Tejaprana Bisma</strong>　<span class="tag ok">Agoda 已訂</span><br>1 房花園景觀別墅（100㎡）、私人泳池、兩人早餐。14:00 起入住，12:00 前退房；只有 5/24 根本沒開爬的補登版才需延退到 13:00（入住時先問可行性與費用）。<br>4/20 預計扣款；4/21 23:59 免費取消截止。<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Tejaprana+Bisma+Jalan+Bisma+Ubud+Bali" target="_blank" rel="noopener noreferrer">Tejaprana Bisma 導航</a>　·　<a href="https://www.tejapranabisma.com/" target="_blank" rel="noopener noreferrer">飯店官網</a></span></li>
+    <li><span class="t">5/25–29 · 金巴蘭</span><span class="i"><strong>Le Méridien Bali Jimbaran</strong>　<span class="tag ok">Agoda 已訂</span><br>Deluxe 大房（62㎡）、特大床、陽台通共用潟湖泳池、兩人早餐。15:00 起入住，12:00 前退房。步行到 Muaya 約 3–5 分鐘，前往沙灘需過馬路。到 Sanur 港約 40–65 分、到機場約 20 分。<br>5/21 預計扣款；5/22 23:59 免費取消截止。<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Meridien+Bali+Jimbaran+Jalan+Bukit+Permai" target="_blank" rel="noopener noreferrer">Le Méridien 導航</a></span></li>
   </ul></div>
-  <h3>重新評估（2026-12-12）</h3>
+  <h3>決定：兩間都保留</h3>
   <ul>
-    <li><b>Tejaprana Bisma：保留。</b>Trip.com 9.6（68 則，2025/12–2026/9），早餐、員工、乾淨常被稱讚，步行可到皇宮與猴林。同價位的烏布替代（Komaneka at Bisma、Bisma Eight、Alaya、Maya Ubud）多半沒有私人泳池，沒有明顯更好的。注意：車只能開到 Bisma 路上，02:00 健行接送點要先跟飯店確認。</li>
-    <li><b>Le Méridien Jimbaran：可考慮換，但不急。</b>Trip.com 8.9（308 則，2026 年），員工、早餐、潟湖泳池受好評；但 2026 年有霉味（冷氣調高時）與設施老舊的評論，lagoon 房可能聽到兒童池吵鬧，沒有自己的沙灘。首選替代是 InterContinental Jimbaran（自有沙灘、6 座泳池；Eason 是 IHG 會員）。<b>換的條件：</b>含早、可免費取消、每晚不超過約 NT$6,000；先訂好新房再取消舊房。不換就請飯店給遠離兒童池的安靜房。</li>
-    <li>南部不建議拆成金巴蘭 2 晚＋烏魯瓦圖 2 晚：多搬一次不划算，金巴蘭到 Sanur、烏魯瓦圖、機場都夠近。</li>
+    <li><b>Tejaprana Bisma：</b>Trip.com 9.6；早餐、員工、乾淨常被稱讚。車只能開到 Bisma 路上，凌晨接送點要先確認。</li>
+    <li><b>Le Méridien Jimbaran：</b>Trip.com 8.9；2026 有霉味與設施老舊評論、lagoon 房可能吵。入住要求遠離兒童池的安靜房，有霉味當場換房。曾評估 InterContinental Jimbaran，目前不換。</li>
   </ul>
   <p class="note">日期均為 2027 年。兩筆都是「先扣款、隔天才到免費取消截止」，要避免先刷後退，請在 4/19、5/20 前做決定。實際金額與期限以 Agoda 訂單為準；台灣、峇里島同為 UTC+8。</p>
 </div></section>
@@ -679,28 +669,29 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
   <h2 id="t-wx">天氣查詢時間表</h2>
   <div class="quick-ref" aria-label="官方預報"><a href="https://maritim.bmkg.go.id/cuaca/perairan/selat-badung" target="_blank" rel="noopener noreferrer">巴東海峽海況</a><a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-sanur" target="_blank" rel="noopener noreferrer">Sanur 港</a><a href="https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-nusa-penida" target="_blank" rel="noopener noreferrer">佩尼達港</a><a href="https://www.bmkg.go.id/cuaca/prakiraan-cuaca/51.06.04.2027" target="_blank" rel="noopener noreferrer">火山口附近預報</a><a href="https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas" target="_blank" rel="noopener noreferrer">MAGMA 火山警戒</a><a href="https://www.windy.com/-8.700/115.300" target="_blank" rel="noopener noreferrer">Windy 浪高</a></div>
   <div class="card"><ul class="rows">
-    <li><span class="t">出發前一週</span><span class="i">看巴杜爾火山警戒等級（MAGMA）有無升級</span></li>
-    <li><span class="t">5/22 晚上</span><span class="i">看 5/24–25 山區預報（Kintamani／Bangli）</span></li>
-    <li><span class="t">5/23 19:00</span><span class="i">再查山區預報與火山警戒，傳訊問嚮導 5/24 02:00 是否照常。只有多雲就照常出發</span></li>
-    <li><span class="t">5/24 晚上</span><span class="i">決定 5/25 要不要重爬；要的話通知嚮導、飯店（延後退房）、轉宿司機（改 13:00）</span></li>
-    <li><span class="t">5/26 的海</span><span class="i">5/23–24 看趨勢；5/25 20:00 看巴東海峽、Sanur 港、佩尼達港與 Windy 浪高，並等業者通知</span></li>
-    <li><span class="t">5/27 備用</span><span class="i">只有 5/26 取消才看：5/26 一收到通知就查，5/27 清晨再看一次</span></li>
-    <li><span class="t">5/28 Kecak</span><span class="i">前一天與當天早上看雷雨預報，並問是否照常演出</span></li>
+    <li><span class="t">出發前一週</span><span class="i">MAGMA 火山警戒</span></li>
+    <li><span class="t">5/23 晚上</span><span class="i">MAGMA、山區天氣、嚮導回覆</span></li>
+    <li><span class="t">5/24 出車前</span><span class="i">再看一次</span></li>
+    <li><span class="t">5/24 18:30</span><span class="i">只在根本沒開爬時評估補登</span></li>
+    <li><span class="t">浮潛取消截止前</span><span class="i">看天氣趨勢</span></li>
+    <li><span class="t">5/25 晚、5/26 清晨</span><span class="i">去、回兩段海況（港務、BMKG）與業者通知</span></li>
+    <li><span class="t">5/26 晚上</span><span class="i">Sundays 潮汐表</span></li>
+    <li><span class="t">5/27 晚、5/28 早上</span><span class="i">雷雨預報、Kecak 是否照演</span></li>
   </ul></div>
-  <p class="note">長期展望：WMO 2026/11 預測聖嬰現象可能延續到 2027 年 3–5 月，旱季可能偏乾，對日出能見度有利；這只是預測，不保證。</p>
+  <p class="note">不要把單一浪高數字當安全線；季節或聖嬰展望不能當成當天日出、河況或海況預報。BMKG 山區網址最後的 2027 是村代碼，不是年份。</p>
 </div></section>
 
 <section class="band" id="car" aria-labelledby="t-car"><div class="wrap">
   <h2 id="t-car">交通與包車</h2>
   <div class="card"><ul class="rows">
-    <li><span class="t">5/22</span><span class="i">接機（預約）</span></li>
+    <li><span class="t">5/22</span><span class="i">預約接機</span></li>
     <li><span class="t">5/23</span><span class="i">泛舟業者接送；猴林步行</span></li>
-    <li><span class="t">5/24</span><span class="i">健行團接送；Karsa 去回預約車（村內不能叫 Grab 接人）</span></li>
-    <li><span class="t">5/25</span><span class="i">轉宿接送 12:00（重爬版 13:00）</span></li>
-    <li><span class="t">5/26</span><span class="i">浮潛團含金巴蘭接送</span></li>
-    <li><span class="t">5/27</span><span class="i">Sundays 來回預約車（10:00 去；19:15–19:30 在 The Ungasan 上車回）</span></li>
-    <li><span class="t">5/28</span><span class="i">包車 15:00–21:30（補浮潛版 14:00 起，先去 Melasti），司機全程等（散場叫車困難、可能漲價）</span></li>
-    <li><span class="t">5/29</span><span class="i">送機（預約）＋飯店備用車</span></li>
+    <li><span class="t">5/24</span><span class="i">健行嚮導接送；Karsa 去回預約車</span></li>
+    <li><span class="t">5/25</span><span class="i">轉宿直達（正常 11:30–12:00；補登版 13:00）；Muaya 步行</span></li>
+    <li><span class="t">5/26</span><span class="i">浮潛業者接送（以訂單為準）</span></li>
+    <li><span class="t">5/27</span><span class="i">Sundays 來回預約車（約 10:00 去；約 19:30 崖頂會合點回）</span></li>
+    <li><span class="t">5/28</span><span class="i">包車 14:00 起直達烏魯瓦圖寺，司機全程等；晚餐或 19:00 場抓到 22:00</span></li>
+    <li><span class="t">5/29</span><span class="i">預約送機＋飯店備用車</span></li>
   </ul></div>
   <div class="warn"><b>叫車限制：</b>部分村落（banjar）會阻止 Grab／Gojek 在當地接客，Canggu 已有實例，烏魯瓦圖寺周邊司機常要你走到外面上車。Karsa 回程、Kecak 散場一律用預約車。烏布的 Jl. Raya Ubud、猴林、皇宮、市場一帶 Grab／Gojek 也不能上車，司機會請你走到便利商店或巷口；在烏布外出用走的或請飯店叫車，手機另裝 MyBluebird 當備案。</div>
   <h3>詢價時寫清楚</h3>
@@ -740,30 +731,31 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 }
 </style>
 <section class="band" id="money" aria-labelledby="t-money"><div class="wrap">
-  <h2 id="t-money">兩人預算｜含機票約 NT$104,900</h2>
+  <h2 id="t-money">兩人預算｜約 NT$107,793（無硬上限）</h2>
   <div class="tot">
     <div>華航兩人來回<b>NT$29,616</b></div>
     <div>住宿預估扣款<b>約 NT$38,300</b></div>
-    <div>其餘旅費<b>約 NT$37,000</b></div>
-    <div class="hi">含匯差與臨時支出，整趟預留<b>NT$110,000</b></div>
+    <div>其餘旅費<b>約 NT$37,010</b></div>
+    <div class="hi">基礎 104,926＋Sundays 2,867（尚未減餐飲抵用）<b>約 NT$107,793</b></div>
   </div>
   <div class="card" style="padding:6px 12px"><table class="tbl">
     <thead><tr><th>項目</th><th class="n">約新台幣</th><th>說明</th></tr></thead>
     <tbody>
-      <tr><td class="it">本島用車</td><td class="n">4,300</td><td>接機、Karsa 去回、轉宿、5/27 Sundays 來回、5/28 包車 6.5 小時、送機與短程車。已不需要 5/24 的 10 小時包車</td></tr>
-      <tr><td class="it">Ayung 泛舟</td><td class="n">2,500</td><td>Mason（Klook）每人約 NT$1,248，含接送與午餐</td></tr>
-      <tr><td class="it">巴杜爾日出健行</td><td class="n">2,400</td><td>私人團含接送與嚮導；併團較便宜（Klook 每人約 NT$665 起）</td></tr>
-      <tr><td class="it">佩尼達浮潛</td><td class="n">4,200</td><td>含接送每人估 US$50–80；取代原本的 NT$4,650 陸地團</td></tr>
-      <tr><td class="it">門票</td><td class="n">2,000</td><td>猴林、烏魯瓦圖寺、Kecak、佩尼達電子島票與景點／海洋公園費、入山費（若團費未含）</td></tr>
-      <tr><td class="it">餐飲</td><td class="n">12,500</td><td>兩間飯店均含早餐；泛舟、健行、浮潛多含午餐或早餐</td></tr>
-      <tr><td class="it">雙人 SPA</td><td class="n">1,450</td><td>Karsa 90 分鐘 × 2，刷卡另加 3%</td></tr>
-      <tr><td class="it">簽證、觀光稅、eSIM、保險與雜支</td><td class="n">7,660</td><td>已按線上 e-VOA 新價 IDR 750k/人估算；出發前按實價核對</td></tr>
+      <tr><td class="it">本島用車</td><td class="n">4,300</td><td>接機、Karsa 去回、轉宿、Sundays 來回、5/28 包車、送機、短程</td></tr>
+      <tr><td class="it">Ayung 泛舟</td><td class="n">2,500</td><td>Mason 每人約 NT$1,248</td></tr>
+      <tr><td class="it">巴杜爾日出健行</td><td class="n">2,400</td><td>私人嚮導估；可能到約 2,900</td></tr>
+      <tr><td class="it">佩尼達浮潛</td><td class="n">4,200</td><td>含接送每人估 US$50–80</td></tr>
+      <tr><td class="it">門票</td><td class="n">2,000</td><td>猴林、寺廟、Kecak、佩尼達相關費用、入山費（若未含）；可能到約 2,400</td></tr>
+      <tr><td class="it">餐飲</td><td class="n">12,500</td><td>兩間飯店含早餐</td></tr>
+      <tr><td class="it">雙人 SPA</td><td class="n">1,450</td><td>Karsa；刷卡另 3%</td></tr>
+      <tr><td class="it">簽證、觀光稅、eSIM、保險與雜支</td><td class="n">7,660</td><td>落地簽先按 IDR 750k/人預留（官方現行 500k）</td></tr>
+      <tr><td class="it">Sundays 日票</td><td class="n">2,867</td><td>兩人 IDR 1.6M，含 IDR 1M 餐飲抵用（只沖銷實際餐費）</td></tr>
     </tbody>
   </table></div>
-  <p>Agoda 的住宿台幣顯示價共 NT$36,538.54；預算採延後扣款的印尼盾金額折算，約 NT$38,300。實際台幣依扣款匯率與信用卡費用而定。匯率暫按 NT$1 ≈ IDR 558。</p>
-  <p class="note">可選、未列入：Sundays 海灘俱樂部兩人 IDR 1.6M（約 NT$2,900，其中 IDR 1M 為餐飲抵用金，可從餐飲預算抵掉一部分）。購物、酒水另計。約 NT$5,100 的餘裕先留給匯差、包車超時與選配活動。</p>
-  <p class="note">小費參考（IDR）：泛舟、健行嚮導每位約 50k；包車司機每天 50–100k；SPA 未含服務費時 20–50k；房務 20–50k。帳單已含服務費就不用再給。準備 20k、50k 小鈔。</p>
-  <p class="note">現金：Kecak、寺廟門票、部分小店只收現金或 QRIS。落地零用金可先抓 IDR 2M，兩人分開帶、準備小鈔；換匯只找有 Bank Indonesia 標示的合法兌換所。</p>
+  <p>預算以行程為準，暫無硬上限；NT$110,000 只是參考金額。匯率暫按 NT$1 ≈ IDR 558；Agoda 台幣顯示價共 NT$36,538.54。</p>
+  <p class="note">尚未計入、取得報價後再更新：火山補登、延退費、接送加價、海況改期、額外用車（含 5/28 延到 22:00）、桃園機場交通。估算不標為已付款。</p>
+  <p class="note">小費參考（IDR）：泛舟、健行嚮導每位約 50k；包車司機每天 50–100k；SPA 未含服務費時 20–50k；房務 20–50k。準備 20k、50k 小鈔。</p>
+  <p class="note">現金：落地零用參考 IDR 2M，兩人分開帶。Kecak、寺廟、小費多收現金或 QRIS；佩尼達多數收費不收現金。換匯找有 Bank Indonesia 標示的合法兌換所。</p>
 </div></section>
 
 <style>
@@ -788,42 +780,39 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
   <div class="card" id="cklist">
     <p class="ph"><b>現在</b></p>
     <ul class="ck">
-      <li><label><input type="checkbox" id="c01"><span>核對兩間已訂住宿的扣款與免費取消期限</span></label></li>
-      <li><label><input type="checkbox" id="c02"><span>確認護照效期至少到 2027/11/22</span></label></li>
-      <li><label><input type="checkbox" id="c03"><span>確認華航行李額度</span></label></li>
-      <li><label><input type="checkbox" id="c04"><span>比較旅平險：要涵蓋泛舟、登山、浮潛、醫療轉送、海上救援</span></label></li>
-      <li><label><input type="checkbox" id="c23"><span>問旅遊門診：狂犬病暴露前疫苗要不要打（猴林、烏魯瓦圖都有猴子）</span></label></li>
-      <li><label><input type="checkbox" id="c09"><span>預約 5/24 16:00 Karsa 雙人 SPA（下午時段約一週前就滿），記下訂金退款期限</span></label></li>
+      <li><label><input type="checkbox" id="c01"><span>核對兩間住宿扣款與免費取消期限</span></label></li>
+      <li><label><input type="checkbox" id="c02"><span>護照效期至少到 2027/11/22</span></label></li>
+      <li><label><input type="checkbox" id="c03"><span>兩張機票各自確認座位、行李額度、班表；未相鄰就同時選位</span></label></li>
+      <li><label><input type="checkbox" id="c04"><span>投保前書面問：泛舟級別、登山高度與嚮導、浮潛、海上或山區搜救、離島醫療運送、停航旅館與交通；業者附的保險另看條款</span></label></li>
+      <li><label><input type="checkbox" id="c23"><span>問旅遊門診：狂犬病暴露前疫苗</span></label></li>
+      <li><label><input type="checkbox" id="c09"><span>預約 Karsa 5/24 16:00（最急），記下訂金退款期限</span></label></li>
     </ul>
     <p class="ph"><b>2027/2–4</b></p>
     <ul class="ck">
-      <li><label><input type="checkbox" id="c19"><span>確認 5/22 接機，存司機電話和接客點</span></label></li>
-      <li><label><input type="checkbox" id="c24"><span>訂 5/23 Ayung 泛舟（Mason，Klook）；確認免費取消、接送時間、水位停航規則</span></label></li>
-      <li><label><input type="checkbox" id="c25"><span>訂 5/24 巴杜爾日出健行私人團；問能否免費改到 5/25 重爬、入山費是否含</span></label></li>
-      <li><label><input type="checkbox" id="c06"><span>訂 5/26 佩尼達浮潛團（含金巴蘭接送）；書面確認天候取消全退或免費改 5/27</span></label></li>
-      <li><label><input type="checkbox" id="c07"><span>浮潛：確認電子島票、景點與海洋公園費由誰處理，防寒衣是否提供</span></label></li>
-      <li><label><input type="checkbox" id="c20"><span>訂 5/25 轉宿接送（12:00，可能改 13:00）</span></label></li>
-      <li><label><input type="checkbox" id="c10"><span>4 月線上申請 e-VOA（evisa.imigrasi.go.id），繳 Love Bali 觀光稅</span></label></li>
-      <li><label><input type="checkbox" id="c11"><span>Kecak 5/28 18:00 兩張：一開賣、條款清楚就買</span></label></li>
-      <li><label><input type="checkbox" id="c13"><span>Kecak：保存憑證、條款截圖、換票地點與司機集合點的地圖定位</span></label></li>
-      <li><label><input type="checkbox" id="c14"><span>5/28 包車 15:00–21:30（可能改 14:00 起），寫明司機等候、停車與超時費；5/27 Sundays 來回車</span></label></li>
-      <li><label><input type="checkbox" id="c26"><span>4/19 前決定是否保留烏布飯店；5/20 前決定是否換金巴蘭飯店（先訂新房再取消舊房）</span></label></li>
+      <li><label><input type="checkbox" id="c19"><span>訂 5/22 接機</span></label></li>
+      <li><label><input type="checkbox" id="c24"><span>訂 5/23 Mason 泛舟上午場（WhatsApp 確認接送時間）</span></label></li>
+      <li><label><input type="checkbox" id="c25"><span>訂 5/24 巴杜爾私人嚮導（書面確認各項）</span></label></li>
+      <li><label><input type="checkbox" id="c06"><span>比較佩尼達小團共乘浮潛，取得六項書面確認後下訂</span></label></li>
+      <li><label><input type="checkbox" id="c20"><span>訂 5/25 轉宿、Muaya 海鮮、5/27 Sundays 來回車（可取消）、5/28 包車</span></label></li>
+      <li><label><input type="checkbox" id="c10"><span>申請 e-VOA（按申請當日官方費用），繳 Love Bali 並存憑證</span></label></li>
+      <li><label><input type="checkbox" id="c11"><span>Kecak 一開賣就買 5/28 18:00 兩張；核對換票、遲到、改派、停演條款</span></label></li>
+      <li><label><input type="checkbox" id="c26"><span>4/19 前決定是否保留烏布飯店</span></label></li>
     </ul>
-    <p class="ph"><b>出發前 2 週</b></p>
+    <p class="ph"><b>2027/5 上旬</b></p>
     <ul class="ck">
-      <li><label><input type="checkbox" id="c15"><span>核對所有業者的電話、集合點地圖定位、報價有效期</span></label></li>
-      <li><label><input type="checkbox" id="c21"><span>確認 5/29 送機與飯店備用車</span></label></li>
-      <li><label><input type="checkbox" id="c16"><span>重查簽證、觀光稅、門票價格與火山警戒</span></label></li>
-      <li><label><input type="checkbox" id="c22"><span>兩人保存票券、QR、飯店地址與集合點的離線截圖</span></label></li>
-      <li><label><input type="checkbox" id="c27"><span>寄信給兩間飯店：烏布問延後退房，金巴蘭問早餐盒與安靜房（見模板）</span></label></li>
+      <li><label><input type="checkbox" id="c28"><span>5/20 前最後確認金巴蘭飯店</span></label></li>
+      <li><label><input type="checkbox" id="c27"><span>寄信給兩間飯店：凌晨接送點、延退可行性、安靜房、早餐盒</span></label></li>
+      <li><label><input type="checkbox" id="c16"><span>重查簽證、觀光稅、門票、火山警戒、Kecak 場次</span></label></li>
+      <li><label><input type="checkbox" id="c22"><span>兩支手機各存離線：機票、住宿、票券、司機與碼頭定位、保單、急難電話；護照與訂單編號留私人紀錄</span></label></li>
+      <li><label><input type="checkbox" id="c29"><span>買純數據 eSIM</span></label></li>
     </ul>
-    <p class="ph"><b>5/19–21</b></p>
+    <p class="ph"><b>5/20–21</b></p>
     <ul class="ck">
-      <li><label><input type="checkbox" id="c17"><span>抵達前 72 小時內填 All Indonesia 入境卡（免費；最早 5/19 14:35 後），存離線 QR</span></label></li>
+      <li><label><input type="checkbox" id="c17"><span>填 All Indonesia 入境卡（抵達前三天起可填，免費），存 QR</span></label></li>
     </ul>
     <p class="ph"><b>旅途中</b></p>
     <ul class="ck">
-      <li><label><input type="checkbox" id="c18"><span>依<a href="#wx">天氣時間表</a>查天氣；5/24 晚上決定是否重爬；5/25 20:00 決定浮潛是否改 5/27</span></label></li>
+      <li><label><input type="checkbox" id="c18"><span>依<a href="#wx">天氣時間表</a>查；5/24 18:30 只在根本沒開爬時評估補登；5/25 晚、5/26 清晨查海況</span></label></li>
     </ul>
   </div>
 </div></section>
@@ -832,8 +821,8 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
   <h2 id="t-entry">入境、健康、行李</h2>
   <h3>入境：三個分開的程序，兩人憑證都要存</h3>
   <div class="card"><ul class="rows">
-    <li><span class="t"><a href="https://evisa.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">e-VOA／落地簽 B1</a></span><span class="i">移民局 2026/8 公布新價：線上 e-VOA IDR 750k/人，落地現辦 IDR 1M/人（舊價 500k），生效日未公布 <span class="tag chk">待重查</span>。出發前線上辦，停留 30 天</span></li>
-    <li><span class="t"><a href="https://allindonesia.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">All Indonesia 入境卡</a></span><span class="i">免費，抵達前 72 小時內填，含海關與健康申報</span></li>
+    <li><span class="t"><a href="https://evisa.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">e-VOA／落地簽 B1</a></span><span class="i">官方頁現行 IDR 500,000/人、停留 30 天 <span class="tag ok">已核</span>。線上 750k、現場 1M 是 2026/8 口頭宣布的調價，無生效日；預算先按 750k 預留，實付按申請當日官方頁</span></li>
+    <li><span class="t"><a href="https://allindonesia.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">All Indonesia 入境卡</a></span><span class="i">免費，抵達前三天起可填（5/20–21 填好存 QR），含海關與健康申報</span></li>
     <li><span class="t"><a href="https://lovebali.baliprov.go.id/" target="_blank" rel="noopener noreferrer">Love Bali 觀光稅</a></span><span class="i">IDR 150k/人；調漲到 US$60 的提案尚未通過 <span class="tag chk">待重查</span>。沒繳可能被景點拒絕入場</span></li>
   </ul></div>
   <p class="note">自動通關閘門目前列明給線上 e-VOA 持有人，台灣護照是否適用未查到。</p>
@@ -849,10 +838,11 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
     <li>腹瀉：喝原封瓶裝水、勤洗手，帶口服補液鹽與止瀉藥</li>
     <li>高燒、血便、劇烈腹痛、一直吐或脫水 → <strong>盡快就醫</strong>；這些情況不要只靠止瀉藥</li>
     <li>搭船或爬山前腸胃不適，就直接改行程</li>
+    <li>點餐出示無辣印尼文：Saya tidak makan pedas. Tolong tanpa cabai dan tanpa sambal, termasuk bumbu dan marinasi. Saus dipisah.</li>
     <li><strong>不喝 arak 調酒與來路不明的烈酒</strong>（峇里島持續有甲醇中毒案例）；喝封口的啤酒或葡萄酒</li>
-    <li>狂犬病：2026 年 1–8 月峇里島有 4.5 萬件動物咬傷、7 人死亡。被猴子或狗咬、抓 → 肥皂加流動水沖洗至少 15 分鐘，盡快就醫打疫苗</li>
+    <li>狂犬病：2026 年 1–8 月峇里島有 4.5 萬件動物咬傷、7 人死亡。被猴子或狗咬、抓 → 肥皂加流動水沖洗至少 15 分鐘，立即就醫評估</li>
     <li>防蚊：白天也要防（登革熱）</li>
-    <li>防曬：浮潛穿防曬衣或防寒衣，Melasti 避開正午</li>
+    <li>防曬：浮潛穿防曬衣或防寒衣，正午少曬</li>
   </ul>
   <h3>行李</h3>
   <ul>
@@ -904,133 +894,119 @@ details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 </style>
 <section class="band" id="tpl" aria-labelledby="t-tpl"><div class="wrap">
   <h2 id="t-tpl">英文詢價模板</h2>
-  <p class="note">傳送前補上方括號內的集合點定位或訂單資料。</p>
-  <div class="tp"><div class="hd"><h3>巴杜爾日出健行（私人團）</h3><button class="btn" type="button" data-copy="q1">複製</button></div>
-<pre id="q1">Hello, we are two adults staying at Tejaprana Bisma, Ubud [map pin]. We would like a private Mount Batur sunrise trek on Monday 24 May 2027 with hotel pickup around 02:00 and a licensed local guide. We do not need the hot spring, coffee plantation or other add-ons; please bring us straight back to the hotel after the descent. Please confirm the total price for two, whether the trekking/entrance fee is included, what breakfast is provided at the top, and whether walking poles and headlamps are available. If the trek is cancelled because of weather or a volcano alert, or if we cannot see the sunrise and want to try again, can we move to Tuesday 25 May at 02:00 free of charge? On 25 May we need to be back at the hotel by 11:00. What is your cancellation policy?</pre></div>
-  <div class="tp"><div class="hd"><h3>佩尼達浮潛（含金巴蘭接送）</h3><button class="btn" type="button" data-copy="q2">複製</button></div>
-<pre id="q2">Hello, we are two adults staying at Le Méridien Bali Jimbaran [map pin]. We would like your Nusa Penida snorkeling trip (Manta Bay, Crystal Bay, Gamat Bay or similar) on Wednesday 26 May 2027 with round-trip hotel transfers. Please confirm: total price for two including any Jimbaran pickup surcharge, pickup time, boat departure and return times, whether life jackets and wetsuits are provided, and whether the Nusa Penida e-ticket, site fees and marine park fee are included or paid by us (and how, since cash is not accepted). If the trip is cancelled because of weather, sea conditions or the harbour master, can we move to Thursday 27 May free of charge, or receive a full refund? We cannot travel on 28 May. What is the deadline for our own free cancellation?</pre></div>
-  <div class="tp"><div class="hd"><h3>轉宿與 5/28 包車</h3><button class="btn" type="button" data-copy="q3">複製</button></div>
-<pre id="q3">Hello, we are two adults. Please quote: (1) Tuesday 25 May 2027, transfer with luggage from Tejaprana Bisma, Ubud [map pin] to Le Méridien Bali Jimbaran [map pin], pickup 12:00 — but we may need to change it to 13:00 on the same morning; is that possible? (2) Thursday 27 May 2027, Le Méridien to Sundays Beach Club (The Ungasan) at 10:00, and pick us up at The Ungasan at about 19:15 back to the hotel. (3) Friday 28 May 2027, private car from Le Méridien Bali Jimbaran 15:00 to about 21:30 (possibly 14:00 with a Melasti Beach stop) for Uluwatu Temple and the 18:00 Kecak show, dinner nearby, then back to the hotel. The driver should wait for us during the show. Please list parking, tolls, overtime and cancellation terms. No shopping stops, please.</pre></div>
-  <div class="tp"><div class="hd"><h3>Kecak 火舞（出發前幾週寄給值班人員或平台）</h3><button class="btn" type="button" data-copy="q4">複製</button></div>
-<pre id="q4">Hello, we need two adult tickets for the 18:00 Kecak show at Uluwatu Temple on Friday 28 May 2027. Can you confirm 18:00 on the tickets, rather than an automatic transfer to 19:00? How do we pay, where and when do we collect the tickets, what exactly does the ticket include (we understand temple admission and parking are separate), and what is the refund or alternative if the show is cancelled because of rain?</pre></div>
-  <div class="tp"><div class="hd"><h3>Tejaprana Bisma｜延後退房</h3><button class="btn" type="button" data-copy="q5">複製</button></div>
-<pre id="q5">Hello, we have an Agoda reservation for two adults from 22 to 25 May 2027 [Agoda reference]. We expect to arrive on 22 May around 17:00–19:30. On 24 May we leave at 02:00 for the Mount Batur sunrise trek. If the weather is bad, we may repeat the trek early on 25 May and return around 11:00. Would a late check-out until 13:00 on 25 May be possible, and is there a fee? Also, where can a car pick us up at 02:00? Thank you.</pre></div>
+  <p class="note">傳送前補上方括號內的地圖定位或訂單資料。</p>
+  <div class="tp"><div class="hd"><h3>巴杜爾日出健行（私人嚮導）</h3><button class="btn" type="button" data-copy="q1">複製</button></div>
+<pre id="q1">Hello, we are two adults staying at Tejaprana Bisma, Ubud [map pin]. We would like a private Mount Batur sunrise trek with a licensed local guide on Monday 24 May 2027, hotel pickup around 02:00 (please tell us where a car can stop near our hotel). We do not need the hot spring, coffee plantation or any other stops; please bring us straight back to the hotel after the descent. Please confirm in writing: the trailhead and route, elevation gain, walking time and total time including the summit stop, the latest turnaround point, breakfast, equipment (headlamps, walking poles), whether the trekking/entrance fee is included, the total price for two, and your cancellation policy for weather, volcano alerts or illness. If the trek on 24 May is cancelled before we start, could we do it on Tuesday 25 May at about 02:00 instead, and what time would we be back at the hotel?</pre></div>
+  <div class="tp"><div class="hd"><h3>佩尼達浮潛（小團共乘優先）</h3><button class="btn" type="button" data-copy="q2">複製</button></div>
+<pre id="q2">Hello, we are two adults staying at Le Méridien Bali Jimbaran [map pin] and would like a Nusa Penida snorkeling trip (Manta Bay or Manta Point and other spots) on Wednesday 26 May 2027, preferably on a small shared boat. Please confirm in writing: (1) door-to-door transfer from Le Méridien and back, any Jimbaran surcharge, pickup point and time; (2) whether both boat crossings are included, the harbours and exact meeting points, departure and check-in closing times, and the latest expected return time to our hotel; (3) the number of guests on the snorkeling boat, how many swimmers each in-water guide looks after, whether a crew member stays on board as a lookout, how we get in and out of the water, and whether life jackets and wetsuits fit properly — and whether we can stay on board at any stop; (4) whether you go to Manta Bay or Manta Point, how other stops may change, and whether lunch is included and can be made with no chili at all; (5) each island, site or marine fee: who it applies to, the amount, whether it is included, who arranges it and how it is paid; (6) refunds, rebooking, return arrangements and extra accommodation if we cancel, if the operator or harbour master cancels, if the boat runs but conditions do not feel safe, or if the return crossing is cancelled after we have crossed. If 26 May is cancelled, can you confirm 27 May in writing? We cannot travel on 28 May.</pre></div>
+  <div class="tp"><div class="hd"><h3>轉宿、Sundays 來回、5/28 包車</h3><button class="btn" type="button" data-copy="q3">複製</button></div>
+<pre id="q3">Hello, we are two adults. Please quote: (1) Tuesday 25 May 2027, direct transfer with luggage from Tejaprana Bisma, Ubud [map pin] to Le Méridien Bali Jimbaran [map pin], pickup 11:30–12:00, no stops (in rare cases we may need 13:00 instead; please tell us if that is possible and the deadline to change). (2) Thursday 27 May 2027, Le Méridien to Sundays Beach Club (The Ungasan) at about 10:00, and pickup at the agreed clifftop meeting point at about 19:30 back to the hotel; please make this cancellable. (3) Friday 28 May 2027, private car from Le Méridien at 14:00 directly to Uluwatu Temple for the Kecak show, the driver waiting for us, then back to the hotel; if we have dinner nearby or attend the 19:00 show, please quote until 22:00 or your overtime rate. Please list parking, tolls, overtime and cancellation terms. No shopping stops, please.</pre></div>
+  <div class="tp"><div class="hd"><h3>Kecak 火舞</h3><button class="btn" type="button" data-copy="q4">複製</button></div>
+<pre id="q4">Hello, we need two adult tickets for the 18:00 Kecak show at Uluwatu Temple on Friday 28 May 2027. Can you confirm 18:00 on the tickets? If 18:00 is sold out, is there a confirmed 19:00 show that day? How do we pay, where and when do we collect the tickets, what is the latest exchange time, what happens if we are late or the show is full, what exactly does the ticket include (we understand temple admission and parking are separate), and what is the refund or alternative if the show is cancelled because of weather?</pre></div>
+  <div class="tp"><div class="hd"><h3>Tejaprana Bisma｜接送點與延退</h3><button class="btn" type="button" data-copy="q5">複製</button></div>
+<pre id="q5">Hello, we have an Agoda reservation for two adults from 22 to 25 May 2027 [Agoda reference]. We expect to arrive on 22 May around 17:00–19:30. On 24 May a guide will pick us up at about 02:00 for the Mount Batur sunrise trek — where can a car stop for us? Only if the trek is cancelled on 24 May, we may do it early on 25 May; in that case, would a late check-out until 13:00 on 25 May be possible, and what is the fee? Thank you.</pre></div>
   <div class="tp"><div class="hd"><h3>Le Méridien｜房間與早餐盒</h3><button class="btn" type="button" data-copy="q6">複製</button></div>
-<pre id="q6">Hello, we have booked a king room with direct lagoon access through Agoda for 25–29 May 2027 [Agoda reference]. If possible, could you assign us a quiet, fresh-smelling room away from the children's pool and kids' club? Our tour will pick us up at 06:30 on 26 May. Could you confirm whether our included breakfast can be packed for two, the earliest pickup time and where to collect it? Thank you.</pre></div>
+<pre id="q6">Hello, we have booked a king room with direct lagoon access through Agoda for 25–29 May 2027 [Agoda reference]. If possible, could you assign us a quiet, fresh-smelling room away from the children's pool and kids' club? On 26 May we will leave early for a snorkeling trip (the exact pickup time will be confirmed later). Could our included breakfast be packed for two, what is the earliest time we can collect it, and where? Thank you.</pre></div>
   <div class="tp"><div class="hd"><h3>Karsa SPA</h3><button class="btn" type="button" data-copy="q7">複製</button></div>
-<pre id="q7">Hello, we would like to book a 90-minute massage for two people, side by side, on Monday 24 May 2027 at 16:00. Please confirm the total price including tax, the deposit and refund deadline, and whether you can arrange a return car to Tejaprana Bisma, Ubud after the treatment. Thank you.</pre></div>
+<pre id="q7">Hello, we would like to book a 90-minute Traditional Balinese massage for two people, side by side, on Monday 24 May 2027 at 16:00. Please confirm the total price for two including tax and service, the deposit amount, the card surcharge, the refund deadline, and whether you can arrange a return car to Tejaprana Bisma, Ubud after the treatment. Thank you.</pre></div>
+  <div class="tp"><div class="hd"><h3>無辣（給餐廳）</h3><button class="btn" type="button" data-copy="q8">複製</button></div>
+<pre id="q8">Saya tidak makan pedas. Tolong tanpa cabai dan tanpa sambal, termasuk bumbu dan marinasi. Saus dipisah.
+(I don't eat spicy food. Please no chili and no sambal, including in the seasoning and marinade. Sauce on the side, please.)</pre></div>
   <p class="note" id="cpmsg" aria-live="polite"></p>
 </div></section>
 
 <section class="band" id="todo" aria-labelledby="t-todo"><div class="wrap">
-  <h2 id="t-todo">待重查清單 <span class="tag chk">待重查</span></h2>
+  <h2 id="t-todo">待確認清單 <span class="tag chk">待確認</span></h2>
   <div class="card"><ul style="margin:0">
-    <li>e-VOA 新價（線上 IDR 750k／落地 1M）的生效日；台灣護照能否走自動通關</li>
-    <li>Love Bali 觀光稅是否調漲</li>
-    <li>巴杜爾火山警戒等級（MAGMA），出發前一週與 5/23 晚上</li>
-    <li>健行團能否免費改到 5/25；入山費是否含</li>
-    <li>泛舟業者的免費取消與水位停航規則（Klook 頁面須在結帳時確認）</li>
-    <li>浮潛團：金巴蘭接送加價、天候取消條款、電子島票與海洋公園費誰處理</li>
-    <li>Kecak 是否有 19:00 場（官網只列 18:00；Bali Untold 2026/2 寫有）；購票管道</li>
-    <li>Tejaprana 5/25 延後退房；Le Méridien 5/26 06:30 前早餐盒</li>
-    <li>Kelingking 玻璃電梯訴訟結果（不影響行程，僅供參考）</li>
-    <li>華航 2027/5 實際班表、櫃台位置與行李額度</li>
+    <li>Mason 烏布上午場接送時間、下午場、經 Klook 訂時的退改條款</li>
+    <li>巴杜爾私人嚮導：登山口、時間、下撤點、入山費、取消與 5/24 未開爬時的補登安排</li>
+    <li>Karsa：療程價格是否每人計價、16:00 是否訂得到</li>
+    <li>佩尼達浮潛：方案選擇（是否含金巴蘭接送）與六項書面確認</li>
+    <li>Kecak：19:00 場是否存在、購票管道、換票與停演條款；寺廟門票官方價</li>
+    <li>華航 DPS 關櫃時間（官網動態頁讀不到）與櫃號</li>
+    <li>落地簽調價生效日；觀光稅是否調漲</li>
+    <li>Tejaprana 凌晨接送點與延退可行性；Le Méridien 安靜房與早餐盒</li>
+    <li>QRIS 能否用台灣支付工具跨境付款</li>
+    <li>Kelingking 電梯訴訟結果（僅供參考，不影響行程）</li>
+    <li>查不到 2027 指定日期的條款、價格與時間，一律視為待確認</li>
   </ul></div>
 </div></section>
 
 <section class="band" id="context" aria-labelledby="t-context"><div class="wrap">
   <h2 id="t-context">規劃脈絡（給一起檢視行程的人或 AI）</h2>
-  <p class="note">這一段把「為什麼這樣排」完整交代，方便其他人或 AI 代理接手檢視。最後更新：2026-12-13。完整純文字版（給 AI 讀取，內容最完整，若與本頁不同以純文字版為準）：<a href="https://github.com/keieykd/trip/blob/main/bali-2027.md" target="_blank" rel="noopener noreferrer">bali-2027.md</a>。日期都是 2027 年，時間都是當地時間（峇里島與台灣同為 UTC+8）。</p>
-
+  <p class="note">最後更新：2026-12-13（第 3 版）。完整純文字版內容最完整，若與本頁不同以純文字版為準：<a href="https://github.com/keieykd/trip/blob/main/bali-2027.md" target="_blank" rel="noopener noreferrer">bali-2027.md</a>。</p>
   <h3>旅客與偏好</h3>
   <ul>
-    <li>Eason 與發發兩位成人，第一次去峇里島；兩人都會游泳、不太會暈船</li>
-    <li>Eason 不吃辣（點餐、料理課、海鮮醬料都要說明）</li>
-    <li>發發想做：Ayung 河泛舟（第一次泛舟）、巴杜爾火山凌晨日出健行</li>
-    <li>中等預算、重視 CP 值；住宿必須可免費取消；想要冒險也要休息</li>
+    <li>Eason 與發發，第一次去峇里島；兩人都會游泳、平常不太暈船；Eason 不吃辣</li>
+    <li>發發的願望：Ayung 泛舟、巴杜爾日出健行（照排）</li>
+    <li>預算以行程為準、無硬上限；住宿必須可免費取消</li>
+    <li>「已訂」只用在機票與住宿，其他項目拿到憑證或書面確認才改狀態</li>
   </ul>
-
-  <h3>固定條件（不可改）</h3>
-  <ul>
-    <li>CI771 5/22（六）09:10 桃園 T1 → 14:35 DPS；CI772 5/29（六）15:55 DPS → 21:20 桃園 T1，已開票</li>
-    <li>烏布 Tejaprana Bisma 5/22–25（3 晚，私人泳池別墅含早）；金巴蘭 Le Méridien 5/25–29（4 晚，lagoon access 大房含早），Agoda 已訂、可免費取消（期限見住宿章節）</li>
-  </ul>
-
   <h3>決策紀錄</h3>
   <div class="card" style="padding:6px 12px"><table class="tbl">
     <thead><tr><th>決定</th><th>理由</th><th>放棄的選項</th></tr></thead>
     <tbody>
-      <tr><td class="it">5/23 泛舟、5/24 日出健行</td><td>抵達日到飯店約 18:00–19:30，隔天 01:30 起床只睡約 5 小時；5/23（日）是印尼連假收假日，5/24（一）登山人較少；健行最看天氣，排 5/24 可用 5/25 清晨補爬；爬完下午接按摩恢復</td><td>5/23 健行、5/24 泛舟（睡眠不足、航班延誤就泡湯）</td></tr>
-      <tr><td class="it">5/25 清晨留給火山重爬</td><td>重爬約 10:30–11:00 回飯店，請飯店延後退房到 13:00 後轉宿</td><td>5/25 經京打馬尼繞路轉宿（車程 3.5–5 小時太長）</td></tr>
-      <tr><td class="it">泛舟選 Ayung、業者首選 Mason</td><td>II–III 級適合第一次；從烏布 20–30 分鐘。Mason 安全形象最好、含接送午餐保險。備案 Red Paddle（評論多、24 小時前免費取消）</td><td>Telaga Waja（III–IV 級較刺激，但從烏布單程 60–90 分鐘）</td></tr>
-      <tr><td class="it">不加巴杜爾溫泉</td><td>池水多為溫水，比不上台灣溫泉；評論常提蒼蠅、更衣間濕亂；與當天下午按摩功能重疊；會把回飯店時間拖到 14:00</td><td>Batur Natural Hot Spring、Toya Devasya</td></tr>
-      <tr><td class="it">刪掉京打馬尼景觀咖啡、聖泉寺、Ceking 梯田</td><td>站在火山頂就能看湖與火山口；聖泉寺不適合接在凌晨健行後，09:30 後也很擠</td><td>原本的 5/24 十小時北線包車</td></tr>
-      <tr><td class="it">5/26 改佩尼達浮潛（鬼蝠魟）</td><td>原陸地團約 13 小時只換到 Kelingking 30–45 分鐘；浮潛約 06:30–16:00，5–9 月鬼蝠魟較常出現（不保證）</td><td>佩尼達西線陸地團；浮潛＋Kelingking 套裝（太趕）；Lembongan 遊船（較貴、沒有鬼蝠魟）</td></tr>
-      <tr><td class="it">不去 Kelingking</td><td>182 m 玻璃電梯未完工結構仍在崖邊：投資方 2026/9/3 一審勝訴、省府 9/16 上訴，目前僵持，2027/5 很可能還在；只能在護欄後看、禁止下水</td><td>—</td></tr>
-      <tr><td class="it">5/27 留作海況備用日</td><td>浮潛取消時可補；沒用到就去 Sundays 海灘俱樂部或在飯店休息</td><td>5/28 補船（回國前一天，沒有緩衝）</td></tr>
-      <tr><td class="it">海鮮晚餐提前到 5/25</td><td>抵達金巴蘭當晚就在走路範圍；5/27 完全空出給浮潛補行程</td><td>原本 5/27 吃</td></tr>
-      <tr><td class="it">5/27 沒用到就去 Sundays 海灘俱樂部整天</td><td>白沙灣、免費水上活動、夕陽營火一次到位；餐飲抵用金讓實際花費不高（Eason 2026-12-13 選定）</td><td>飯店放空＋Four Seasons Sundara 晚餐；兩者都要</td></tr>
-      <tr><td class="it">5/28 取消 Melasti，15:00 直接去寺廟</td><td>跟 Sundays 是同一段海岸、同類白沙灘；回國前一天排輕（Eason 選定）。5/27 被浮潛用掉時才恢復 Melasti</td><td>先去 Melasti 再去寺廟</td></tr>
-      <tr><td class="it">5/25 轉宿直達、途中不停</td><td>前兩天泛舟與爬山已走大量樓梯與下坡，讓膝蓋休息（Eason 選定）</td><td>Tegenungan 瀑布、Sukawati 市場、Celuk 銀飾村</td></tr>
-      <tr><td class="it">散場後在附近吃晚餐，包車司機全程等</td><td>Kecak 散場叫車困難、車潮塞</td><td>散場叫 Grab</td></tr>
-      <tr><td class="it">保留兩間飯店（金巴蘭有條件可換）</td><td>烏布同價位沒有更好的；金巴蘭有霉味與老舊評論，若 InterContinental Jimbaran 含早每晚 ≤ 約 NT$6,000 且可免費取消才換</td><td>南部拆成金巴蘭 2 晚＋烏魯瓦圖 2 晚</td></tr>
+      <tr><td class="it">採方案 B（2026-12-12）</td><td>兩大願望都做到，又保留休息與天候緩衝</td><td>方案 A「刺激冒險」、方案 C「輕鬆浪漫」</td></tr>
+      <tr><td class="it">5/23 泛舟、5/24 日出健行</td><td>見第 3 節核心邏輯</td><td>5/23 健行（睡眠不足、航班延誤就泡湯）</td></tr>
+      <tr><td class="it">5/25 補登只限「5/24 根本沒開爬」（2026-12-13 確認）</td><td>已爬完就算雲遮也不再重爬，避免連兩天凌晨起床；補登需天氣、體力、嚮導、飯店延退、司機全部配合</td><td>沒看到日出就重爬</td></tr>
+      <tr><td class="it">5/25 不補泛舟</td><td>泛舟下午才回，與退房、轉宿衝突</td><td>5/25 上午補泛舟</td></tr>
+      <tr><td class="it">泛舟選 Ayung、Mason 上午場</td><td>第一次、離烏布近、安全形象</td><td>Telaga Waja</td></tr>
+      <tr><td class="it">不加溫泉</td><td>多數池只是溫水、比不上台灣溫泉，與下午按摩功能重疊（詳見純文字版 7.3）</td><td>Batur Natural Hot Spring、Toya Devasya</td></tr>
+      <tr><td class="it">刪京打馬尼景觀咖啡、聖泉寺、Ceking 梯田</td><td>山頂就能看湖與火山口；健行後直接回烏布午睡</td><td>原 5/24 十小時北線包車</td></tr>
+      <tr><td class="it">5/26 改浮潛，小團共乘優先（2026-12-13 確認）</td><td>原陸地團約 13 小時只換 Kelingking 30–45 分鐘；共乘要能交代入水人數、帶隊與安全配置，否則比私人船</td><td>佩尼達西線陸地團、浮潛＋Kelingking 套裝、Lembongan 遊船</td></tr>
+      <tr><td class="it">不去 Kelingking</td><td>182 m 玻璃電梯未完工結構仍在崖邊：2025/10 停工、11 月省長下令拆除、投資方 2026/9/3 一審勝訴（17/G/2026/PTUN.DPS）、省府 9/16 上訴；只能在護欄後看、禁止下水</td><td>—</td></tr>
+      <tr><td class="it">5/27 正常去 Sundays；補浮潛需書面確認</td><td>白沙灣、水上活動、夕陽；5/27 沒書面確認的補船只是候補</td><td>飯店放空＋Sundara</td></tr>
+      <tr><td class="it">5/28 一律直達烏魯瓦圖寺（2026-12-13 確認）</td><td>回國前一天排輕；即使 5/27 補了浮潛也不加 Melasti</td><td>先去 Melasti 再去寺廟</td></tr>
+      <tr><td class="it">Kecak 18:00 優先、19:00 可接受（2026-12-13 確認）</td><td>19:00 須當天確認有演出並拿到有效票</td><td>只接受 18:00</td></tr>
+      <tr><td class="it">5/25 轉宿直達</td><td>前兩天大量樓梯與下坡，讓膝蓋休息</td><td>Tegenungan 瀑布、Sukawati 市場、Celuk 銀飾村</td></tr>
+      <tr><td class="it">海鮮晚餐在 5/25</td><td>抵達當晚就在步行範圍；太累時再視 5/26 回店時間移餐</td><td>原 5/27</td></tr>
+      <tr><td class="it">兩間飯店保留（2026-12-13 確認）</td><td>烏布同價位沒有更好的；金巴蘭要求安靜房，有霉味當場換</td><td>換 InterContinental Jimbaran、南部拆住</td></tr>
+      <tr><td class="it">預算以行程為準，無硬上限（2026-12-13 確認）</td><td>NT$110,000 只是參考</td><td>固定上限</td></tr>
     </tbody>
   </table></div>
-
-  <h3>評估過但不排的點</h3>
+  <h3>已否決、不要再加回</h3>
   <ul>
-    <li>Lempuyang 天堂之門：排隊 2–4 小時，從南部單程 2.5–3 小時</li>
-    <li>叢林鞦韆：主要拍照，安全標準參差</li>
-    <li>Jatiluwih、Bedugul、Sekumpul：單程 1.5–2.5 小時，會吃掉整天</li>
-    <li>Tanah Lot、Taman Ayun、GWK：與烏魯瓦圖重疊或驚艷感較低</li>
-    <li>Lovina 海豚、龜島：太遠，且有動物倫理疑慮</li>
-    <li>水明漾、長谷：從金巴蘭塞車單程約 1 小時</li>
-    <li>Campuhan 山脊步道、黎貢舞：烏布晚上要早睡，留作有精神時的選配</li>
+    <li>巴杜爾溫泉；已爬完卻因雲遮而重爬；5/25 補泛舟。</li>
+    <li>京打馬尼景觀咖啡、聖泉寺、Ceking 梯田的北線包車日。</li>
+    <li>Kelingking 陸地團、浮潛＋Kelingking 套裝、Lembongan 遊船、Menjangan。</li>
+    <li>5/28 Melasti（任何情況都不加）；5/25 轉宿途中停點。</li>
+    <li>Lempuyang 天堂之門（排隊 2–4 小時、從南部單程 2.5–3 小時）。</li>
+    <li>叢林鞦韆（主要拍照，安全標準參差）。</li>
+    <li>Jatiluwih、Bedugul、Sekumpul（單程 1.5–2.5 小時）。</li>
+    <li>Tanah Lot、Taman Ayun、GWK（與烏魯瓦圖重疊）。</li>
+    <li>Lovina 海豚、龜島（太遠、動物倫理）。</li>
+    <li>水明漾、長谷（從金巴蘭塞車單程約 1 小時）。</li>
+    <li>Telaga Waja 泛舟；南部拆成金巴蘭 2 晚＋烏魯瓦圖 2 晚。</li>
   </ul>
-
-  <h3>外部狀況（2026-12 查證）</h3>
-  <ul>
-    <li>印尼連假：5/17 宰牲節、5/18–19 集體休假、5/20 衛塞節；5/21（五）照常上班，請一天假可連休 5/15–5/23 → 收假車潮高峰可能在 5/23（日），泛舟當天可能較擠</li>
-    <li>宗教節日：5/29 Saraswati（不封路、不關景點）；Galungan／Kuningan 在 1 月與 8 月，不撞期</li>
-    <li>e-VOA 調漲、Love Bali 觀光稅可能調漲、佩尼達電子島票與無現金收費、1 公升以下瓶裝水禁賣、部分村落限制叫車（詳見入境與交通章節）</li>
-    <li>安全：2025 年佩尼達海域與 Sanur 港各有翻船死亡事故；2026/2 有遊客在 Manta Point 浮潛身亡；2021、2022 年 Ayung 雨季曾有泛舟事故；峇里島持續有甲醇中毒與狂犬病案例</li>
-  </ul>
-
-  <h3>仍待決定或確認</h3>
-  <ul>
-    <li>金巴蘭飯店是否換成 InterContinental Jimbaran（5/20 前決定）</li>
-    <li>Karsa 是否訂得到 5/24 16:00；健行團能否免費改到 5/25</li>
-    <li>浮潛團選哪一家（條件：評論 1,000 則以上、4.7 分以上、含金巴蘭接送、天候取消全退或免費改期）</li>
-    <li>Kecak 19:00 場是否存在；聖猴森林正確營業時間</li>
-        <li>其他見<a href="#todo">待重查清單</a></li>
-  </ul>
-
-  <details><summary>結構化資料（JSON，方便程式或 AI 讀取）</summary><div class="dc">
+  <details><summary>結構化資料（JSON）</summary><div class="dc">
 <pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.5;margin:0" id="trip-json">{
   "trip": "Bali 2027",
+  "version": 3,
+  "updated": "2026-12-13",
   "travelers": ["Eason", "發發"],
   "timezone": "UTC+8 (same as Taiwan)",
-  "preferences": {"no_spicy": "Eason", "can_swim": true, "seasick_prone": false, "budget": "mid-range, value", "hotel_must_be_free_cancellable": true},
+  "preferences": {"no_spicy": "Eason", "can_swim": true, "seasick_prone": false, "budget": "follow itinerary; no hard cap; NT$110,000 is a reference", "hotel_must_be_free_cancellable": true},
+  "status_rule": "booked only for ticketed flights and hotels; everything else pending until voucher or written confirmation",
   "flights": [
     {"no": "CI771", "date": "2027-05-22", "dep": "TPE T1 09:10", "arr": "DPS 14:35", "status": "ticketed"},
-    {"no": "CI772", "date": "2027-05-29", "dep": "DPS 15:55", "arr": "TPE T1 21:20", "status": "ticketed"}
+    {"no": "CI772", "date": "2027-05-29", "dep": "DPS 15:55", "arr": "TPE T1 21:20", "status": "ticketed", "checkin_close": "14:55 (60 min, to confirm)"}
   ],
   "hotels": [
-    {"name": "Tejaprana Bisma", "area": "Ubud", "in": "2027-05-22", "out": "2027-05-25", "checkin": "14:00", "checkout": "12:00 (ask 13:00 on 5/25)", "charge": "2027-04-20", "free_cancel_until": "2027-04-21 23:59", "verdict": "keep"},
-    {"name": "Le Méridien Bali Jimbaran", "area": "Jimbaran", "in": "2027-05-25", "out": "2027-05-29", "checkin": "15:00", "checkout": "12:00", "charge": "2027-05-21", "free_cancel_until": "2027-05-22 23:59", "verdict": "keep unless InterContinental Jimbaran &lt;= ~NT$6,000/night with breakfast and free cancellation; decide by 5/20"}
+    {"name": "Tejaprana Bisma", "area": "Ubud", "in": "2027-05-22", "out": "2027-05-25", "checkin": "14:00", "checkout": "12:00 (13:00 late checkout only in retry case, to confirm)", "charge": "2027-04-20", "free_cancel_until": "2027-04-21 23:59", "status": "booked, keep"},
+    {"name": "Le Méridien Bali Jimbaran", "area": "Jimbaran", "in": "2027-05-25", "out": "2027-05-29", "checkin": "15:00", "checkout": "12:00", "charge": "2027-05-21", "free_cancel_until": "2027-05-22 23:59", "status": "booked, keep"}
   ],
   "days": [
-    {"date": "2027-05-22", "plan": "arrive DPS 14:35, meet driver 15:35-16:35, transfer to Ubud (90-150 min), hotel ~17:00-19:30, sleep early"},
-    {"date": "2027-05-23", "plan": "Ayung rafting (Mason, ~08:00 pickup, back ~13:30); Monkey Forest before 15:30 if energy allows; sleep by 20:30", "weather_sensitive": false, "note": "operator cancels only for high water"},
-    {"date": "2027-05-24", "plan": "Mt Batur sunrise trek (02:00 pickup, sunrise ~06:25, back ~12:30); Karsa Spa 16:00 (90 min, not booked); no hot spring; decide retry by 18:30", "weather_sensitive": true, "backup_day": "2027-05-25"},
-    {"date": "2027-05-25", "plan": "normal: rest, 12:00 direct transfer to Jimbaran (no stops), Muaya seafood sunset (backup: 5/26 evening); retry: 02:00 trek without coffee stop, back 10:30-11:00, late checkout 13:00, transfer 13:00"},
-    {"date": "2027-05-26", "plan": "Nusa Penida manta snorkel trip from Sanur (06:30 pickup, back ~16:00)", "weather_sensitive": true, "backup_day": "2027-05-27", "decide": "2027-05-25 20:00"},
-    {"date": "2027-05-27", "plan": "sea backup day; else Sundays Beach Club 10:00 depart, pickup at The Ungasan 19:15-19:30 (IDR 800k pp incl. IDR 500k F&amp;B credit, walk-in only, sunset bonfire 18:30)"},
-    {"date": "2027-05-28", "plan": "private car 15:00-21:30: Uluwatu Temple ~16:00, Kecak 18:00, dinner nearby, depart 21:00 (~15-20 min to hotel); if 5/27 was used for snorkel, start 14:00 with Melasti 14:30-15:15", "no_boats": true},
-    {"date": "2027-05-29", "plan": "check out 11:30, depart 11:45, at DPS 12:00-12:30 (no later than 13:00), CI772 15:55"}
+    {"date": "2027-05-22", "plan": "arrive DPS 14:35, meet driver ~15:35-16:35 (est.), Ubud hotel ~17:00-19:30 (est.), dinner nearby/hotel/delivery, sleep early"},
+    {"date": "2027-05-23", "plan": "Mason Ayung rafting morning session (Ubud pickup ~08:15-08:45, to confirm); afternoon nap; Monkey Forest before 15:30 only if early and energetic; early dinner, sleep early", "weather_sensitive": "low", "note": "operator decides on water level, upstream rain and lightning"},
+    {"date": "2027-05-24", "plan": "private-guide Mt Batur sunrise trek (wake 01:30, pickup ~02:00), straight back to Ubud, lunch and nap; leave 14:45-15:00 for Karsa Spa 16:00 (not booked); no hot spring", "weather_sensitive": true},
+    {"date": "2027-05-25", "plan": "normal: rest, checkout 11:30-12:00, direct transfer to Jimbaran (no stops), Muaya seafood ~17:00", "retry_rule": "only if the 5/24 trek never started AND weather, both travelers' energy, guide availability, written hotel late checkout 13:00 and driver change are all confirmed; then transfer 13:00, arrive ~14:30-15:30; never retry after a completed trek even if clouded", "no_rafting_makeup": true},
+    {"date": "2027-05-26", "plan": "Nusa Penida snorkeling (Manta Bay/Point and others); small shared boat preferred, private boat if safety setup unclear; all times per actual booking; departure computed back from check-in closing (example 05:55 for 08:00 boat with 07:30 close)", "weather_sensitive": true, "fallback": "2027-05-27 only with written confirmation"},
+    {"date": "2027-05-27", "plan": "normal: Sundays Beach Club ~10:00, start packing up 18:50-19:00, car at clifftop ~19:30 (IDR 800k pp incl. 500k F&amp;B credit, walk-in); snorkel makeup only with written confirmation and safe morning check"},
+    {"date": "2027-05-28", "plan": "private car 14:00-14:15 direct to Uluwatu Temple (arrive ~15:30-15:45), Kecak 18:00 preferred or confirmed 19:00; driver waits; until 22:00 if dinner or 19:00 show; no Melasti in any case", "no_boats": true},
+    {"date": "2027-05-29", "plan": "checkout by 11:30, depart 11:45 (11:15-11:30 if Saraswati detour, heavy rain or tax refund), at DPS by 12:45-13:00, CI772 15:55"}
   ],
-  "rejected": ["Batur hot spring", "Kelingking land tour (unfinished glass lift still on cliff)", "Kintamani cafe + Tirta Empul + Ceking day", "Telaga Waja rafting", "Lempuyang", "split south stay", "Melasti on 5/28 when Sundays done on 5/27", "stops on 5/25 transfer"],
-  "budget_twd": {"flights": 29616, "hotels": 38300, "other": 37010, "total_est": 104926, "reserve_total": 110000}
+  "rejected": ["Batur hot spring", "retry after completed trek", "rafting makeup on 5/25", "Kintamani cafe + Tirta Empul + Ceking day", "Kelingking land tour", "snorkel + Kelingking combo", "Lembongan cruise", "Melasti on 5/28 in any case", "stops on 5/25 transfer", "Telaga Waja rafting", "Lempuyang", "split south stay"],
+  "budget_twd": {"flights": 29616, "hotels": 38300, "other": 37010, "base_total": 104926, "sundays_day_pass": 2867, "total_with_sundays": 107793, "reference": 110000, "hard_cap": null}
 }</pre>
   </div></details>
 </div></section>
@@ -1044,6 +1020,12 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--mute)}
 <section class="band" id="src" aria-labelledby="t-src"><div class="wrap">
   <h2 id="t-src">來源</h2>
   <ul class="src" id="srcl">
+    <li><a href="https://ngurahrai.imigrasi.go.id/layanan-wna/" target="_blank" rel="noopener noreferrer">印尼移民局 Ngurah Rai（落地簽）<span>https://ngurahrai.imigrasi.go.id/layanan-wna/</span></a></li>
+    <li><a href="https://book.masonadventures.com/tours/indonesia/bali/white-water-rafting-bali" target="_blank" rel="noopener noreferrer">Mason 訂位頁<span>https://book.masonadventures.com/tours/indonesia/bali/white-water-rafting-bali</span></a></li>
+    <li><a href="https://masonadventures.com/faq/" target="_blank" rel="noopener noreferrer">Mason FAQ（退改與裝備）<span>https://masonadventures.com/faq/</span></a></li>
+    <li><a href="https://karsaspa.com/book-appointment/" target="_blank" rel="noopener noreferrer">Karsa 預約與訂金<span>https://karsaspa.com/book-appointment/</span></a></li>
+    <li><a href="https://kecakuluwatu-online.globaltix.com/" target="_blank" rel="noopener noreferrer">Kecak 售票（globaltix，未表明官方）<span>https://kecakuluwatu-online.globaltix.com/</span></a></li>
+    <li><a href="https://heybali.info/news/uluwatu-temple-guide-2026-entry-fickets-kecak/" target="_blank" rel="noopener noreferrer">烏魯瓦圖寺 2026 門票（Hey Bali）<span>https://heybali.info/news/uluwatu-temple-guide-2026-entry-fickets-kecak/</span></a></li>
     <li><a href="https://www.klook.com/zh-TW/activity/24127-white-water-rafting-mason-adventures-bali/" target="_blank" rel="noopener noreferrer">Mason 泛舟（Klook 台灣）<span>https://www.klook.com/zh-TW/activity/24127-white-water-rafting-mason-adventures-bali/</span></a></li>
     <li><a href="https://masonadventures.com/rafting-kayaking" target="_blank" rel="noopener noreferrer">Mason Adventures 官網<span>https://masonadventures.com/rafting-kayaking</span></a></li>
     <li><a href="https://www.klook.com/zh-TW/activity/5504-ayung-white-water-rafting-bali/" target="_blank" rel="noopener noreferrer">Red Paddle 泛舟（Klook 台灣）<span>https://www.klook.com/zh-TW/activity/5504-ayung-white-water-rafting-bali/</span></a></li>
@@ -1071,7 +1053,6 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--mute)}
     <li><a href="https://karsaspa.com/faq/" target="_blank" rel="noopener noreferrer">Karsa FAQ<span>https://karsaspa.com/faq/</span></a></li>
     <li><a href="https://www.sundaysbeachclub.com/daily-beach-pass/" target="_blank" rel="noopener noreferrer">Sundays 海灘俱樂部<span>https://www.sundaysbeachclub.com/daily-beach-pass/</span></a></li>
     <li><a href="https://trevallog.com/seafood-dinner-beach-menega-cafe-jimbaran-bali/" target="_blank" rel="noopener noreferrer">Menega 海鮮（金巴蘭）<span>https://trevallog.com/seafood-dinner-beach-menega-cafe-jimbaran-bali/</span></a></li>
-    <li><a href="https://baliuntold.com/things-to-do/beaches/melasti-beach/" target="_blank" rel="noopener noreferrer">Melasti 海灘<span>https://baliuntold.com/things-to-do/beaches/melasti-beach/</span></a></li>
     <li><a href="https://www.museum-pasifika.com/" target="_blank" rel="noopener noreferrer">Museum Pasifika<span>https://www.museum-pasifika.com/</span></a></li>
     <li><a href="https://uk.trip.com/hotels/bali-hotel-detail-25826957/tejaprana-bisma-ubud-bali/review.html" target="_blank" rel="noopener noreferrer">Tejaprana Bisma 評論（Trip.com）<span>https://uk.trip.com/hotels/bali-hotel-detail-25826957/tejaprana-bisma-ubud-bali/review.html</span></a></li>
     <li><a href="https://ca.trip.com/hotels/bali-hotel-detail-987203/le-meridien-bali-jimbaran/review.html" target="_blank" rel="noopener noreferrer">Le Méridien Jimbaran 評論（Trip.com）<span>https://ca.trip.com/hotels/bali-hotel-detail-987203/le-meridien-bali-jimbaran/review.html</span></a></li>
@@ -1169,7 +1150,7 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--mute)}
 }
 
 </style>
-<footer><div class="wrap">峇里島 2027 雙人行程 · 旅用版 · 2026-12-13 · 方案 B 定案（泛舟＋日出健行＋浮潛＋Sundays）</div></footer>
+<footer><div class="wrap">峇里島 2027 雙人行程 · 旅用版 · 2026-12-13 · 第 3 版（整合 ChatGPT 審查與 Eason 確認）</div></footer>
 
 <script>
 {
